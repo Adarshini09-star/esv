@@ -1,0 +1,4894 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    "observations.csv: extra columns kept but not used: ['stream', 'source_file', 'datum_reference']",
+    "availability.csv: extra columns kept but not used: ['datum_reference', 'expected_basis']",
+    "hourly_observations.csv: extra columns kept but not used: ['stream', 'source_file', 'datum_reference']",
+    "telemetry_observations.csv: extra columns kept but not used: ['stream', 'source_file', 'datum_reference']",
+    "stations.csv: gauge 370 coordinates differ from INDOFLOODS by more than 0.05 degrees",
+    "stations.csv: gauge 388 coordinates differ from INDOFLOODS by more than 0.05 degrees",
+    "stations.csv: gauge 411 coordinates differ from INDOFLOODS by more than 0.05 degrees",
+    "stations.csv: gauge 446 coordinates differ from INDOFLOODS by more than 0.05 degrees",
+    "stations.csv: gauge 943 coordinates differ from INDOFLOODS by more than 0.05 degrees",
+    "observations.csv: 265526 readings outside the requested period 1991-01-01 to 2020-12-31 (kept)",
+    "observations.csv: 3644 good readings more than 60 m from the INDOFLOODS warning level at gauges with an unresolved datum ['679'] (no warning-threshold labels there)",
+    "hourly_observations.csv: 3333395 readings outside the requested period 1991-01-01 to 2020-12-31 (kept)",
+    "hourly_observations.csv: 41434 good readings more than 60 m from the INDOFLOODS warning level at gauges with an unresolved datum ['679'] (no warning-threshold labels there)",
+    "telemetry_observations.csv: 955577 readings outside the requested period 1991-01-01 to 2020-12-31 (kept)",
+    "telemetry_observations.csv: 29599 good readings more than 60 m from the INDOFLOODS warning level at gauges with an unresolved datum ['679'] (no warning-threshold labels there)",
+    "591853 gauge-days with fewer readings than expected give no missing_reason (recorded as 'not given')",
+    "Datum changes reported but not reconciled at gauges ['679']: their days are excluded from labels"
+  ],
+  "stats": {
+    "formats": {
+      "observations.csv": "parquet",
+      "availability.csv": "parquet",
+      "hourly_observations.csv": "parquet",
+      "telemetry_observations.csv": "parquet"
+    },
+    "stations": 137,
+    "gauges_missing_from_delivery": [
+      "1010",
+      "1012",
+      "1013",
+      "1018",
+      "1020",
+      "1042",
+      "1050",
+      "1056",
+      "1059",
+      "1074",
+      "1076",
+      "1084",
+      "1085",
+      "1086",
+      "1095",
+      "1100",
+      "509",
+      "944"
+    ],
+    "observations.csv": {
+      "rows": 685197,
+      "gauges": 136,
+      "readings_with_level": 685196,
+      "first": "1991-01-01",
+      "last": "2026-12-01"
+    },
+    "hourly_observations.csv": {
+      "rows": 7432932,
+      "gauges": 137,
+      "readings_with_level": 7432835,
+      "first": "1991-01-01",
+      "last": "2026-12-01"
+    },
+    "telemetry_observations.csv": {
+      "rows": 1551118,
+      "gauges": 65,
+      "readings_with_level": 1546277,
+      "first": "2000-02-24",
+      "last": "2026-11-13"
+    },
+    "thresholds": {
+      "rows": 137,
+      "gauges": 137
+    },
+    "eligibility": {
+      "gauge_days": 865149,
+      "eligible_negative": 253716,
+      "eligible_positive_evidence": 683489,
+      "exceedance_days": 24056,
+      "gauges_with_exceedance_days": 131,
+      "count_check": {
+        "consistent": 865149
+      },
+      "coverage_status": {
+        "partial": 421618,
+        "complete": 273296,
+        "none": 170235
+      },
+      "threshold_status": {
+        "ok": 865149
+      },
+      "datum_status": {
+        "ok": 839961,
+        "unresolved": 13082,
+        "no_datum_reference": 12104,
+        "mixed_within_day": 2
+      },
+      "gauges_with_eligible_days": 132
+    },
+    "delivery": {
+      "source": "Central Water Commission (CWC) river water levels, National Water Data Portal (NWDP, NWIC) CKAN packages d951a09c-6cf8-470e-be77-e80116f13d34 (Manual - Hourly) and 68600163-c5a0-4327-aa1a-fa7157b86cce (Telemetry - Hourly), downloaded by Member 2 on 2026-11-14 and 2026-12-02; converted to the TerraSense contract by backend/forecast/cwc/nwdp.py",
+      "licence": "NWDP licence field: Other (Open)",
+      "delivered_on": "2026-12-02",
+      "period": "1991-01-01 to 2026-12-01 (Manual stream; 137 of 155 INDOFLOODS gauges)"
+    },
+    "training_readiness": {
+      "occurrence_24h": {
+        "task": "occurrence",
+        "horizon_h": 24,
+        "title": "Occurrence classification, 24 h",
+        "status": "requirements_met_pending_review",
+        "status_text": "Minimum data requirements met; awaiting team review (training not approved)",
+        "training_approved": false,
+        "counts": {
+          "candidate_samples": 865266,
+          "positive": 20857,
+          "negative": 177916,
+          "unknown": 606463,
+          "labelled_but_no_rainfall": 60030
+        },
+        "exclusions": {
+          "unknown_by_primary_reason": {
+            "missing_observations": 585237,
+            "quality": 19833,
+            "datum": 1393
+          },
+          "unknown_with_condition": {
+            "missing_observations": 585237,
+            "quality": 34049,
+            "datum": 25734,
+            "threshold": 0
+          },
+          "excluded_missing_rainfall": 60030,
+          "unknown_without_rainfall": 77357,
+          "source_stream_mismatch": "0 by construction: labels use the Manual stream only; Telemetry never completes a window"
+        },
+        "by_block": {
+          "train": {
+            "positive": 5791,
+            "negative": 4662,
+            "unknown": 200739,
+            "positive_episodes": 978
+          },
+          "validation": {
+            "positive": 1595,
+            "negative": 23058,
+            "unknown": 99010,
+            "positive_episodes": 341
+          },
+          "test": {
+            "positive": 8397,
+            "negative": 86855,
+            "unknown": 140676,
+            "positive_episodes": 1237
+          },
+          "gap": {
+            "positive": 89,
+            "negative": 282,
+            "unknown": 9618
+          },
+          "outside": {
+            "positive": 4985,
+            "negative": 63059,
+            "unknown": 156420
+          }
+        },
+        "coverage": {
+          "positive": {
+            "samples": 20857,
+            "gauges": 131,
+            "stations": 129,
+            "independent_episodes": 3332
+          },
+          "negative": {
+            "samples": 177916,
+            "gauges": 132,
+            "stations": 130
+          },
+          "train": {
+            "positive_episodes": 978,
+            "positive_stations": 28,
+            "negative_stations": 8
+          }
+        },
+        "review_notes": [
+          "Training block: 5791 positives at 28 stations vs 4662 negatives at 8 stations. Negatives need all 24 hourly Manual readings on every touched day; if hourly reading was mainly done during flood watch, complete days (and so negatives) are a biased sample. Review before training.",
+          "Stations with the highest share of good 08:00 readings at or above the warning level (a warning level is normally rarely reached; a high share suggests a datum or warning-level mismatch or a regulated site): 617: 52%, 370: 48%, 626: 38%, 97: 33%, 243: 33%, 175: 22%, 372: 21%, 394: 14%, 877: 11%, 560: 9%. Not filtered; for team review."
+        ],
+        "by_station": {
+          "130": {
+            "positive": 72,
+            "negative": 1286
+          },
+          "162": {
+            "positive": 32,
+            "negative": 1329
+          },
+          "175": {
+            "positive": 648,
+            "negative": 1152
+          },
+          "180": {
+            "positive": 3,
+            "negative": 1138
+          },
+          "19": {
+            "positive": 88,
+            "negative": 1159
+          },
+          "196": {
+            "positive": 0,
+            "negative": 1273
+          },
+          "208": {
+            "positive": 98,
+            "negative": 2526
+          },
+          "243": {
+            "positive": 1157,
+            "negative": 859
+          },
+          "29": {
+            "positive": 118,
+            "negative": 1413
+          },
+          "308": {
+            "positive": 10,
+            "negative": 1417
+          },
+          "31": {
+            "positive": 81,
+            "negative": 1183
+          },
+          "318": {
+            "positive": 28,
+            "negative": 1684
+          },
+          "319": {
+            "positive": 357,
+            "negative": 1482
+          },
+          "32": {
+            "positive": 49,
+            "negative": 1551
+          },
+          "324": {
+            "positive": 68,
+            "negative": 3392
+          },
+          "329": {
+            "positive": 22,
+            "negative": 1461
+          },
+          "338": {
+            "positive": 25,
+            "negative": 1543
+          },
+          "345": {
+            "positive": 1,
+            "negative": 1140
+          },
+          "346": {
+            "positive": 31,
+            "negative": 1578
+          },
+          "349": {
+            "positive": 836,
+            "negative": 1737
+          },
+          "355": {
+            "positive": 136,
+            "negative": 1755
+          },
+          "361": {
+            "positive": 973,
+            "negative": 1214
+          },
+          "363": {
+            "positive": 35,
+            "negative": 1025
+          },
+          "364": {
+            "positive": 331,
+            "negative": 1542
+          },
+          "367": {
+            "positive": 60,
+            "negative": 0
+          },
+          "369": {
+            "positive": 92,
+            "negative": 3222
+          },
+          "370": {
+            "positive": 1106,
+            "negative": 454
+          },
+          "372": {
+            "positive": 1759,
+            "negative": 1577
+          },
+          "376": {
+            "positive": 15,
+            "negative": 1547
+          },
+          "388": {
+            "positive": 106,
+            "negative": 1484
+          },
+          "391": {
+            "positive": 8,
+            "negative": 1528
+          },
+          "394": {
+            "positive": 1847,
+            "negative": 1224
+          },
+          "395": {
+            "positive": 17,
+            "negative": 1313
+          },
+          "396": {
+            "positive": 150,
+            "negative": 1437
+          },
+          "397": {
+            "positive": 260,
+            "negative": 1091
+          },
+          "399": {
+            "positive": 1,
+            "negative": 1007
+          },
+          "403": {
+            "positive": 18,
+            "negative": 1714
+          },
+          "404": {
+            "positive": 4,
+            "negative": 987
+          },
+          "406": {
+            "positive": 54,
+            "negative": 980
+          },
+          "407": {
+            "positive": 16,
+            "negative": 1766
+          },
+          "411": {
+            "positive": 7,
+            "negative": 1563
+          },
+          "412": {
+            "positive": 202,
+            "negative": 1282
+          },
+          "414": {
+            "positive": 8,
+            "negative": 1665
+          },
+          "415": {
+            "positive": 2,
+            "negative": 1723
+          },
+          "417": {
+            "positive": 13,
+            "negative": 1694
+          },
+          "420": {
+            "positive": 6,
+            "negative": 1381
+          },
+          "421": {
+            "positive": 23,
+            "negative": 898
+          },
+          "422": {
+            "positive": 22,
+            "negative": 1011
+          },
+          "423": {
+            "positive": 44,
+            "negative": 1433
+          },
+          "426": {
+            "positive": 12,
+            "negative": 918
+          },
+          "427": {
+            "positive": 411,
+            "negative": 1542
+          },
+          "428": {
+            "positive": 39,
+            "negative": 1387
+          },
+          "429": {
+            "positive": 387,
+            "negative": 1417
+          },
+          "430": {
+            "positive": 4,
+            "negative": 1541
+          },
+          "431": {
+            "positive": 18,
+            "negative": 1649
+          },
+          "434": {
+            "positive": 93,
+            "negative": 984
+          },
+          "438": {
+            "positive": 48,
+            "negative": 1606
+          },
+          "440": {
+            "positive": 77,
+            "negative": 1698
+          },
+          "441": {
+            "positive": 4,
+            "negative": 1706
+          },
+          "445": {
+            "positive": 6,
+            "negative": 954
+          },
+          "446": {
+            "positive": 5,
+            "negative": 1234
+          },
+          "472": {
+            "positive": 46,
+            "negative": 2377
+          },
+          "485": {
+            "positive": 38,
+            "negative": 893
+          },
+          "526": {
+            "positive": 11,
+            "negative": 1436
+          },
+          "544": {
+            "positive": 32,
+            "negative": 1483
+          },
+          "560": {
+            "positive": 369,
+            "negative": 1071
+          },
+          "562": {
+            "positive": 72,
+            "negative": 2738
+          },
+          "571": {
+            "positive": 24,
+            "negative": 1358
+          },
+          "585": {
+            "positive": 18,
+            "negative": 1265
+          },
+          "589": {
+            "positive": 70,
+            "negative": 1391
+          },
+          "596": {
+            "positive": 35,
+            "negative": 1004
+          },
+          "602": {
+            "positive": 7,
+            "negative": 928
+          },
+          "603": {
+            "positive": 3,
+            "negative": 1368
+          },
+          "609": {
+            "positive": 20,
+            "negative": 1426
+          },
+          "612": {
+            "positive": 10,
+            "negative": 1166
+          },
+          "617": {
+            "positive": 1900,
+            "negative": 754
+          },
+          "626": {
+            "positive": 615,
+            "negative": 0
+          },
+          "635": {
+            "positive": 35,
+            "negative": 1407
+          },
+          "640": {
+            "positive": 12,
+            "negative": 1606
+          },
+          "642": {
+            "positive": 33,
+            "negative": 1182
+          },
+          "643": {
+            "positive": 127,
+            "negative": 1159
+          },
+          "645": {
+            "positive": 16,
+            "negative": 1436
+          },
+          "646": {
+            "positive": 125,
+            "negative": 1025
+          },
+          "648": {
+            "positive": 4,
+            "negative": 644
+          },
+          "650": {
+            "positive": 34,
+            "negative": 1502
+          },
+          "654": {
+            "positive": 8,
+            "negative": 1378
+          },
+          "656": {
+            "positive": 19,
+            "negative": 738
+          },
+          "665": {
+            "positive": 216,
+            "negative": 859
+          },
+          "668": {
+            "positive": 9,
+            "negative": 1045
+          },
+          "678": {
+            "positive": 31,
+            "negative": 1460
+          },
+          "681": {
+            "positive": 19,
+            "negative": 1409
+          },
+          "682": {
+            "positive": 8,
+            "negative": 1102
+          },
+          "684": {
+            "positive": 12,
+            "negative": 1326
+          },
+          "694": {
+            "positive": 66,
+            "negative": 1393
+          },
+          "707": {
+            "positive": 58,
+            "negative": 1419
+          },
+          "715": {
+            "positive": 70,
+            "negative": 1382
+          },
+          "724": {
+            "positive": 32,
+            "negative": 1355
+          },
+          "727": {
+            "positive": 56,
+            "negative": 1362
+          },
+          "731": {
+            "positive": 76,
+            "negative": 1426
+          },
+          "734": {
+            "positive": 79,
+            "negative": 1236
+          },
+          "739": {
+            "positive": 32,
+            "negative": 1425
+          },
+          "759": {
+            "positive": 90,
+            "negative": 1421
+          },
+          "768": {
+            "positive": 152,
+            "negative": 1312
+          },
+          "786": {
+            "positive": 161,
+            "negative": 1367
+          },
+          "814": {
+            "positive": 7,
+            "negative": 840
+          },
+          "830": {
+            "positive": 61,
+            "negative": 1485
+          },
+          "832": {
+            "positive": 21,
+            "negative": 1329
+          },
+          "833": {
+            "positive": 55,
+            "negative": 1076
+          },
+          "836": {
+            "positive": 9,
+            "negative": 1960
+          },
+          "844": {
+            "positive": 0,
+            "negative": 1569
+          },
+          "846": {
+            "positive": 444,
+            "negative": 1050
+          },
+          "85": {
+            "positive": 37,
+            "negative": 994
+          },
+          "852": {
+            "positive": 925,
+            "negative": 1116
+          },
+          "858": {
+            "positive": 30,
+            "negative": 1844
+          },
+          "861": {
+            "positive": 0,
+            "negative": 1721
+          },
+          "872": {
+            "positive": 114,
+            "negative": 1437
+          },
+          "877": {
+            "positive": 285,
+            "negative": 0
+          },
+          "879": {
+            "positive": 14,
+            "negative": 1697
+          },
+          "884": {
+            "positive": 57,
+            "negative": 1980
+          },
+          "885": {
+            "positive": 13,
+            "negative": 1509
+          },
+          "889": {
+            "positive": 2,
+            "negative": 1442
+          },
+          "890": {
+            "positive": 51,
+            "negative": 1515
+          },
+          "896": {
+            "positive": 25,
+            "negative": 1705
+          },
+          "898": {
+            "positive": 0,
+            "negative": 1515
+          },
+          "913": {
+            "positive": 13,
+            "negative": 607
+          },
+          "916": {
+            "positive": 59,
+            "negative": 812
+          },
+          "917": {
+            "positive": 11,
+            "negative": 1434
+          },
+          "922": {
+            "positive": 61,
+            "negative": 1123
+          },
+          "925": {
+            "positive": 87,
+            "negative": 1083
+          },
+          "926": {
+            "positive": 11,
+            "negative": 921
+          },
+          "939": {
+            "positive": 300,
+            "negative": 1122
+          },
+          "943": {
+            "positive": 91,
+            "negative": 1192
+          },
+          "97": {
+            "positive": 1081,
+            "negative": 348
+          }
+        },
+        "requirements": [
+          {
+            "id": "validated_real_observations",
+            "requirement": "A real CWC delivery has passed validation and its files still match their hashes",
+            "justification": "Labels may only come from validated observations; test fixtures are never training data.",
+            "met": true
+          },
+          {
+            "id": "positive_examples",
+            "requirement": "At least one eligible positive example",
+            "justification": "A classifier cannot be trained or evaluated without the positive class; positives need a good reading at or above the warning level in force that day, on a gauge-day with consistent counts and resolved datum.",
+            "met": true
+          },
+          {
+            "id": "negative_examples",
+            "requirement": "At least one eligible negative example",
+            "justification": "Negatives need every touched gauge-day complete and clean; unknown is never counted as negative.",
+            "met": true
+          },
+          {
+            "id": "both_classes_in_every_block",
+            "requirement": "Positives and negatives in each of the train (1991-2010), validation (2011-2015) and test (2016-2020) blocks",
+            "justification": "Model selection uses the validation block and the final report uses the test block; precision, recall and PR-AUC are undefined in a block that lacks a class.",
+            "met": true
+          },
+          {
+            "id": "training_positive_diversity",
+            "requirement": "Training positives from at least 2 independent episodes and at least 2 physical stations",
+            "justification": "2 is the smallest number at which representation 'across episodes' and 'across gauges' exists at all; with 1, every positive shares a single hydrograph. Whether the reported counts are adequate beyond this is a team decision.",
+            "met": true
+          },
+          {
+            "id": "training_negative_diversity",
+            "requirement": "Training negatives from at least 2 physical stations",
+            "justification": "Same reasoning: with 1 station the negative class describes a single gauge.",
+            "met": true
+          }
+        ],
+        "target": "Whether any valid Manual reading in (08:00 on D, 08:00 on D + H] reaches the warning level in force; negative only when every hour of every touched day was observed, clean and below warning",
+        "blockers": [],
+        "counted_from_test_fixture": false
+      },
+      "level_24h": {
+        "task": "level",
+        "horizon_h": 24,
+        "title": "River-level regression, 24 h",
+        "status": "requirements_met_pending_review",
+        "status_text": "Minimum data requirements met; awaiting team review (training not approved)",
+        "training_approved": false,
+        "counts": {
+          "candidate_samples": 865149,
+          "usable": 528637,
+          "excluded": 336512,
+          "stage_only_valid_without_rainfall": 122840
+        },
+        "exclusions": {
+          "excluded_origin_missing": 177070,
+          "excluded_origin_quality": 22814,
+          "excluded_target_missing": 5613,
+          "excluded_target_quality": 5019,
+          "excluded_stream_mismatch": 3145,
+          "excluded_datum": 11,
+          "excluded_rainfall_unavailable": 122840
+        },
+        "by_block": {
+          "train": {
+            "usable": 146165,
+            "near_warning": 15669,
+            "excluded": {
+              "origin_missing": 54518,
+              "origin_quality": 7661,
+              "target_missing": 436,
+              "target_quality": 2353,
+              "stream_mismatch": 0,
+              "datum": 0,
+              "rainfall_unavailable": 42
+            }
+          },
+          "validation": {
+            "usable": 56979,
+            "near_warning": 4583,
+            "excluded": {
+              "origin_missing": 62663,
+              "origin_quality": 2865,
+              "target_missing": 416,
+              "target_quality": 419,
+              "stream_mismatch": 256,
+              "datum": 1,
+              "rainfall_unavailable": 0
+            }
+          },
+          "test": {
+            "usable": 180973,
+            "near_warning": 17948,
+            "excluded": {
+              "origin_missing": 38624,
+              "origin_quality": 11510,
+              "target_missing": 2097,
+              "target_quality": 2113,
+              "stream_mismatch": 591,
+              "datum": 5,
+              "rainfall_unavailable": 0
+            }
+          },
+          "gap": {
+            "usable": 5368
+          },
+          "outside": {
+            "usable": 139152
+          }
+        },
+        "coverage": {
+          "usable": {
+            "samples": 528637,
+            "gauges": 136,
+            "stations": 134
+          },
+          "train": {
+            "stations": 33
+          },
+          "near_warning_samples": 51425
+        },
+        "review_notes": [
+          "The target is one scheduled reading (08:00 on D + H/24), not the maximum during the window; a flood peak between readings is not represented.",
+          "122840 otherwise valid pairs lack IPED rainfall (IPED ends 2023-12-31); they are kept as stage-only pairs and not counted as usable."
+        ],
+        "by_station": {
+          "130": {
+            "usable": 3041
+          },
+          "162": {
+            "usable": 2926
+          },
+          "175": {
+            "usable": 3406
+          },
+          "180": {
+            "usable": 1434
+          },
+          "19": {
+            "usable": 2938
+          },
+          "196": {
+            "usable": 2501
+          },
+          "208": {
+            "usable": 5632
+          },
+          "243": {
+            "usable": 3402
+          },
+          "29": {
+            "usable": 3305
+          },
+          "308": {
+            "usable": 3036
+          },
+          "31": {
+            "usable": 2758
+          },
+          "318": {
+            "usable": 11061
+          },
+          "319": {
+            "usable": 6274
+          },
+          "32": {
+            "usable": 5202
+          },
+          "324": {
+            "usable": 9495
+          },
+          "329": {
+            "usable": 3297
+          },
+          "338": {
+            "usable": 3523
+          },
+          "345": {
+            "usable": 2152
+          },
+          "346": {
+            "usable": 2958
+          },
+          "349": {
+            "usable": 8720
+          },
+          "355": {
+            "usable": 6394
+          },
+          "361": {
+            "usable": 9975
+          },
+          "363": {
+            "usable": 2289
+          },
+          "364": {
+            "usable": 10980
+          },
+          "367": {
+            "usable": 1202
+          },
+          "369": {
+            "usable": 9179
+          },
+          "370": {
+            "usable": 1662
+          },
+          "372": {
+            "usable": 7011
+          },
+          "376": {
+            "usable": 3502
+          },
+          "388": {
+            "usable": 3560
+          },
+          "391": {
+            "usable": 3509
+          },
+          "394": {
+            "usable": 11100
+          },
+          "395": {
+            "usable": 3100
+          },
+          "396": {
+            "usable": 3182
+          },
+          "397": {
+            "usable": 8857
+          },
+          "399": {
+            "usable": 1612
+          },
+          "403": {
+            "usable": 2611
+          },
+          "404": {
+            "usable": 1618
+          },
+          "406": {
+            "usable": 1728
+          },
+          "407": {
+            "usable": 2460
+          },
+          "411": {
+            "usable": 2932
+          },
+          "412": {
+            "usable": 2483
+          },
+          "414": {
+            "usable": 2527
+          },
+          "415": {
+            "usable": 2664
+          },
+          "417": {
+            "usable": 2621
+          },
+          "420": {
+            "usable": 2682
+          },
+          "421": {
+            "usable": 1570
+          },
+          "422": {
+            "usable": 1700
+          },
+          "423": {
+            "usable": 11903
+          },
+          "426": {
+            "usable": 1582
+          },
+          "427": {
+            "usable": 11867
+          },
+          "428": {
+            "usable": 2633
+          },
+          "429": {
+            "usable": 11851
+          },
+          "430": {
+            "usable": 2910
+          },
+          "431": {
+            "usable": 2727
+          },
+          "434": {
+            "usable": 1715
+          },
+          "438": {
+            "usable": 11604
+          },
+          "440": {
+            "usable": 11936
+          },
+          "441": {
+            "usable": 2635
+          },
+          "445": {
+            "usable": 1588
+          },
+          "446": {
+            "usable": 2681
+          },
+          "472": {
+            "usable": 3983
+          },
+          "485": {
+            "usable": 1957
+          },
+          "526": {
+            "usable": 3038
+          },
+          "544": {
+            "usable": 3529
+          },
+          "560": {
+            "usable": 2753
+          },
+          "562": {
+            "usable": 5582
+          },
+          "571": {
+            "usable": 3217
+          },
+          "585": {
+            "usable": 2801
+          },
+          "589": {
+            "usable": 7975
+          },
+          "596": {
+            "usable": 2587
+          },
+          "602": {
+            "usable": 2609
+          },
+          "603": {
+            "usable": 3551
+          },
+          "609": {
+            "usable": 3295
+          },
+          "612": {
+            "usable": 3370
+          },
+          "617": {
+            "usable": 2736
+          },
+          "626": {
+            "usable": 1405
+          },
+          "635": {
+            "usable": 3285
+          },
+          "640": {
+            "usable": 2782
+          },
+          "642": {
+            "usable": 2237
+          },
+          "643": {
+            "usable": 2517
+          },
+          "645": {
+            "usable": 3225
+          },
+          "646": {
+            "usable": 2262
+          },
+          "648": {
+            "usable": 1255
+          },
+          "650": {
+            "usable": 2953
+          },
+          "654": {
+            "usable": 2361
+          },
+          "656": {
+            "usable": 1534
+          },
+          "665": {
+            "usable": 2427
+          },
+          "668": {
+            "usable": 2312
+          },
+          "678": {
+            "usable": 3433
+          },
+          "679": {
+            "usable": 2427
+          },
+          "681": {
+            "usable": 2390
+          },
+          "682": {
+            "usable": 2217
+          },
+          "684": {
+            "usable": 7948
+          },
+          "694": {
+            "usable": 2933
+          },
+          "707": {
+            "usable": 3022
+          },
+          "715": {
+            "usable": 8393
+          },
+          "724": {
+            "usable": 2885
+          },
+          "727": {
+            "usable": 2938
+          },
+          "731": {
+            "usable": 2928
+          },
+          "734": {
+            "usable": 3244
+          },
+          "739": {
+            "usable": 3049
+          },
+          "759": {
+            "usable": 11377
+          },
+          "768": {
+            "usable": 2953
+          },
+          "786": {
+            "usable": 3402
+          },
+          "814": {
+            "usable": 1684
+          },
+          "830": {
+            "usable": 2722
+          },
+          "832": {
+            "usable": 2107
+          },
+          "833": {
+            "usable": 1830
+          },
+          "836": {
+            "usable": 2930
+          },
+          "844": {
+            "usable": 2562
+          },
+          "846": {
+            "usable": 2490
+          },
+          "85": {
+            "usable": 2303
+          },
+          "852": {
+            "usable": 9195
+          },
+          "858": {
+            "usable": 10514
+          },
+          "861": {
+            "usable": 2384
+          },
+          "872": {
+            "usable": 2682
+          },
+          "877": {
+            "usable": 2184
+          },
+          "879": {
+            "usable": 2683
+          },
+          "884": {
+            "usable": 2728
+          },
+          "885": {
+            "usable": 4140
+          },
+          "889": {
+            "usable": 2486
+          },
+          "890": {
+            "usable": 9421
+          },
+          "896": {
+            "usable": 7535
+          },
+          "898": {
+            "usable": 2610
+          },
+          "913": {
+            "usable": 3096
+          },
+          "916": {
+            "usable": 1182
+          },
+          "917": {
+            "usable": 3273
+          },
+          "922": {
+            "usable": 3029
+          },
+          "925": {
+            "usable": 2519
+          },
+          "926": {
+            "usable": 2062
+          },
+          "939": {
+            "usable": 2817
+          },
+          "943": {
+            "usable": 3023
+          },
+          "97": {
+            "usable": 1966
+          }
+        },
+        "requirements": [
+          {
+            "id": "validated_real_observations",
+            "requirement": "A real CWC delivery has passed validation and its files still match their hashes",
+            "justification": "Targets and the current-level input may only come from validated observations; test fixtures never count.",
+            "met": true
+          },
+          {
+            "id": "usable_samples",
+            "requirement": "At least one sample with a valid target and a current-level input",
+            "justification": "The target is the next scheduled 08:00 Manual reading (targets.py) and the current level is the exact 08:00 reading on the issue day, same gauge, same stream, good quality, same datum, with IPED rainfall available; persistence and the model need both.",
+            "met": true
+          },
+          {
+            "id": "samples_in_every_block",
+            "requirement": "Usable samples in each of the train, validation and test blocks",
+            "justification": "Fitting uses train, model selection validation, and the final report test.",
+            "met": true
+          },
+          {
+            "id": "training_station_diversity",
+            "requirement": "Training samples from at least 2 physical stations",
+            "justification": "2 is the smallest number at which representation across gauges exists; adequacy beyond it is a team decision.",
+            "met": true
+          },
+          {
+            "id": "near_warning_samples",
+            "requirement": "Validation and test each contain at least one usable sample within 1 m below the warning level or above it",
+            "justification": "The registered metric 'near-warning MAE' (evaluation.regression_metrics, near_warning_m = 1.0) is undefined without them.",
+            "met": true
+          }
+        ],
+        "target": "River level at the next scheduled 08:00 IST Manual reading, 24 h after issue (metres, CWC Reduced Level). Not the maximum level during the 24 hours.",
+        "blockers": [],
+        "counted_from_test_fixture": false
+      },
+      "occurrence_48h": {
+        "task": "occurrence",
+        "horizon_h": 48,
+        "title": "Occurrence classification, 48 h",
+        "status": "requirements_met_pending_review",
+        "status_text": "Minimum data requirements met; awaiting team review (training not approved)",
+        "training_approved": false,
+        "counts": {
+          "candidate_samples": 865403,
+          "positive": 24231,
+          "negative": 171687,
+          "unknown": 611276,
+          "labelled_but_no_rainfall": 58209
+        },
+        "exclusions": {
+          "unknown_by_primary_reason": {
+            "missing_observations": 588735,
+            "quality": 21214,
+            "datum": 1327
+          },
+          "unknown_with_condition": {
+            "missing_observations": 588735,
+            "quality": 37441,
+            "datum": 26208,
+            "threshold": 0
+          },
+          "excluded_missing_rainfall": 58209,
+          "unknown_without_rainfall": 79199,
+          "source_stream_mismatch": "0 by construction: labels use the Manual stream only; Telemetry never completes a window"
+        },
+        "by_block": {
+          "train": {
+            "positive": 6769,
+            "negative": 4296,
+            "unknown": 200153,
+            "positive_episodes": 823
+          },
+          "validation": {
+            "positive": 1946,
+            "negative": 22408,
+            "unknown": 99383,
+            "positive_episodes": 288
+          },
+          "test": {
+            "positive": 9649,
+            "negative": 83188,
+            "unknown": 143107,
+            "positive_episodes": 1006
+          },
+          "gap": {
+            "positive": 105,
+            "negative": 276,
+            "unknown": 9608
+          },
+          "outside": {
+            "positive": 5762,
+            "negative": 61519,
+            "unknown": 159025
+          }
+        },
+        "coverage": {
+          "positive": {
+            "samples": 24231,
+            "gauges": 131,
+            "stations": 129,
+            "independent_episodes": 2755
+          },
+          "negative": {
+            "samples": 171687,
+            "gauges": 132,
+            "stations": 130
+          },
+          "train": {
+            "positive_episodes": 823,
+            "positive_stations": 28,
+            "negative_stations": 8
+          }
+        },
+        "review_notes": [
+          "Training block: 6769 positives at 28 stations vs 4296 negatives at 8 stations. Negatives need all 24 hourly Manual readings on every touched day; if hourly reading was mainly done during flood watch, complete days (and so negatives) are a biased sample. Review before training.",
+          "Stations with the highest share of good 08:00 readings at or above the warning level (a warning level is normally rarely reached; a high share suggests a datum or warning-level mismatch or a regulated site): 617: 52%, 370: 48%, 626: 38%, 97: 33%, 243: 33%, 175: 22%, 372: 21%, 394: 14%, 877: 11%, 560: 9%. Not filtered; for team review."
+        ],
+        "by_station": {
+          "130": {
+            "positive": 93,
+            "negative": 1218
+          },
+          "162": {
+            "positive": 51,
+            "negative": 1255
+          },
+          "175": {
+            "positive": 657,
+            "negative": 1134
+          },
+          "180": {
+            "positive": 6,
+            "negative": 1040
+          },
+          "19": {
+            "positive": 105,
+            "negative": 1116
+          },
+          "196": {
+            "positive": 0,
+            "negative": 1203
+          },
+          "208": {
+            "positive": 142,
+            "negative": 2346
+          },
+          "243": {
+            "positive": 1173,
+            "negative": 839
+          },
+          "29": {
+            "positive": 149,
+            "negative": 1336
+          },
+          "308": {
+            "positive": 16,
+            "negative": 1394
+          },
+          "31": {
+            "positive": 98,
+            "negative": 1156
+          },
+          "318": {
+            "positive": 46,
+            "negative": 1644
+          },
+          "319": {
+            "positive": 435,
+            "negative": 1407
+          },
+          "32": {
+            "positive": 69,
+            "negative": 1438
+          },
+          "324": {
+            "positive": 90,
+            "negative": 3231
+          },
+          "329": {
+            "positive": 29,
+            "negative": 1435
+          },
+          "338": {
+            "positive": 31,
+            "negative": 1504
+          },
+          "345": {
+            "positive": 2,
+            "negative": 1129
+          },
+          "346": {
+            "positive": 50,
+            "negative": 1526
+          },
+          "349": {
+            "positive": 997,
+            "negative": 1565
+          },
+          "355": {
+            "positive": 170,
+            "negative": 1658
+          },
+          "361": {
+            "positive": 1163,
+            "negative": 1122
+          },
+          "363": {
+            "positive": 50,
+            "negative": 980
+          },
+          "364": {
+            "positive": 428,
+            "negative": 1474
+          },
+          "367": {
+            "positive": 72,
+            "negative": 0
+          },
+          "369": {
+            "positive": 121,
+            "negative": 3092
+          },
+          "370": {
+            "positive": 1246,
+            "negative": 442
+          },
+          "372": {
+            "positive": 1838,
+            "negative": 1526
+          },
+          "376": {
+            "positive": 18,
+            "negative": 1511
+          },
+          "388": {
+            "positive": 145,
+            "negative": 1420
+          },
+          "391": {
+            "positive": 9,
+            "negative": 1484
+          },
+          "394": {
+            "positive": 2099,
+            "negative": 1128
+          },
+          "395": {
+            "positive": 20,
+            "negative": 1277
+          },
+          "396": {
+            "positive": 199,
+            "negative": 1358
+          },
+          "397": {
+            "positive": 317,
+            "negative": 1050
+          },
+          "399": {
+            "positive": 2,
+            "negative": 995
+          },
+          "403": {
+            "positive": 29,
+            "negative": 1663
+          },
+          "404": {
+            "positive": 6,
+            "negative": 966
+          },
+          "406": {
+            "positive": 74,
+            "negative": 949
+          },
+          "407": {
+            "positive": 23,
+            "negative": 1739
+          },
+          "411": {
+            "positive": 9,
+            "negative": 1492
+          },
+          "412": {
+            "positive": 241,
+            "negative": 1251
+          },
+          "414": {
+            "positive": 10,
+            "negative": 1617
+          },
+          "415": {
+            "positive": 3,
+            "negative": 1679
+          },
+          "417": {
+            "positive": 17,
+            "negative": 1645
+          },
+          "420": {
+            "positive": 8,
+            "negative": 1339
+          },
+          "421": {
+            "positive": 29,
+            "negative": 863
+          },
+          "422": {
+            "positive": 32,
+            "negative": 997
+          },
+          "423": {
+            "positive": 68,
+            "negative": 1401
+          },
+          "426": {
+            "positive": 19,
+            "negative": 876
+          },
+          "427": {
+            "positive": 548,
+            "negative": 1475
+          },
+          "428": {
+            "positive": 51,
+            "negative": 1326
+          },
+          "429": {
+            "positive": 512,
+            "negative": 1354
+          },
+          "430": {
+            "positive": 6,
+            "negative": 1465
+          },
+          "431": {
+            "positive": 26,
+            "negative": 1600
+          },
+          "434": {
+            "positive": 113,
+            "negative": 957
+          },
+          "438": {
+            "positive": 68,
+            "negative": 1553
+          },
+          "440": {
+            "positive": 105,
+            "negative": 1668
+          },
+          "441": {
+            "positive": 5,
+            "negative": 1661
+          },
+          "445": {
+            "positive": 9,
+            "negative": 929
+          },
+          "446": {
+            "positive": 7,
+            "negative": 1168
+          },
+          "472": {
+            "positive": 64,
+            "negative": 2342
+          },
+          "485": {
+            "positive": 56,
+            "negative": 859
+          },
+          "526": {
+            "positive": 16,
+            "negative": 1395
+          },
+          "544": {
+            "positive": 49,
+            "negative": 1457
+          },
+          "560": {
+            "positive": 430,
+            "negative": 979
+          },
+          "562": {
+            "positive": 112,
+            "negative": 2564
+          },
+          "571": {
+            "positive": 34,
+            "negative": 1320
+          },
+          "585": {
+            "positive": 32,
+            "negative": 1174
+          },
+          "589": {
+            "positive": 84,
+            "negative": 1364
+          },
+          "596": {
+            "positive": 50,
+            "negative": 946
+          },
+          "602": {
+            "positive": 11,
+            "negative": 889
+          },
+          "603": {
+            "positive": 4,
+            "negative": 1345
+          },
+          "609": {
+            "positive": 26,
+            "negative": 1394
+          },
+          "612": {
+            "positive": 13,
+            "negative": 1124
+          },
+          "617": {
+            "positive": 1940,
+            "negative": 700
+          },
+          "626": {
+            "positive": 639,
+            "negative": 0
+          },
+          "635": {
+            "positive": 48,
+            "negative": 1359
+          },
+          "640": {
+            "positive": 17,
+            "negative": 1578
+          },
+          "642": {
+            "positive": 36,
+            "negative": 1163
+          },
+          "643": {
+            "positive": 145,
+            "negative": 1113
+          },
+          "645": {
+            "positive": 26,
+            "negative": 1390
+          },
+          "646": {
+            "positive": 161,
+            "negative": 983
+          },
+          "648": {
+            "positive": 7,
+            "negative": 631
+          },
+          "650": {
+            "positive": 50,
+            "negative": 1447
+          },
+          "654": {
+            "positive": 10,
+            "negative": 1363
+          },
+          "656": {
+            "positive": 21,
+            "negative": 724
+          },
+          "665": {
+            "positive": 263,
+            "negative": 798
+          },
+          "668": {
+            "positive": 15,
+            "negative": 1026
+          },
+          "678": {
+            "positive": 37,
+            "negative": 1438
+          },
+          "681": {
+            "positive": 22,
+            "negative": 1392
+          },
+          "682": {
+            "positive": 11,
+            "negative": 1089
+          },
+          "684": {
+            "positive": 16,
+            "negative": 1305
+          },
+          "694": {
+            "positive": 93,
+            "negative": 1344
+          },
+          "707": {
+            "positive": 71,
+            "negative": 1393
+          },
+          "715": {
+            "positive": 97,
+            "negative": 1352
+          },
+          "724": {
+            "positive": 51,
+            "negative": 1314
+          },
+          "727": {
+            "positive": 79,
+            "negative": 1322
+          },
+          "731": {
+            "positive": 94,
+            "negative": 1392
+          },
+          "734": {
+            "positive": 99,
+            "negative": 1193
+          },
+          "739": {
+            "positive": 45,
+            "negative": 1390
+          },
+          "759": {
+            "positive": 123,
+            "negative": 1390
+          },
+          "768": {
+            "positive": 190,
+            "negative": 1264
+          },
+          "786": {
+            "positive": 176,
+            "negative": 1337
+          },
+          "814": {
+            "positive": 11,
+            "negative": 810
+          },
+          "830": {
+            "positive": 71,
+            "negative": 1454
+          },
+          "832": {
+            "positive": 28,
+            "negative": 1307
+          },
+          "833": {
+            "positive": 76,
+            "negative": 1043
+          },
+          "836": {
+            "positive": 13,
+            "negative": 1928
+          },
+          "844": {
+            "positive": 0,
+            "negative": 1547
+          },
+          "846": {
+            "positive": 677,
+            "negative": 834
+          },
+          "85": {
+            "positive": 54,
+            "negative": 945
+          },
+          "852": {
+            "positive": 1018,
+            "negative": 1084
+          },
+          "858": {
+            "positive": 43,
+            "negative": 1798
+          },
+          "861": {
+            "positive": 0,
+            "negative": 1682
+          },
+          "872": {
+            "positive": 134,
+            "negative": 1400
+          },
+          "877": {
+            "positive": 304,
+            "negative": 0
+          },
+          "879": {
+            "positive": 18,
+            "negative": 1677
+          },
+          "884": {
+            "positive": 68,
+            "negative": 1935
+          },
+          "885": {
+            "positive": 20,
+            "negative": 1474
+          },
+          "889": {
+            "positive": 4,
+            "negative": 1424
+          },
+          "890": {
+            "positive": 78,
+            "negative": 1479
+          },
+          "896": {
+            "positive": 47,
+            "negative": 1662
+          },
+          "898": {
+            "positive": 0,
+            "negative": 1488
+          },
+          "913": {
+            "positive": 20,
+            "negative": 567
+          },
+          "916": {
+            "positive": 78,
+            "negative": 773
+          },
+          "917": {
+            "positive": 13,
+            "negative": 1403
+          },
+          "922": {
+            "positive": 78,
+            "negative": 1074
+          },
+          "925": {
+            "positive": 103,
+            "negative": 1045
+          },
+          "926": {
+            "positive": 19,
+            "negative": 894
+          },
+          "939": {
+            "positive": 319,
+            "negative": 1073
+          },
+          "943": {
+            "positive": 112,
+            "negative": 1140
+          },
+          "97": {
+            "positive": 1108,
+            "negative": 339
+          }
+        },
+        "requirements": [
+          {
+            "id": "validated_real_observations",
+            "requirement": "A real CWC delivery has passed validation and its files still match their hashes",
+            "justification": "Labels may only come from validated observations; test fixtures are never training data.",
+            "met": true
+          },
+          {
+            "id": "positive_examples",
+            "requirement": "At least one eligible positive example",
+            "justification": "A classifier cannot be trained or evaluated without the positive class; positives need a good reading at or above the warning level in force that day, on a gauge-day with consistent counts and resolved datum.",
+            "met": true
+          },
+          {
+            "id": "negative_examples",
+            "requirement": "At least one eligible negative example",
+            "justification": "Negatives need every touched gauge-day complete and clean; unknown is never counted as negative.",
+            "met": true
+          },
+          {
+            "id": "both_classes_in_every_block",
+            "requirement": "Positives and negatives in each of the train (1991-2010), validation (2011-2015) and test (2016-2020) blocks",
+            "justification": "Model selection uses the validation block and the final report uses the test block; precision, recall and PR-AUC are undefined in a block that lacks a class.",
+            "met": true
+          },
+          {
+            "id": "training_positive_diversity",
+            "requirement": "Training positives from at least 2 independent episodes and at least 2 physical stations",
+            "justification": "2 is the smallest number at which representation 'across episodes' and 'across gauges' exists at all; with 1, every positive shares a single hydrograph. Whether the reported counts are adequate beyond this is a team decision.",
+            "met": true
+          },
+          {
+            "id": "training_negative_diversity",
+            "requirement": "Training negatives from at least 2 physical stations",
+            "justification": "Same reasoning: with 1 station the negative class describes a single gauge.",
+            "met": true
+          }
+        ],
+        "target": "Whether any valid Manual reading in (08:00 on D, 08:00 on D + H] reaches the warning level in force; negative only when every hour of every touched day was observed, clean and below warning",
+        "blockers": [],
+        "counted_from_test_fixture": false
+      },
+      "level_48h": {
+        "task": "level",
+        "horizon_h": 48,
+        "title": "River-level regression, 48 h",
+        "status": "requirements_met_pending_review",
+        "status_text": "Minimum data requirements met; awaiting team review (training not approved)",
+        "training_approved": false,
+        "counts": {
+          "candidate_samples": 865149,
+          "usable": 527073,
+          "excluded": 338076,
+          "stage_only_valid_without_rainfall": 121987
+        },
+        "exclusions": {
+          "excluded_origin_missing": 177070,
+          "excluded_origin_quality": 22814,
+          "excluded_target_missing": 7596,
+          "excluded_target_quality": 5387,
+          "excluded_stream_mismatch": 3201,
+          "excluded_datum": 21,
+          "excluded_rainfall_unavailable": 121987
+        },
+        "by_block": {
+          "train": {
+            "usable": 145847,
+            "near_warning": 15656,
+            "excluded": {
+              "origin_missing": 54518,
+              "origin_quality": 7661,
+              "target_missing": 564,
+              "target_quality": 2543,
+              "stream_mismatch": 0,
+              "datum": 0,
+              "rainfall_unavailable": 42
+            }
+          },
+          "validation": {
+            "usable": 56756,
+            "near_warning": 4572,
+            "excluded": {
+              "origin_missing": 62663,
+              "origin_quality": 2865,
+              "target_missing": 604,
+              "target_quality": 451,
+              "stream_mismatch": 260,
+              "datum": 0,
+              "rainfall_unavailable": 0
+            }
+          },
+          "test": {
+            "usable": 180164,
+            "near_warning": 17888,
+            "excluded": {
+              "origin_missing": 38624,
+              "origin_quality": 11510,
+              "target_missing": 2750,
+              "target_quality": 2245,
+              "stream_mismatch": 609,
+              "datum": 11,
+              "rainfall_unavailable": 0
+            }
+          },
+          "gap": {
+            "usable": 5339
+          },
+          "outside": {
+            "usable": 138967
+          }
+        },
+        "coverage": {
+          "usable": {
+            "samples": 527073,
+            "gauges": 136,
+            "stations": 134
+          },
+          "train": {
+            "stations": 33
+          },
+          "near_warning_samples": 51318
+        },
+        "review_notes": [
+          "The target is one scheduled reading (08:00 on D + H/24), not the maximum during the window; a flood peak between readings is not represented.",
+          "121987 otherwise valid pairs lack IPED rainfall (IPED ends 2023-12-31); they are kept as stage-only pairs and not counted as usable."
+        ],
+        "by_station": {
+          "130": {
+            "usable": 3025
+          },
+          "162": {
+            "usable": 2916
+          },
+          "175": {
+            "usable": 3403
+          },
+          "180": {
+            "usable": 1425
+          },
+          "19": {
+            "usable": 2922
+          },
+          "196": {
+            "usable": 2486
+          },
+          "208": {
+            "usable": 5618
+          },
+          "243": {
+            "usable": 3397
+          },
+          "29": {
+            "usable": 3303
+          },
+          "308": {
+            "usable": 3018
+          },
+          "31": {
+            "usable": 2743
+          },
+          "318": {
+            "usable": 11056
+          },
+          "319": {
+            "usable": 6264
+          },
+          "32": {
+            "usable": 5189
+          },
+          "324": {
+            "usable": 9437
+          },
+          "329": {
+            "usable": 3292
+          },
+          "338": {
+            "usable": 3514
+          },
+          "345": {
+            "usable": 2148
+          },
+          "346": {
+            "usable": 2951
+          },
+          "349": {
+            "usable": 8642
+          },
+          "355": {
+            "usable": 6344
+          },
+          "361": {
+            "usable": 9941
+          },
+          "363": {
+            "usable": 2280
+          },
+          "364": {
+            "usable": 10975
+          },
+          "367": {
+            "usable": 1196
+          },
+          "369": {
+            "usable": 9109
+          },
+          "370": {
+            "usable": 1659
+          },
+          "372": {
+            "usable": 6992
+          },
+          "376": {
+            "usable": 3491
+          },
+          "388": {
+            "usable": 3548
+          },
+          "391": {
+            "usable": 3501
+          },
+          "394": {
+            "usable": 11090
+          },
+          "395": {
+            "usable": 3098
+          },
+          "396": {
+            "usable": 3178
+          },
+          "397": {
+            "usable": 8851
+          },
+          "399": {
+            "usable": 1608
+          },
+          "403": {
+            "usable": 2603
+          },
+          "404": {
+            "usable": 1615
+          },
+          "406": {
+            "usable": 1721
+          },
+          "407": {
+            "usable": 2451
+          },
+          "411": {
+            "usable": 2928
+          },
+          "412": {
+            "usable": 2480
+          },
+          "414": {
+            "usable": 2515
+          },
+          "415": {
+            "usable": 2654
+          },
+          "417": {
+            "usable": 2615
+          },
+          "420": {
+            "usable": 2677
+          },
+          "421": {
+            "usable": 1568
+          },
+          "422": {
+            "usable": 1693
+          },
+          "423": {
+            "usable": 11895
+          },
+          "426": {
+            "usable": 1574
+          },
+          "427": {
+            "usable": 11862
+          },
+          "428": {
+            "usable": 2628
+          },
+          "429": {
+            "usable": 11840
+          },
+          "430": {
+            "usable": 2907
+          },
+          "431": {
+            "usable": 2718
+          },
+          "434": {
+            "usable": 1708
+          },
+          "438": {
+            "usable": 11593
+          },
+          "440": {
+            "usable": 11933
+          },
+          "441": {
+            "usable": 2628
+          },
+          "445": {
+            "usable": 1585
+          },
+          "446": {
+            "usable": 2671
+          },
+          "472": {
+            "usable": 3965
+          },
+          "485": {
+            "usable": 1953
+          },
+          "526": {
+            "usable": 3033
+          },
+          "544": {
+            "usable": 3518
+          },
+          "560": {
+            "usable": 2750
+          },
+          "562": {
+            "usable": 5560
+          },
+          "571": {
+            "usable": 3204
+          },
+          "585": {
+            "usable": 2791
+          },
+          "589": {
+            "usable": 7964
+          },
+          "596": {
+            "usable": 2582
+          },
+          "602": {
+            "usable": 2602
+          },
+          "603": {
+            "usable": 3541
+          },
+          "609": {
+            "usable": 3288
+          },
+          "612": {
+            "usable": 3365
+          },
+          "617": {
+            "usable": 2721
+          },
+          "626": {
+            "usable": 1400
+          },
+          "635": {
+            "usable": 3276
+          },
+          "640": {
+            "usable": 2773
+          },
+          "642": {
+            "usable": 2232
+          },
+          "643": {
+            "usable": 2514
+          },
+          "645": {
+            "usable": 3213
+          },
+          "646": {
+            "usable": 2250
+          },
+          "648": {
+            "usable": 1246
+          },
+          "650": {
+            "usable": 2950
+          },
+          "654": {
+            "usable": 2353
+          },
+          "656": {
+            "usable": 1529
+          },
+          "665": {
+            "usable": 2424
+          },
+          "668": {
+            "usable": 2300
+          },
+          "678": {
+            "usable": 3426
+          },
+          "679": {
+            "usable": 2427
+          },
+          "681": {
+            "usable": 2382
+          },
+          "682": {
+            "usable": 2212
+          },
+          "684": {
+            "usable": 7939
+          },
+          "694": {
+            "usable": 2918
+          },
+          "707": {
+            "usable": 3005
+          },
+          "715": {
+            "usable": 8378
+          },
+          "724": {
+            "usable": 2870
+          },
+          "727": {
+            "usable": 2922
+          },
+          "731": {
+            "usable": 2910
+          },
+          "734": {
+            "usable": 3238
+          },
+          "739": {
+            "usable": 3031
+          },
+          "759": {
+            "usable": 11354
+          },
+          "768": {
+            "usable": 2939
+          },
+          "786": {
+            "usable": 3398
+          },
+          "814": {
+            "usable": 1674
+          },
+          "830": {
+            "usable": 2709
+          },
+          "832": {
+            "usable": 2097
+          },
+          "833": {
+            "usable": 1824
+          },
+          "836": {
+            "usable": 2922
+          },
+          "844": {
+            "usable": 2549
+          },
+          "846": {
+            "usable": 2480
+          },
+          "85": {
+            "usable": 2291
+          },
+          "852": {
+            "usable": 9183
+          },
+          "858": {
+            "usable": 10502
+          },
+          "861": {
+            "usable": 2370
+          },
+          "872": {
+            "usable": 2672
+          },
+          "877": {
+            "usable": 2172
+          },
+          "879": {
+            "usable": 2673
+          },
+          "884": {
+            "usable": 2723
+          },
+          "885": {
+            "usable": 4090
+          },
+          "889": {
+            "usable": 2479
+          },
+          "890": {
+            "usable": 9413
+          },
+          "896": {
+            "usable": 7492
+          },
+          "898": {
+            "usable": 2596
+          },
+          "913": {
+            "usable": 3082
+          },
+          "916": {
+            "usable": 1154
+          },
+          "917": {
+            "usable": 3269
+          },
+          "922": {
+            "usable": 3020
+          },
+          "925": {
+            "usable": 2502
+          },
+          "926": {
+            "usable": 2052
+          },
+          "939": {
+            "usable": 2800
+          },
+          "943": {
+            "usable": 3007
+          },
+          "97": {
+            "usable": 1958
+          }
+        },
+        "requirements": [
+          {
+            "id": "validated_real_observations",
+            "requirement": "A real CWC delivery has passed validation and its files still match their hashes",
+            "justification": "Targets and the current-level input may only come from validated observations; test fixtures never count.",
+            "met": true
+          },
+          {
+            "id": "usable_samples",
+            "requirement": "At least one sample with a valid target and a current-level input",
+            "justification": "The target is the next scheduled 08:00 Manual reading (targets.py) and the current level is the exact 08:00 reading on the issue day, same gauge, same stream, good quality, same datum, with IPED rainfall available; persistence and the model need both.",
+            "met": true
+          },
+          {
+            "id": "samples_in_every_block",
+            "requirement": "Usable samples in each of the train, validation and test blocks",
+            "justification": "Fitting uses train, model selection validation, and the final report test.",
+            "met": true
+          },
+          {
+            "id": "training_station_diversity",
+            "requirement": "Training samples from at least 2 physical stations",
+            "justification": "2 is the smallest number at which representation across gauges exists; adequacy beyond it is a team decision.",
+            "met": true
+          },
+          {
+            "id": "near_warning_samples",
+            "requirement": "Validation and test each contain at least one usable sample within 1 m below the warning level or above it",
+            "justification": "The registered metric 'near-warning MAE' (evaluation.regression_metrics, near_warning_m = 1.0) is undefined without them.",
+            "met": true
+          }
+        ],
+        "target": "River level at the next scheduled 08:00 IST Manual reading, 48 h after issue (metres, CWC Reduced Level). Not the maximum level during the 48 hours.",
+        "blockers": [],
+        "counted_from_test_fixture": false
+      }
+    }
+  },
+  "validated_at": "2026-12-03T11:14:10+00:00",
+  "files": {
+    "stations.csv": {
+      "received_sha256": "7f40a8840284c920016cde1c83604edcd2ca096028f4b70868afd0f90e230d00",
+      "validated_sha256": "7f40a8840284c920016cde1c83604edcd2ca096028f4b70868afd0f90e230d00",
+      "derived": false,
+      "table": "stations.csv"
+    },
+    "observations.parquet": {
+      "received_sha256": "dde7913c555d3ebb90c9a5c4deb27d4ae4bf89dfcc6439efb14a017c99d3a9a0",
+      "validated_sha256": "dde7913c555d3ebb90c9a5c4deb27d4ae4bf89dfcc6439efb14a017c99d3a9a0",
+      "derived": false,
+      "table": "observations.csv"
+    },
+    "availability.parquet": {
+      "received_sha256": "4d0545ccf3e5b9ebaacc3b5ddd5f10e5e42d0c4067b44c51e82f6fa4e78fbfda",
+      "validated_sha256": "4d0545ccf3e5b9ebaacc3b5ddd5f10e5e42d0c4067b44c51e82f6fa4e78fbfda",
+      "derived": false,
+      "table": "availability.csv"
+    },
+    "thresholds.csv": {
+      "received_sha256": "a74165279bac9174ed6f32820570285c7c2e8b0b19f2626206e934b3e949285a",
+      "validated_sha256": "a74165279bac9174ed6f32820570285c7c2e8b0b19f2626206e934b3e949285a",
+      "derived": false,
+      "table": "thresholds.csv"
+    },
+    "hourly_observations.parquet": {
+      "received_sha256": "4a5e51a33dc4aa69bb69a5494a77e94ec77d4af527c7722dbea313f9d821f266",
+      "validated_sha256": "4a5e51a33dc4aa69bb69a5494a77e94ec77d4af527c7722dbea313f9d821f266",
+      "derived": false,
+      "table": "hourly_observations.csv"
+    },
+    "telemetry_observations.parquet": {
+      "received_sha256": "789032888f2a9557deb55708a49189bfe124d673342cadc64b6ab2fb85ec4d12",
+      "validated_sha256": "789032888f2a9557deb55708a49189bfe124d673342cadc64b6ab2fb85ec4d12",
+      "derived": false,
+      "table": "telemetry_observations.csv"
+    },
+    "gauge_day_eligibility.parquet": {
+      "received_sha256": null,
+      "validated_sha256": "cd06289546d0b1c051976410ff6ef4b37d0cdb2079c19307783512fcbf38db67",
+      "derived": true,
+      "table": "gauge_day_eligibility.csv"
+    },
+    "delivery.json": {
+      "received_sha256": "329386b1cb8a291d8227e632fe55bb3ac643b09940e97fdc350ba26edbe09a50"
+    }
+  },
+  "test_fixture": false,
+  "observation_availability": {
+    "passed": true,
+    "meaning": "structure and data-quality checks passed; says nothing about whether any model can be trained"
+  },
+  "training_readiness": {
+    "occurrence_24h": {
+      "task": "occurrence",
+      "horizon_h": 24,
+      "title": "Occurrence classification, 24 h",
+      "status": "requirements_met_pending_review",
+      "status_text": "Minimum data requirements met; awaiting team review (training not approved)",
+      "training_approved": false,
+      "counts": {
+        "candidate_samples": 865266,
+        "positive": 20857,
+        "negative": 177916,
+        "unknown": 606463,
+        "labelled_but_no_rainfall": 60030
+      },
+      "exclusions": {
+        "unknown_by_primary_reason": {
+          "missing_observations": 585237,
+          "quality": 19833,
+          "datum": 1393
+        },
+        "unknown_with_condition": {
+          "missing_observations": 585237,
+          "quality": 34049,
+          "datum": 25734,
+          "threshold": 0
+        },
+        "excluded_missing_rainfall": 60030,
+        "unknown_without_rainfall": 77357,
+        "source_stream_mismatch": "0 by construction: labels use the Manual stream only; Telemetry never completes a window"
+      },
+      "by_block": {
+        "train": {
+          "positive": 5791,
+          "negative": 4662,
+          "unknown": 200739,
+          "positive_episodes": 978
+        },
+        "validation": {
+          "positive": 1595,
+          "negative": 23058,
+          "unknown": 99010,
+          "positive_episodes": 341
+        },
+        "test": {
+          "positive": 8397,
+          "negative": 86855,
+          "unknown": 140676,
+          "positive_episodes": 1237
+        },
+        "gap": {
+          "positive": 89,
+          "negative": 282,
+          "unknown": 9618
+        },
+        "outside": {
+          "positive": 4985,
+          "negative": 63059,
+          "unknown": 156420
+        }
+      },
+      "coverage": {
+        "positive": {
+          "samples": 20857,
+          "gauges": 131,
+          "stations": 129,
+          "independent_episodes": 3332
+        },
+        "negative": {
+          "samples": 177916,
+          "gauges": 132,
+          "stations": 130
+        },
+        "train": {
+          "positive_episodes": 978,
+          "positive_stations": 28,
+          "negative_stations": 8
+        }
+      },
+      "review_notes": [
+        "Training block: 5791 positives at 28 stations vs 4662 negatives at 8 stations. Negatives need all 24 hourly Manual readings on every touched day; if hourly reading was mainly done during flood watch, complete days (and so negatives) are a biased sample. Review before training.",
+        "Stations with the highest share of good 08:00 readings at or above the warning level (a warning level is normally rarely reached; a high share suggests a datum or warning-level mismatch or a regulated site): 617: 52%, 370: 48%, 626: 38%, 97: 33%, 243: 33%, 175: 22%, 372: 21%, 394: 14%, 877: 11%, 560: 9%. Not filtered; for team review."
+      ],
+      "by_station": {
+        "130": {
+          "positive": 72,
+          "negative": 1286
+        },
+        "162": {
+          "positive": 32,
+          "negative": 1329
+        },
+        "175": {
+          "positive": 648,
+          "negative": 1152
+        },
+        "180": {
+          "positive": 3,
+          "negative": 1138
+        },
+        "19": {
+          "positive": 88,
+          "negative": 1159
+        },
+        "196": {
+          "positive": 0,
+          "negative": 1273
+        },
+        "208": {
+          "positive": 98,
+          "negative": 2526
+        },
+        "243": {
+          "positive": 1157,
+          "negative": 859
+        },
+        "29": {
+          "positive": 118,
+          "negative": 1413
+        },
+        "308": {
+          "positive": 10,
+          "negative": 1417
+        },
+        "31": {
+          "positive": 81,
+          "negative": 1183
+        },
+        "318": {
+          "positive": 28,
+          "negative": 1684
+        },
+        "319": {
+          "positive": 357,
+          "negative": 1482
+        },
+        "32": {
+          "positive": 49,
+          "negative": 1551
+        },
+        "324": {
+          "positive": 68,
+          "negative": 3392
+        },
+        "329": {
+          "positive": 22,
+          "negative": 1461
+        },
+        "338": {
+          "positive": 25,
+          "negative": 1543
+        },
+        "345": {
+          "positive": 1,
+          "negative": 1140
+        },
+        "346": {
+          "positive": 31,
+          "negative": 1578
+        },
+        "349": {
+          "positive": 836,
+          "negative": 1737
+        },
+        "355": {
+          "positive": 136,
+          "negative": 1755
+        },
+        "361": {
+          "positive": 973,
+          "negative": 1214
+        },
+        "363": {
+          "positive": 35,
+          "negative": 1025
+        },
+        "364": {
+          "positive": 331,
+          "negative": 1542
+        },
+        "367": {
+          "positive": 60,
+          "negative": 0
+        },
+        "369": {
+          "positive": 92,
+          "negative": 3222
+        },
+        "370": {
+          "positive": 1106,
+          "negative": 454
+        },
+        "372": {
+          "positive": 1759,
+          "negative": 1577
+        },
+        "376": {
+          "positive": 15,
+          "negative": 1547
+        },
+        "388": {
+          "positive": 106,
+          "negative": 1484
+        },
+        "391": {
+          "positive": 8,
+          "negative": 1528
+        },
+        "394": {
+          "positive": 1847,
+          "negative": 1224
+        },
+        "395": {
+          "positive": 17,
+          "negative": 1313
+        },
+        "396": {
+          "positive": 150,
+          "negative": 1437
+        },
+        "397": {
+          "positive": 260,
+          "negative": 1091
+        },
+        "399": {
+          "positive": 1,
+          "negative": 1007
+        },
+        "403": {
+          "positive": 18,
+          "negative": 1714
+        },
+        "404": {
+          "positive": 4,
+          "negative": 987
+        },
+        "406": {
+          "positive": 54,
+          "negative": 980
+        },
+        "407": {
+          "positive": 16,
+          "negative": 1766
+        },
+        "411": {
+          "positive": 7,
+          "negative": 1563
+        },
+        "412": {
+          "positive": 202,
+          "negative": 1282
+        },
+        "414": {
+          "positive": 8,
+          "negative": 1665
+        },
+        "415": {
+          "positive": 2,
+          "negative": 1723
+        },
+        "417": {
+          "positive": 13,
+          "negative": 1694
+        },
+        "420": {
+          "positive": 6,
+          "negative": 1381
+        },
+        "421": {
+          "positive": 23,
+          "negative": 898
+        },
+        "422": {
+          "positive": 22,
+          "negative": 1011
+        },
+        "423": {
+          "positive": 44,
+          "negative": 1433
+        },
+        "426": {
+          "positive": 12,
+          "negative": 918
+        },
+        "427": {
+          "positive": 411,
+          "negative": 1542
+        },
+        "428": {
+          "positive": 39,
+          "negative": 1387
+        },
+        "429": {
+          "positive": 387,
+          "negative": 1417
+        },
+        "430": {
+          "positive": 4,
+          "negative": 1541
+        },
+        "431": {
+          "positive": 18,
+          "negative": 1649
+        },
+        "434": {
+          "positive": 93,
+          "negative": 984
+        },
+        "438": {
+          "positive": 48,
+          "negative": 1606
+        },
+        "440": {
+          "positive": 77,
+          "negative": 1698
+        },
+        "441": {
+          "positive": 4,
+          "negative": 1706
+        },
+        "445": {
+          "positive": 6,
+          "negative": 954
+        },
+        "446": {
+          "positive": 5,
+          "negative": 1234
+        },
+        "472": {
+          "positive": 46,
+          "negative": 2377
+        },
+        "485": {
+          "positive": 38,
+          "negative": 893
+        },
+        "526": {
+          "positive": 11,
+          "negative": 1436
+        },
+        "544": {
+          "positive": 32,
+          "negative": 1483
+        },
+        "560": {
+          "positive": 369,
+          "negative": 1071
+        },
+        "562": {
+          "positive": 72,
+          "negative": 2738
+        },
+        "571": {
+          "positive": 24,
+          "negative": 1358
+        },
+        "585": {
+          "positive": 18,
+          "negative": 1265
+        },
+        "589": {
+          "positive": 70,
+          "negative": 1391
+        },
+        "596": {
+          "positive": 35,
+          "negative": 1004
+        },
+        "602": {
+          "positive": 7,
+          "negative": 928
+        },
+        "603": {
+          "positive": 3,
+          "negative": 1368
+        },
+        "609": {
+          "positive": 20,
+          "negative": 1426
+        },
+        "612": {
+          "positive": 10,
+          "negative": 1166
+        },
+        "617": {
+          "positive": 1900,
+          "negative": 754
+        },
+        "626": {
+          "positive": 615,
+          "negative": 0
+        },
+        "635": {
+          "positive": 35,
+          "negative": 1407
+        },
+        "640": {
+          "positive": 12,
+          "negative": 1606
+        },
+        "642": {
+          "positive": 33,
+          "negative": 1182
+        },
+        "643": {
+          "positive": 127,
+          "negative": 1159
+        },
+        "645": {
+          "positive": 16,
+          "negative": 1436
+        },
+        "646": {
+          "positive": 125,
+          "negative": 1025
+        },
+        "648": {
+          "positive": 4,
+          "negative": 644
+        },
+        "650": {
+          "positive": 34,
+          "negative": 1502
+        },
+        "654": {
+          "positive": 8,
+          "negative": 1378
+        },
+        "656": {
+          "positive": 19,
+          "negative": 738
+        },
+        "665": {
+          "positive": 216,
+          "negative": 859
+        },
+        "668": {
+          "positive": 9,
+          "negative": 1045
+        },
+        "678": {
+          "positive": 31,
+          "negative": 1460
+        },
+        "681": {
+          "positive": 19,
+          "negative": 1409
+        },
+        "682": {
+          "positive": 8,
+          "negative": 1102
+        },
+        "684": {
+          "positive": 12,
+          "negative": 1326
+        },
+        "694": {
+          "positive": 66,
+          "negative": 1393
+        },
+        "707": {
+          "positive": 58,
+          "negative": 1419
+        },
+        "715": {
+          "positive": 70,
+          "negative": 1382
+        },
+        "724": {
+          "positive": 32,
+          "negative": 1355
+        },
+        "727": {
+          "positive": 56,
+          "negative": 1362
+        },
+        "731": {
+          "positive": 76,
+          "negative": 1426
+        },
+        "734": {
+          "positive": 79,
+          "negative": 1236
+        },
+        "739": {
+          "positive": 32,
+          "negative": 1425
+        },
+        "759": {
+          "positive": 90,
+          "negative": 1421
+        },
+        "768": {
+          "positive": 152,
+          "negative": 1312
+        },
+        "786": {
+          "positive": 161,
+          "negative": 1367
+        },
+        "814": {
+          "positive": 7,
+          "negative": 840
+        },
+        "830": {
+          "positive": 61,
+          "negative": 1485
+        },
+        "832": {
+          "positive": 21,
+          "negative": 1329
+        },
+        "833": {
+          "positive": 55,
+          "negative": 1076
+        },
+        "836": {
+          "positive": 9,
+          "negative": 1960
+        },
+        "844": {
+          "positive": 0,
+          "negative": 1569
+        },
+        "846": {
+          "positive": 444,
+          "negative": 1050
+        },
+        "85": {
+          "positive": 37,
+          "negative": 994
+        },
+        "852": {
+          "positive": 925,
+          "negative": 1116
+        },
+        "858": {
+          "positive": 30,
+          "negative": 1844
+        },
+        "861": {
+          "positive": 0,
+          "negative": 1721
+        },
+        "872": {
+          "positive": 114,
+          "negative": 1437
+        },
+        "877": {
+          "positive": 285,
+          "negative": 0
+        },
+        "879": {
+          "positive": 14,
+          "negative": 1697
+        },
+        "884": {
+          "positive": 57,
+          "negative": 1980
+        },
+        "885": {
+          "positive": 13,
+          "negative": 1509
+        },
+        "889": {
+          "positive": 2,
+          "negative": 1442
+        },
+        "890": {
+          "positive": 51,
+          "negative": 1515
+        },
+        "896": {
+          "positive": 25,
+          "negative": 1705
+        },
+        "898": {
+          "positive": 0,
+          "negative": 1515
+        },
+        "913": {
+          "positive": 13,
+          "negative": 607
+        },
+        "916": {
+          "positive": 59,
+          "negative": 812
+        },
+        "917": {
+          "positive": 11,
+          "negative": 1434
+        },
+        "922": {
+          "positive": 61,
+          "negative": 1123
+        },
+        "925": {
+          "positive": 87,
+          "negative": 1083
+        },
+        "926": {
+          "positive": 11,
+          "negative": 921
+        },
+        "939": {
+          "positive": 300,
+          "negative": 1122
+        },
+        "943": {
+          "positive": 91,
+          "negative": 1192
+        },
+        "97": {
+          "positive": 1081,
+          "negative": 348
+        }
+      },
+      "requirements": [
+        {
+          "id": "validated_real_observations",
+          "requirement": "A real CWC delivery has passed validation and its files still match their hashes",
+          "justification": "Labels may only come from validated observations; test fixtures are never training data.",
+          "met": true
+        },
+        {
+          "id": "positive_examples",
+          "requirement": "At least one eligible positive example",
+          "justification": "A classifier cannot be trained or evaluated without the positive class; positives need a good reading at or above the warning level in force that day, on a gauge-day with consistent counts and resolved datum.",
+          "met": true
+        },
+        {
+          "id": "negative_examples",
+          "requirement": "At least one eligible negative example",
+          "justification": "Negatives need every touched gauge-day complete and clean; unknown is never counted as negative.",
+          "met": true
+        },
+        {
+          "id": "both_classes_in_every_block",
+          "requirement": "Positives and negatives in each of the train (1991-2010), validation (2011-2015) and test (2016-2020) blocks",
+          "justification": "Model selection uses the validation block and the final report uses the test block; precision, recall and PR-AUC are undefined in a block that lacks a class.",
+          "met": true
+        },
+        {
+          "id": "training_positive_diversity",
+          "requirement": "Training positives from at least 2 independent episodes and at least 2 physical stations",
+          "justification": "2 is the smallest number at which representation 'across episodes' and 'across gauges' exists at all; with 1, every positive shares a single hydrograph. Whether the reported counts are adequate beyond this is a team decision.",
+          "met": true
+        },
+        {
+          "id": "training_negative_diversity",
+          "requirement": "Training negatives from at least 2 physical stations",
+          "justification": "Same reasoning: with 1 station the negative class describes a single gauge.",
+          "met": true
+        }
+      ],
+      "target": "Whether any valid Manual reading in (08:00 on D, 08:00 on D + H] reaches the warning level in force; negative only when every hour of every touched day was observed, clean and below warning",
+      "blockers": [],
+      "counted_from_test_fixture": false
+    },
+    "level_24h": {
+      "task": "level",
+      "horizon_h": 24,
+      "title": "River-level regression, 24 h",
+      "status": "requirements_met_pending_review",
+      "status_text": "Minimum data requirements met; awaiting team review (training not approved)",
+      "training_approved": false,
+      "counts": {
+        "candidate_samples": 865149,
+        "usable": 528637,
+        "excluded": 336512,
+        "stage_only_valid_without_rainfall": 122840
+      },
+      "exclusions": {
+        "excluded_origin_missing": 177070,
+        "excluded_origin_quality": 22814,
+        "excluded_target_missing": 5613,
+        "excluded_target_quality": 5019,
+        "excluded_stream_mismatch": 3145,
+        "excluded_datum": 11,
+        "excluded_rainfall_unavailable": 122840
+      },
+      "by_block": {
+        "train": {
+          "usable": 146165,
+          "near_warning": 15669,
+          "excluded": {
+            "origin_missing": 54518,
+            "origin_quality": 7661,
+            "target_missing": 436,
+            "target_quality": 2353,
+            "stream_mismatch": 0,
+            "datum": 0,
+            "rainfall_unavailable": 42
+          }
+        },
+        "validation": {
+          "usable": 56979,
+          "near_warning": 4583,
+          "excluded": {
+            "origin_missing": 62663,
+            "origin_quality": 2865,
+            "target_missing": 416,
+            "target_quality": 419,
+            "stream_mismatch": 256,
+            "datum": 1,
+            "rainfall_unavailable": 0
+          }
+        },
+        "test": {
+          "usable": 180973,
+          "near_warning": 17948,
+          "excluded": {
+            "origin_missing": 38624,
+            "origin_quality": 11510,
+            "target_missing": 2097,
+            "target_quality": 2113,
+            "stream_mismatch": 591,
+            "datum": 5,
+            "rainfall_unavailable": 0
+          }
+        },
+        "gap": {
+          "usable": 5368
+        },
+        "outside": {
+          "usable": 139152
+        }
+      },
+      "coverage": {
+        "usable": {
+          "samples": 528637,
+          "gauges": 136,
+          "stations": 134
+        },
+        "train": {
+          "stations": 33
+        },
+        "near_warning_samples": 51425
+      },
+      "review_notes": [
+        "The target is one scheduled reading (08:00 on D + H/24), not the maximum during the window; a flood peak between readings is not represented.",
+        "122840 otherwise valid pairs lack IPED rainfall (IPED ends 2023-12-31); they are kept as stage-only pairs and not counted as usable."
+      ],
+      "by_station": {
+        "130": {
+          "usable": 3041
+        },
+        "162": {
+          "usable": 2926
+        },
+        "175": {
+          "usable": 3406
+        },
+        "180": {
+          "usable": 1434
+        },
+        "19": {
+          "usable": 2938
+        },
+        "196": {
+          "usable": 2501
+        },
+        "208": {
+          "usable": 5632
+        },
+        "243": {
+          "usable": 3402
+        },
+        "29": {
+          "usable": 3305
+        },
+        "308": {
+          "usable": 3036
+        },
+        "31": {
+          "usable": 2758
+        },
+        "318": {
+          "usable": 11061
+        },
+        "319": {
+          "usable": 6274
+        },
+        "32": {
+          "usable": 5202
+        },
+        "324": {
+          "usable": 9495
+        },
+        "329": {
+          "usable": 3297
+        },
+        "338": {
+          "usable": 3523
+        },
+        "345": {
+          "usable": 2152
+        },
+        "346": {
+          "usable": 2958
+        },
+        "349": {
+          "usable": 8720
+        },
+        "355": {
+          "usable": 6394
+        },
+        "361": {
+          "usable": 9975
+        },
+        "363": {
+          "usable": 2289
+        },
+        "364": {
+          "usable": 10980
+        },
+        "367": {
+          "usable": 1202
+        },
+        "369": {
+          "usable": 9179
+        },
+        "370": {
+          "usable": 1662
+        },
+        "372": {
+          "usable": 7011
+        },
+        "376": {
+          "usable": 3502
+        },
+        "388": {
+          "usable": 3560
+        },
+        "391": {
+          "usable": 3509
+        },
+        "394": {
+          "usable": 11100
+        },
+        "395": {
+          "usable": 3100
+        },
+        "396": {
+          "usable": 3182
+        },
+        "397": {
+          "usable": 8857
+        },
+        "399": {
+          "usable": 1612
+        },
+        "403": {
+          "usable": 2611
+        },
+        "404": {
+          "usable": 1618
+        },
+        "406": {
+          "usable": 1728
+        },
+        "407": {
+          "usable": 2460
+        },
+        "411": {
+          "usable": 2932
+        },
+        "412": {
+          "usable": 2483
+        },
+        "414": {
+          "usable": 2527
+        },
+        "415": {
+          "usable": 2664
+        },
+        "417": {
+          "usable": 2621
+        },
+        "420": {
+          "usable": 2682
+        },
+        "421": {
+          "usable": 1570
+        },
+        "422": {
+          "usable": 1700
+        },
+        "423": {
+          "usable": 11903
+        },
+        "426": {
+          "usable": 1582
+        },
+        "427": {
+          "usable": 11867
+        },
+        "428": {
+          "usable": 2633
+        },
+        "429": {
+          "usable": 11851
+        },
+        "430": {
+          "usable": 2910
+        },
+        "431": {
+          "usable": 2727
+        },
+        "434": {
+          "usable": 1715
+        },
+        "438": {
+          "usable": 11604
+        },
+        "440": {
+          "usable": 11936
+        },
+        "441": {
+          "usable": 2635
+        },
+        "445": {
+          "usable": 1588
+        },
+        "446": {
+          "usable": 2681
+        },
+        "472": {
+          "usable": 3983
+        },
+        "485": {
+          "usable": 1957
+        },
+        "526": {
+          "usable": 3038
+        },
+        "544": {
+          "usable": 3529
+        },
+        "560": {
+          "usable": 2753
+        },
+        "562": {
+          "usable": 5582
+        },
+        "571": {
+          "usable": 3217
+        },
+        "585": {
+          "usable": 2801
+        },
+        "589": {
+          "usable": 7975
+        },
+        "596": {
+          "usable": 2587
+        },
+        "602": {
+          "usable": 2609
+        },
+        "603": {
+          "usable": 3551
+        },
+        "609": {
+          "usable": 3295
+        },
+        "612": {
+          "usable": 3370
+        },
+        "617": {
+          "usable": 2736
+        },
+        "626": {
+          "usable": 1405
+        },
+        "635": {
+          "usable": 3285
+        },
+        "640": {
+          "usable": 2782
+        },
+        "642": {
+          "usable": 2237
+        },
+        "643": {
+          "usable": 2517
+        },
+        "645": {
+          "usable": 3225
+        },
+        "646": {
+          "usable": 2262
+        },
+        "648": {
+          "usable": 1255
+        },
+        "650": {
+          "usable": 2953
+        },
+        "654": {
+          "usable": 2361
+        },
+        "656": {
+          "usable": 1534
+        },
+        "665": {
+          "usable": 2427
+        },
+        "668": {
+          "usable": 2312
+        },
+        "678": {
+          "usable": 3433
+        },
+        "679": {
+          "usable": 2427
+        },
+        "681": {
+          "usable": 2390
+        },
+        "682": {
+          "usable": 2217
+        },
+        "684": {
+          "usable": 7948
+        },
+        "694": {
+          "usable": 2933
+        },
+        "707": {
+          "usable": 3022
+        },
+        "715": {
+          "usable": 8393
+        },
+        "724": {
+          "usable": 2885
+        },
+        "727": {
+          "usable": 2938
+        },
+        "731": {
+          "usable": 2928
+        },
+        "734": {
+          "usable": 3244
+        },
+        "739": {
+          "usable": 3049
+        },
+        "759": {
+          "usable": 11377
+        },
+        "768": {
+          "usable": 2953
+        },
+        "786": {
+          "usable": 3402
+        },
+        "814": {
+          "usable": 1684
+        },
+        "830": {
+          "usable": 2722
+        },
+        "832": {
+          "usable": 2107
+        },
+        "833": {
+          "usable": 1830
+        },
+        "836": {
+          "usable": 2930
+        },
+        "844": {
+          "usable": 2562
+        },
+        "846": {
+          "usable": 2490
+        },
+        "85": {
+          "usable": 2303
+        },
+        "852": {
+          "usable": 9195
+        },
+        "858": {
+          "usable": 10514
+        },
+        "861": {
+          "usable": 2384
+        },
+        "872": {
+          "usable": 2682
+        },
+        "877": {
+          "usable": 2184
+        },
+        "879": {
+          "usable": 2683
+        },
+        "884": {
+          "usable": 2728
+        },
+        "885": {
+          "usable": 4140
+        },
+        "889": {
+          "usable": 2486
+        },
+        "890": {
+          "usable": 9421
+        },
+        "896": {
+          "usable": 7535
+        },
+        "898": {
+          "usable": 2610
+        },
+        "913": {
+          "usable": 3096
+        },
+        "916": {
+          "usable": 1182
+        },
+        "917": {
+          "usable": 3273
+        },
+        "922": {
+          "usable": 3029
+        },
+        "925": {
+          "usable": 2519
+        },
+        "926": {
+          "usable": 2062
+        },
+        "939": {
+          "usable": 2817
+        },
+        "943": {
+          "usable": 3023
+        },
+        "97": {
+          "usable": 1966
+        }
+      },
+      "requirements": [
+        {
+          "id": "validated_real_observations",
+          "requirement": "A real CWC delivery has passed validation and its files still match their hashes",
+          "justification": "Targets and the current-level input may only come from validated observations; test fixtures never count.",
+          "met": true
+        },
+        {
+          "id": "usable_samples",
+          "requirement": "At least one sample with a valid target and a current-level input",
+          "justification": "The target is the next scheduled 08:00 Manual reading (targets.py) and the current level is the exact 08:00 reading on the issue day, same gauge, same stream, good quality, same datum, with IPED rainfall available; persistence and the model need both.",
+          "met": true
+        },
+        {
+          "id": "samples_in_every_block",
+          "requirement": "Usable samples in each of the train, validation and test blocks",
+          "justification": "Fitting uses train, model selection validation, and the final report test.",
+          "met": true
+        },
+        {
+          "id": "training_station_diversity",
+          "requirement": "Training samples from at least 2 physical stations",
+          "justification": "2 is the smallest number at which representation across gauges exists; adequacy beyond it is a team decision.",
+          "met": true
+        },
+        {
+          "id": "near_warning_samples",
+          "requirement": "Validation and test each contain at least one usable sample within 1 m below the warning level or above it",
+          "justification": "The registered metric 'near-warning MAE' (evaluation.regression_metrics, near_warning_m = 1.0) is undefined without them.",
+          "met": true
+        }
+      ],
+      "target": "River level at the next scheduled 08:00 IST Manual reading, 24 h after issue (metres, CWC Reduced Level). Not the maximum level during the 24 hours.",
+      "blockers": [],
+      "counted_from_test_fixture": false
+    },
+    "occurrence_48h": {
+      "task": "occurrence",
+      "horizon_h": 48,
+      "title": "Occurrence classification, 48 h",
+      "status": "requirements_met_pending_review",
+      "status_text": "Minimum data requirements met; awaiting team review (training not approved)",
+      "training_approved": false,
+      "counts": {
+        "candidate_samples": 865403,
+        "positive": 24231,
+        "negative": 171687,
+        "unknown": 611276,
+        "labelled_but_no_rainfall": 58209
+      },
+      "exclusions": {
+        "unknown_by_primary_reason": {
+          "missing_observations": 588735,
+          "quality": 21214,
+          "datum": 1327
+        },
+        "unknown_with_condition": {
+          "missing_observations": 588735,
+          "quality": 37441,
+          "datum": 26208,
+          "threshold": 0
+        },
+        "excluded_missing_rainfall": 58209,
+        "unknown_without_rainfall": 79199,
+        "source_stream_mismatch": "0 by construction: labels use the Manual stream only; Telemetry never completes a window"
+      },
+      "by_block": {
+        "train": {
+          "positive": 6769,
+          "negative": 4296,
+          "unknown": 200153,
+          "positive_episodes": 823
+        },
+        "validation": {
+          "positive": 1946,
+          "negative": 22408,
+          "unknown": 99383,
+          "positive_episodes": 288
+        },
+        "test": {
+          "positive": 9649,
+          "negative": 83188,
+          "unknown": 143107,
+          "positive_episodes": 1006
+        },
+        "gap": {
+          "positive": 105,
+          "negative": 276,
+          "unknown": 9608
+        },
+        "outside": {
+          "positive": 5762,
+          "negative": 61519,
+          "unknown": 159025
+        }
+      },
+      "coverage": {
+        "positive": {
+          "samples": 24231,
+          "gauges": 131,
+          "stations": 129,
+          "independent_episodes": 2755
+        },
+        "negative": {
+          "samples": 171687,
+          "gauges": 132,
+          "stations": 130
+        },
+        "train": {
+          "positive_episodes": 823,
+          "positive_stations": 28,
+          "negative_stations": 8
+        }
+      },
+      "review_notes": [
+        "Training block: 6769 positives at 28 stations vs 4296 negatives at 8 stations. Negatives need all 24 hourly Manual readings on every touched day; if hourly reading was mainly done during flood watch, complete days (and so negatives) are a biased sample. Review before training.",
+        "Stations with the highest share of good 08:00 readings at or above the warning level (a warning level is normally rarely reached; a high share suggests a datum or warning-level mismatch or a regulated site): 617: 52%, 370: 48%, 626: 38%, 97: 33%, 243: 33%, 175: 22%, 372: 21%, 394: 14%, 877: 11%, 560: 9%. Not filtered; for team review."
+      ],
+      "by_station": {
+        "130": {
+          "positive": 93,
+          "negative": 1218
+        },
+        "162": {
+          "positive": 51,
+          "negative": 1255
+        },
+        "175": {
+          "positive": 657,
+          "negative": 1134
+        },
+        "180": {
+          "positive": 6,
+          "negative": 1040
+        },
+        "19": {
+          "positive": 105,
+          "negative": 1116
+        },
+        "196": {
+          "positive": 0,
+          "negative": 1203
+        },
+        "208": {
+          "positive": 142,
+          "negative": 2346
+        },
+        "243": {
+          "positive": 1173,
+          "negative": 839
+        },
+        "29": {
+          "positive": 149,
+          "negative": 1336
+        },
+        "308": {
+          "positive": 16,
+          "negative": 1394
+        },
+        "31": {
+          "positive": 98,
+          "negative": 1156
+        },
+        "318": {
+          "positive": 46,
+          "negative": 1644
+        },
+        "319": {
+          "positive": 435,
+          "negative": 1407
+        },
+        "32": {
+          "positive": 69,
+          "negative": 1438
+        },
+        "324": {
+          "positive": 90,
+          "negative": 3231
+        },
+        "329": {
+          "positive": 29,
+          "negative": 1435
+        },
+        "338": {
+          "positive": 31,
+          "negative": 1504
+        },
+        "345": {
+          "positive": 2,
+          "negative": 1129
+        },
+        "346": {
+          "positive": 50,
+          "negative": 1526
+        },
+        "349": {
+          "positive": 997,
+          "negative": 1565
+        },
+        "355": {
+          "positive": 170,
+          "negative": 1658
+        },
+        "361": {
+          "positive": 1163,
+          "negative": 1122
+        },
+        "363": {
+          "positive": 50,
+          "negative": 980
+        },
+        "364": {
+          "positive": 428,
+          "negative": 1474
+        },
+        "367": {
+          "positive": 72,
+          "negative": 0
+        },
+        "369": {
+          "positive": 121,
+          "negative": 3092
+        },
+        "370": {
+          "positive": 1246,
+          "negative": 442
+        },
+        "372": {
+          "positive": 1838,
+          "negative": 1526
+        },
+        "376": {
+          "positive": 18,
+          "negative": 1511
+        },
+        "388": {
+          "positive": 145,
+          "negative": 1420
+        },
+        "391": {
+          "positive": 9,
+          "negative": 1484
+        },
+        "394": {
+          "positive": 2099,
+          "negative": 1128
+        },
+        "395": {
+          "positive": 20,
+          "negative": 1277
+        },
+        "396": {
+          "positive": 199,
+          "negative": 1358
+        },
+        "397": {
+          "positive": 317,
+          "negative": 1050
+        },
+        "399": {
+          "positive": 2,
+          "negative": 995
+        },
+        "403": {
+          "positive": 29,
+          "negative": 1663
+        },
+        "404": {
+          "positive": 6,
+          "negative": 966
+        },
+        "406": {
+          "positive": 74,
+          "negative": 949
+        },
+        "407": {
+          "positive": 23,
+          "negative": 1739
+        },
+        "411": {
+          "positive": 9,
+          "negative": 1492
+        },
+        "412": {
+          "positive": 241,
+          "negative": 1251
+        },
+        "414": {
+          "positive": 10,
+          "negative": 1617
+        },
+        "415": {
+          "positive": 3,
+          "negative": 1679
+        },
+        "417": {
+          "positive": 17,
+          "negative": 1645
+        },
+        "420": {
+          "positive": 8,
+          "negative": 1339
+        },
+        "421": {
+          "positive": 29,
+          "negative": 863
+        },
+        "422": {
+          "positive": 32,
+          "negative": 997
+        },
+        "423": {
+          "positive": 68,
+          "negative": 1401
+        },
+        "426": {
+          "positive": 19,
+          "negative": 876
+        },
+        "427": {
+          "positive": 548,
+          "negative": 1475
+        },
+        "428": {
+          "positive": 51,
+          "negative": 1326
+        },
+        "429": {
+          "positive": 512,
+          "negative": 1354
+        },
+        "430": {
+          "positive": 6,
+          "negative": 1465
+        },
+        "431": {
+          "positive": 26,
+          "negative": 1600
+        },
+        "434": {
+          "positive": 113,
+          "negative": 957
+        },
+        "438": {
+          "positive": 68,
+          "negative": 1553
+        },
+        "440": {
+          "positive": 105,
+          "negative": 1668
+        },
+        "441": {
+          "positive": 5,
+          "negative": 1661
+        },
+        "445": {
+          "positive": 9,
+          "negative": 929
+        },
+        "446": {
+          "positive": 7,
+          "negative": 1168
+        },
+        "472": {
+          "positive": 64,
+          "negative": 2342
+        },
+        "485": {
+          "positive": 56,
+          "negative": 859
+        },
+        "526": {
+          "positive": 16,
+          "negative": 1395
+        },
+        "544": {
+          "positive": 49,
+          "negative": 1457
+        },
+        "560": {
+          "positive": 430,
+          "negative": 979
+        },
+        "562": {
+          "positive": 112,
+          "negative": 2564
+        },
+        "571": {
+          "positive": 34,
+          "negative": 1320
+        },
+        "585": {
+          "positive": 32,
+          "negative": 1174
+        },
+        "589": {
+          "positive": 84,
+          "negative": 1364
+        },
+        "596": {
+          "positive": 50,
+          "negative": 946
+        },
+        "602": {
+          "positive": 11,
+          "negative": 889
+        },
+        "603": {
+          "positive": 4,
+          "negative": 1345
+        },
+        "609": {
+          "positive": 26,
+          "negative": 1394
+        },
+        "612": {
+          "positive": 13,
+          "negative": 1124
+        },
+        "617": {
+          "positive": 1940,
+          "negative": 700
+        },
+        "626": {
+          "positive": 639,
+          "negative": 0
+        },
+        "635": {
+          "positive": 48,
+          "negative": 1359
+        },
+        "640": {
+          "positive": 17,
+          "negative": 1578
+        },
+        "642": {
+          "positive": 36,
+          "negative": 1163
+        },
+        "643": {
+          "positive": 145,
+          "negative": 1113
+        },
+        "645": {
+          "positive": 26,
+          "negative": 1390
+        },
+        "646": {
+          "positive": 161,
+          "negative": 983
+        },
+        "648": {
+          "positive": 7,
+          "negative": 631
+        },
+        "650": {
+          "positive": 50,
+          "negative": 1447
+        },
+        "654": {
+          "positive": 10,
+          "negative": 1363
+        },
+        "656": {
+          "positive": 21,
+          "negative": 724
+        },
+        "665": {
+          "positive": 263,
+          "negative": 798
+        },
+        "668": {
+          "positive": 15,
+          "negative": 1026
+        },
+        "678": {
+          "positive": 37,
+          "negative": 1438
+        },
+        "681": {
+          "positive": 22,
+          "negative": 1392
+        },
+        "682": {
+          "positive": 11,
+          "negative": 1089
+        },
+        "684": {
+          "positive": 16,
+          "negative": 1305
+        },
+        "694": {
+          "positive": 93,
+          "negative": 1344
+        },
+        "707": {
+          "positive": 71,
+          "negative": 1393
+        },
+        "715": {
+          "positive": 97,
+          "negative": 1352
+        },
+        "724": {
+          "positive": 51,
+          "negative": 1314
+        },
+        "727": {
+          "positive": 79,
+          "negative": 1322
+        },
+        "731": {
+          "positive": 94,
+          "negative": 1392
+        },
+        "734": {
+          "positive": 99,
+          "negative": 1193
+        },
+        "739": {
+          "positive": 45,
+          "negative": 1390
+        },
+        "759": {
+          "positive": 123,
+          "negative": 1390
+        },
+        "768": {
+          "positive": 190,
+          "negative": 1264
+        },
+        "786": {
+          "positive": 176,
+          "negative": 1337
+        },
+        "814": {
+          "positive": 11,
+          "negative": 810
+        },
+        "830": {
+          "positive": 71,
+          "negative": 1454
+        },
+        "832": {
+          "positive": 28,
+          "negative": 1307
+        },
+        "833": {
+          "positive": 76,
+          "negative": 1043
+        },
+        "836": {
+          "positive": 13,
+          "negative": 1928
+        },
+        "844": {
+          "positive": 0,
+          "negative": 1547
+        },
+        "846": {
+          "positive": 677,
+          "negative": 834
+        },
+        "85": {
+          "positive": 54,
+          "negative": 945
+        },
+        "852": {
+          "positive": 1018,
+          "negative": 1084
+        },
+        "858": {
+          "positive": 43,
+          "negative": 1798
+        },
+        "861": {
+          "positive": 0,
+          "negative": 1682
+        },
+        "872": {
+          "positive": 134,
+          "negative": 1400
+        },
+        "877": {
+          "positive": 304,
+          "negative": 0
+        },
+        "879": {
+          "positive": 18,
+          "negative": 1677
+        },
+        "884": {
+          "positive": 68,
+          "negative": 1935
+        },
+        "885": {
+          "positive": 20,
+          "negative": 1474
+        },
+        "889": {
+          "positive": 4,
+          "negative": 1424
+        },
+        "890": {
+          "positive": 78,
+          "negative": 1479
+        },
+        "896": {
+          "positive": 47,
+          "negative": 1662
+        },
+        "898": {
+          "positive": 0,
+          "negative": 1488
+        },
+        "913": {
+          "positive": 20,
+          "negative": 567
+        },
+        "916": {
+          "positive": 78,
+          "negative": 773
+        },
+        "917": {
+          "positive": 13,
+          "negative": 1403
+        },
+        "922": {
+          "positive": 78,
+          "negative": 1074
+        },
+        "925": {
+          "positive": 103,
+          "negative": 1045
+        },
+        "926": {
+          "positive": 19,
+          "negative": 894
+        },
+        "939": {
+          "positive": 319,
+          "negative": 1073
+        },
+        "943": {
+          "positive": 112,
+          "negative": 1140
+        },
+        "97": {
+          "positive": 1108,
+          "negative": 339
+        }
+      },
+      "requirements": [
+        {
+          "id": "validated_real_observations",
+          "requirement": "A real CWC delivery has passed validation and its files still match their hashes",
+          "justification": "Labels may only come from validated observations; test fixtures are never training data.",
+          "met": true
+        },
+        {
+          "id": "positive_examples",
+          "requirement": "At least one eligible positive example",
+          "justification": "A classifier cannot be trained or evaluated without the positive class; positives need a good reading at or above the warning level in force that day, on a gauge-day with consistent counts and resolved datum.",
+          "met": true
+        },
+        {
+          "id": "negative_examples",
+          "requirement": "At least one eligible negative example",
+          "justification": "Negatives need every touched gauge-day complete and clean; unknown is never counted as negative.",
+          "met": true
+        },
+        {
+          "id": "both_classes_in_every_block",
+          "requirement": "Positives and negatives in each of the train (1991-2010), validation (2011-2015) and test (2016-2020) blocks",
+          "justification": "Model selection uses the validation block and the final report uses the test block; precision, recall and PR-AUC are undefined in a block that lacks a class.",
+          "met": true
+        },
+        {
+          "id": "training_positive_diversity",
+          "requirement": "Training positives from at least 2 independent episodes and at least 2 physical stations",
+          "justification": "2 is the smallest number at which representation 'across episodes' and 'across gauges' exists at all; with 1, every positive shares a single hydrograph. Whether the reported counts are adequate beyond this is a team decision.",
+          "met": true
+        },
+        {
+          "id": "training_negative_diversity",
+          "requirement": "Training negatives from at least 2 physical stations",
+          "justification": "Same reasoning: with 1 station the negative class describes a single gauge.",
+          "met": true
+        }
+      ],
+      "target": "Whether any valid Manual reading in (08:00 on D, 08:00 on D + H] reaches the warning level in force; negative only when every hour of every touched day was observed, clean and below warning",
+      "blockers": [],
+      "counted_from_test_fixture": false
+    },
+    "level_48h": {
+      "task": "level",
+      "horizon_h": 48,
+      "title": "River-level regression, 48 h",
+      "status": "requirements_met_pending_review",
+      "status_text": "Minimum data requirements met; awaiting team review (training not approved)",
+      "training_approved": false,
+      "counts": {
+        "candidate_samples": 865149,
+        "usable": 527073,
+        "excluded": 338076,
+        "stage_only_valid_without_rainfall": 121987
+      },
+      "exclusions": {
+        "excluded_origin_missing": 177070,
+        "excluded_origin_quality": 22814,
+        "excluded_target_missing": 7596,
+        "excluded_target_quality": 5387,
+        "excluded_stream_mismatch": 3201,
+        "excluded_datum": 21,
+        "excluded_rainfall_unavailable": 121987
+      },
+      "by_block": {
+        "train": {
+          "usable": 145847,
+          "near_warning": 15656,
+          "excluded": {
+            "origin_missing": 54518,
+            "origin_quality": 7661,
+            "target_missing": 564,
+            "target_quality": 2543,
+            "stream_mismatch": 0,
+            "datum": 0,
+            "rainfall_unavailable": 42
+          }
+        },
+        "validation": {
+          "usable": 56756,
+          "near_warning": 4572,
+          "excluded": {
+            "origin_missing": 62663,
+            "origin_quality": 2865,
+            "target_missing": 604,
+            "target_quality": 451,
+            "stream_mismatch": 260,
+            "datum": 0,
+            "rainfall_unavailable": 0
+          }
+        },
+        "test": {
+          "usable": 180164,
+          "near_warning": 17888,
+          "excluded": {
+            "origin_missing": 38624,
+            "origin_quality": 11510,
+            "target_missing": 2750,
+            "target_quality": 2245,
+            "stream_mismatch": 609,
+            "datum": 11,
+            "rainfall_unavailable": 0
+          }
+        },
+        "gap": {
+          "usable": 5339
+        },
+        "outside": {
+          "usable": 138967
+        }
+      },
+      "coverage": {
+        "usable": {
+          "samples": 527073,
+          "gauges": 136,
+          "stations": 134
+        },
+        "train": {
+          "stations": 33
+        },
+        "near_warning_samples": 51318
+      },
+      "review_notes": [
+        "The target is one scheduled reading (08:00 on D + H/24), not the maximum during the window; a flood peak between readings is not represented.",
+        "121987 otherwise valid pairs lack IPED rainfall (IPED ends 2023-12-31); they are kept as stage-only pairs and not counted as usable."
+      ],
+      "by_station": {
+        "130": {
+          "usable": 3025
+        },
+        "162": {
+          "usable": 2916
+        },
+        "175": {
+          "usable": 3403
+        },
+        "180": {
+          "usable": 1425
+        },
+        "19": {
+          "usable": 2922
+        },
+        "196": {
+          "usable": 2486
+        },
+        "208": {
+          "usable": 5618
+        },
+        "243": {
+          "usable": 3397
+        },
+        "29": {
+          "usable": 3303
+        },
+        "308": {
+          "usable": 3018
+        },
+        "31": {
+          "usable": 2743
+        },
+        "318": {
+          "usable": 11056
+        },
+        "319": {
+          "usable": 6264
+        },
+        "32": {
+          "usable": 5189
+        },
+        "324": {
+          "usable": 9437
+        },
+        "329": {
+          "usable": 3292
+        },
+        "338": {
+          "usable": 3514
+        },
+        "345": {
+          "usable": 2148
+        },
+        "346": {
+          "usable": 2951
+        },
+        "349": {
+          "usable": 8642
+        },
+        "355": {
+          "usable": 6344
+        },
+        "361": {
+          "usable": 9941
+        },
+        "363": {
+          "usable": 2280
+        },
+        "364": {
+          "usable": 10975
+        },
+        "367": {
+          "usable": 1196
+        },
+        "369": {
+          "usable": 9109
+        },
+        "370": {
+          "usable": 1659
+        },
+        "372": {
+          "usable": 6992
+        },
+        "376": {
+          "usable": 3491
+        },
+        "388": {
+          "usable": 3548
+        },
+        "391": {
+          "usable": 3501
+        },
+        "394": {
+          "usable": 11090
+        },
+        "395": {
+          "usable": 3098
+        },
+        "396": {
+          "usable": 3178
+        },
+        "397": {
+          "usable": 8851
+        },
+        "399": {
+          "usable": 1608
+        },
+        "403": {
+          "usable": 2603
+        },
+        "404": {
+          "usable": 1615
+        },
+        "406": {
+          "usable": 1721
+        },
+        "407": {
+          "usable": 2451
+        },
+        "411": {
+          "usable": 2928
+        },
+        "412": {
+          "usable": 2480
+        },
+        "414": {
+          "usable": 2515
+        },
+        "415": {
+          "usable": 2654
+        },
+        "417": {
+          "usable": 2615
+        },
+        "420": {
+          "usable": 2677
+        },
+        "421": {
+          "usable": 1568
+        },
+        "422": {
+          "usable": 1693
+        },
+        "423": {
+          "usable": 11895
+        },
+        "426": {
+          "usable": 1574
+        },
+        "427": {
+          "usable": 11862
+        },
+        "428": {
+          "usable": 2628
+        },
+        "429": {
+          "usable": 11840
+        },
+        "430": {
+          "usable": 2907
+        },
+        "431": {
+          "usable": 2718
+        },
+        "434": {
+          "usable": 1708
+        },
+        "438": {
+          "usable": 11593
+        },
+        "440": {
+          "usable": 11933
+        },
+        "441": {
+          "usable": 2628
+        },
+        "445": {
+          "usable": 1585
+        },
+        "446": {
+          "usable": 2671
+        },
+        "472": {
+          "usable": 3965
+        },
+        "485": {
+          "usable": 1953
+        },
+        "526": {
+          "usable": 3033
+        },
+        "544": {
+          "usable": 3518
+        },
+        "560": {
+          "usable": 2750
+        },
+        "562": {
+          "usable": 5560
+        },
+        "571": {
+          "usable": 3204
+        },
+        "585": {
+          "usable": 2791
+        },
+        "589": {
+          "usable": 7964
+        },
+        "596": {
+          "usable": 2582
+        },
+        "602": {
+          "usable": 2602
+        },
+        "603": {
+          "usable": 3541
+        },
+        "609": {
+          "usable": 3288
+        },
+        "612": {
+          "usable": 3365
+        },
+        "617": {
+          "usable": 2721
+        },
+        "626": {
+          "usable": 1400
+        },
+        "635": {
+          "usable": 3276
+        },
+        "640": {
+          "usable": 2773
+        },
+        "642": {
+          "usable": 2232
+        },
+        "643": {
+          "usable": 2514
+        },
+        "645": {
+          "usable": 3213
+        },
+        "646": {
+          "usable": 2250
+        },
+        "648": {
+          "usable": 1246
+        },
+        "650": {
+          "usable": 2950
+        },
+        "654": {
+          "usable": 2353
+        },
+        "656": {
+          "usable": 1529
+        },
+        "665": {
+          "usable": 2424
+        },
+        "668": {
+          "usable": 2300
+        },
+        "678": {
+          "usable": 3426
+        },
+        "679": {
+          "usable": 2427
+        },
+        "681": {
+          "usable": 2382
+        },
+        "682": {
+          "usable": 2212
+        },
+        "684": {
+          "usable": 7939
+        },
+        "694": {
+          "usable": 2918
+        },
+        "707": {
+          "usable": 3005
+        },
+        "715": {
+          "usable": 8378
+        },
+        "724": {
+          "usable": 2870
+        },
+        "727": {
+          "usable": 2922
+        },
+        "731": {
+          "usable": 2910
+        },
+        "734": {
+          "usable": 3238
+        },
+        "739": {
+          "usable": 3031
+        },
+        "759": {
+          "usable": 11354
+        },
+        "768": {
+          "usable": 2939
+        },
+        "786": {
+          "usable": 3398
+        },
+        "814": {
+          "usable": 1674
+        },
+        "830": {
+          "usable": 2709
+        },
+        "832": {
+          "usable": 2097
+        },
+        "833": {
+          "usable": 1824
+        },
+        "836": {
+          "usable": 2922
+        },
+        "844": {
+          "usable": 2549
+        },
+        "846": {
+          "usable": 2480
+        },
+        "85": {
+          "usable": 2291
+        },
+        "852": {
+          "usable": 9183
+        },
+        "858": {
+          "usable": 10502
+        },
+        "861": {
+          "usable": 2370
+        },
+        "872": {
+          "usable": 2672
+        },
+        "877": {
+          "usable": 2172
+        },
+        "879": {
+          "usable": 2673
+        },
+        "884": {
+          "usable": 2723
+        },
+        "885": {
+          "usable": 4090
+        },
+        "889": {
+          "usable": 2479
+        },
+        "890": {
+          "usable": 9413
+        },
+        "896": {
+          "usable": 7492
+        },
+        "898": {
+          "usable": 2596
+        },
+        "913": {
+          "usable": 3082
+        },
+        "916": {
+          "usable": 1154
+        },
+        "917": {
+          "usable": 3269
+        },
+        "922": {
+          "usable": 3020
+        },
+        "925": {
+          "usable": 2502
+        },
+        "926": {
+          "usable": 2052
+        },
+        "939": {
+          "usable": 2800
+        },
+        "943": {
+          "usable": 3007
+        },
+        "97": {
+          "usable": 1958
+        }
+      },
+      "requirements": [
+        {
+          "id": "validated_real_observations",
+          "requirement": "A real CWC delivery has passed validation and its files still match their hashes",
+          "justification": "Targets and the current-level input may only come from validated observations; test fixtures never count.",
+          "met": true
+        },
+        {
+          "id": "usable_samples",
+          "requirement": "At least one sample with a valid target and a current-level input",
+          "justification": "The target is the next scheduled 08:00 Manual reading (targets.py) and the current level is the exact 08:00 reading on the issue day, same gauge, same stream, good quality, same datum, with IPED rainfall available; persistence and the model need both.",
+          "met": true
+        },
+        {
+          "id": "samples_in_every_block",
+          "requirement": "Usable samples in each of the train, validation and test blocks",
+          "justification": "Fitting uses train, model selection validation, and the final report test.",
+          "met": true
+        },
+        {
+          "id": "training_station_diversity",
+          "requirement": "Training samples from at least 2 physical stations",
+          "justification": "2 is the smallest number at which representation across gauges exists; adequacy beyond it is a team decision.",
+          "met": true
+        },
+        {
+          "id": "near_warning_samples",
+          "requirement": "Validation and test each contain at least one usable sample within 1 m below the warning level or above it",
+          "justification": "The registered metric 'near-warning MAE' (evaluation.regression_metrics, near_warning_m = 1.0) is undefined without them.",
+          "met": true
+        }
+      ],
+      "target": "River level at the next scheduled 08:00 IST Manual reading, 48 h after issue (metres, CWC Reduced Level). Not the maximum level during the 48 hours.",
+      "blockers": [],
+      "counted_from_test_fixture": false
+    }
+  },
+  "training_approved": false
+}

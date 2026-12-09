@@ -1,0 +1,88 @@
+{
+ "version": "research_presentation_v1.1",
+ "date": "2026-11-28",
+ "supersedes": [
+  "configs/research_presentation_v1.json (kept unchanged)",
+  "stage5/configs/presentation_spec.json",
+  "stage5r/configs/stage6_presentation_rules.json"
+ ],
+ "disclaimer": "This application is a historical research and decision-support prototype. It is not an operational flood-warning system. Model probabilities are experimental statistical estimates based on historical data and do not confirm or forecast an upcoming flood. Rainfall timing may overlap the recorded warning-level crossing because exact crossing timestamps are unavailable.",
+ "labels": {
+  "historical_rate": "Historical Severe-Flood Rate",
+  "earlier_events": "Earlier Recorded Events",
+  "model_probability": "Experimental Model Probability",
+  "rainfall": "Historical Rainfall Context",
+  "station_classification": "Station Classification",
+  "data_availability": "Data Availability",
+  "limitations": "Model Limitations"
+ },
+ "definitions": {
+  "severe_flood": "A recorded event whose peak level reached or exceeded the gauge's published danger level (identical to the INDOFLOODS 'Severe Flood' label).",
+  "recorded_event": "An INDOFLOODS event: the period during which the gauge level stayed above its warning level. Only events that crossed the warning level are recorded, so every rate here is conditional on the warning level having been reached.",
+  "historical_rate": "Share of the station's completed recorded events, with a published danger level and passing the data-quality review, whose peak reached the danger level.",
+  "national_prior": "The same share calculated over all stations' included events. Used, and labelled as a national average, when a station has fewer than three such events."
+ },
+ "eligibility": {
+  "min_earlier_events": 3,
+  "probability_station_types": [
+   "river"
+  ],
+  "never_probability_station_types": [
+   "reservoir",
+   "barrage",
+   "unknown"
+  ],
+  "requires": [
+   "station type river (station_metadata_v2)",
+   "event passes the data-quality review (classification v4 not excluded)",
+   "published danger level (event can be labelled)",
+   "at least 3 earlier completed events with a danger level at the station when the event began (station-specific history, not the national fallback)",
+   "all 16 frozen model inputs present"
+  ]
+ },
+ "station_type_text": {
+  "river": "River gauge: discharge-measuring river section (at least 100 discharge records in the CWC inventory).",
+  "reservoir": "Reservoir gauge: its thresholds are the reservoir's operating levels (full or maximum reservoir level). Reservoir operating levels are not equivalent to river flood levels, so no flood-severity rate or model probability is shown.",
+  "barrage": "Barrage or weir site. Historical information only; the experimental model was not trained or evaluated for this type.",
+  "unknown": "Station type unconfirmed: there is not enough evidence to classify this gauge. Historical information only."
+ },
+ "rainfall": {
+  "source": "EM-Earth (Tang et al. 2022), catchment-averaged daily precipitation as published in INDOFLOODS",
+  "availability": "historical research data (1950-2019), not live observations",
+  "windows": "T1d: 1-day total; T3d, T7d, T10d: cumulative totals. INDOFLOODS describes them as the days before the event start date; Stage 5 found the 1-day window most likely ends early on the start date (about 05:30-08:30 IST).",
+  "timing_caveat": "The rainfall accumulation window may include rainfall after the warning-level crossing because INDOFLOODS records the event start date, not the exact warning-crossing time. These values are not confirmed rainfall-before-warning measurements."
+ },
+ "model_text": {
+  "what": "Frozen logistic-regression research model (Stage 3, feature set C), reconstructed exactly and not retrained, retuned or recalibrated.",
+  "association": "The model identifies statistical associations in past recorded events. It does not identify causes and cannot detect an imminent flood.",
+  "conditional": "The estimate is conditional on the warning level already having been reached; it is not a forecast of whether or when a flood will occur.",
+  "periods": {
+   "train_before_2010": "Model training years (events before 2010): the model saw this event during fitting (in-sample).",
+   "validation_2010_2015": "Model fitting period (validation years, also used in the final fit): in-sample.",
+   "test_2016_2020": "Held-out test years (2016-2020); already used once for evaluation.",
+   "not_in_model_data": "Not part of the model's data."
+  },
+  "explanation_groups": {
+   "rain_day1": "Rainfall in the 1-day window (timing approximate)",
+   "rain_earlier": "Rainfall over the preceding 2-10 days",
+   "season": "Time of year",
+   "history": "Station history"
+  },
+  "explanation_note": "Each bar is how far that group moved this event's estimate (in log-odds) compared with an average training event. The indicator for zero 1-day rainfall is uninformative (6 training events) and is folded into the 1-day rainfall group, never shown on its own.",
+  "period_statements": {
+   "in_sample": "In-sample: this event was used during model fitting.",
+   "held_out": "Held-out test period: these years were already used once for evaluation.",
+   "not_in_model_data": "Not part of the model's data: no probability can be computed for this event."
+  }
+ },
+ "forbidden": [
+  "automatic alerts",
+  "fixed probability threshold",
+  "probability labelled as a warning",
+  "24/48/72-hour forecast claims",
+  "historical rainfall presented as live",
+  "red/amber/green status styling",
+  "classifier output for reservoir, barrage, unknown-type or new stations"
+ ],
+ "changes_from_v1": "Stage 6 final review Decision 4: added period_statements (in-sample / held-out) shown prominently on the Experimental Model Probability panel. Nothing else changed."
+}

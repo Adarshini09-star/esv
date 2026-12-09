@@ -1,0 +1,71 @@
+{
+ "model": "V2 exceedance regression, XGBoost, temporal split A (train < 2010), selected on validation MAE",
+ "target": "Exceedance (m)",
+ "units": "metres",
+ "seed": 42,
+ "excluded_from_features": [
+  "EventID",
+  "Start Date",
+  "GaugeID",
+  "split",
+  "Peak Flood Level (m)",
+  "Warning Level",
+  "Danger Level",
+  "River Name/ Tributory/ SubTributory",
+  "Privacy",
+  "Exceedance (m)"
+ ],
+ "sources": {
+  "model": {
+   "path": "TRAINING_ARTIFACTS/models/v2/xgb_temporal.pkl",
+   "sha256": "10c5d9bb9f65d0cbc307be8ed5f432b44f67ef6b50548edace8e0782cb73cd57"
+  },
+  "v2_meta": {
+   "path": "TRAINING_ARTIFACTS/splits/v2/v2_meta.json",
+   "sha256": "0295cd3f3c89ecbd3a29ac1c3b4c7e17ba2320c21f64b3356136ebee81e15d6f"
+  },
+  "X_train_a": {
+   "path": "TRAINING_ARTIFACTS/splits/v2/X_train_a.parquet",
+   "sha256": "86a34e5def2e31738363f17828cefc7eecf778dc2cdea4cc46eae31939d811d9"
+  },
+  "model_ready": {
+   "path": "TRAINING_ARTIFACTS/splits/indofloods_model_ready.parquet",
+   "sha256": "51718ff3041975fa59180e631da20ee38b141d0313312e3dad9e75751ae25897"
+  },
+  "metadata": {
+   "path": "ORIGINAL_INDOFLOODS/raw/metadata_indofloods.csv",
+   "sha256": "cbc03f588b164bafcf5482649ffc7379fac875050d8a113a0da010e8827b1a73"
+  },
+  "v2_metrics": {
+   "path": "TRAINING_ARTIFACTS/evaluation/v2/v2_metrics.json",
+   "sha256": "5f8e1b5f707ca0852d7d33c17500c91785d57104d45c287c14029b3e2582fbfa"
+  },
+  "training_script": {
+   "path": "TRAINING_ARTIFACTS/training_scripts/phase_v2_train.py",
+   "sha256": "fd1381b463b2f3b34602abab6f63935229c4509c92fcdd93443f692367fcc091"
+  },
+  "pred_val_a": {
+   "path": "TRAINING_ARTIFACTS/predictions/v2/predictions_val_a.parquet",
+   "sha256": "b56793c0b61e02b396e2ffd7cfd464b0ee1228a5bedf76e1c68b5a0fee825cae"
+  },
+  "pred_test_a": {
+   "path": "TRAINING_ARTIFACTS/predictions/v2/predictions_test_a.parquet",
+   "sha256": "4ad966beba006b9572e11907f6a4b897952739fb7f6f348b4303dff71540ea32"
+  }
+ },
+ "outputs": {
+  "feature_order.json": "b98e49ca2f397463bdbf6f410acd694cdddae3df7098486f7c9f57aef4511452",
+  "historical_events.csv": "2843c147717cab32352afa26df33cdc330be44213512201da2fb5eb83afdedab",
+  "reference_predictions.csv": "18d3ecc9038f89f4e5978102f4b168c83ecb2703167a589101bf0dc4bee072ae",
+  "station_profiles.csv": "616cfc5f08dcd46df8296e813efabffbe166d617cf78fa028199403521ae98ba",
+  "v2_meta.json": "0295cd3f3c89ecbd3a29ac1c3b4c7e17ba2320c21f64b3356136ebee81e15d6f",
+  "v2_metrics.json": "5f8e1b5f707ca0852d7d33c17500c91785d57104d45c287c14029b3e2582fbfa",
+  "xgb_temporal.pkl": "10c5d9bb9f65d0cbc307be8ed5f432b44f67ef6b50548edace8e0782cb73cd57"
+ },
+ "checks": [
+  "static features constant within every gauge (108)",
+  "gauge start date reproduces gauge_data_age_days (4,538/4,538)",
+  "model file byte-identical to the handover (sha256 equal)"
+ ],
+ "built_from": "TERRASENSE_MEMBER2_STAGE1_HANDOVER (Member 1 for Member 2)"
+}

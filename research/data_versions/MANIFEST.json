@@ -1,0 +1,94 @@
+{
+ "_note": "Lineage of event classifications and station metadata. All earlier files are preserved unchanged; their hashes were verified before writing.",
+ "event_classification": {
+  "v1": {
+   "path": "/home/claude/stage2/outputs/event_classification.parquet",
+   "sha256": "573864a1cf1b67969d9d4f7b4df89c119ab8d061b6798e588b614c21431e4a81",
+   "status": "frozen (Stage 2 rules)",
+   "date": "Stage 2"
+  },
+  "v2": {
+   "path": "/home/claude/stage5/data_versions/event_classification_v2_APPROVED.parquet",
+   "sha256": "2089e4c25903e0cb45b5b6a1626cf984aa0a10db35da989083978c9415c069c7",
+   "status": "approved",
+   "approved_on": "2026-11-26",
+   "approved_by": "user, Stage 5 brief Part 1",
+   "changes": "51 events -> 11 (Nizam Sagar, Narayanpur); 3 -> 12 (Kadana)"
+  },
+  "v3_original_audit_artifact": {
+   "path": "/home/claude/stage5r/data_versions/event_classification_v3_APPROVED.parquet",
+   "sha256": "420a549033c44ff67433571f4334ec806548655a3fecb830068cba967492d1f3",
+   "status": "SUPERSEDED by v3.1 - kept unchanged as an audit artifact",
+   "created_on": "2026-11-26",
+   "terminology_issue": "The file name and its classification_version column ('v3_approved') label every one of 4,548 rows as a v3 approval, although only 5 rows changed in v3; the manifest recorded no approval dates and the 'APPROVED' label was applied before the user's confirmation that the decision was final. Classifications themselves are correct and identical to v3.1."
+  },
+  "v3.1": {
+   "path": "/home/claude/stage6/data_versions/event_classification_v3.1.parquet",
+   "sha256": "e697a1d6efb3038c96395e99d567a77ecc1bd964bc1b9dc4ef6762b9e979ceb7",
+   "status": "approved",
+   "decision_dates": {
+    "approved_in_stage5_review": "2026-11-26",
+    "approved_in_principle_with_terminology_correction": "2026-11-27"
+   },
+   "changes_vs_v2": "Panam (175) x3, Mettur (877) x1, Bhadra (367) x1 -> 12_reservoir_regulated_level; Akhuapada (694) unchanged",
+   "correction": "Metadata only: per-row lineage (classification_v1/v2/v3, reasons, evidence, last_changed_in), dataset_version 'v3.1', dated approval record. No classification differs from the original v3 file.",
+   "caveat": "All 5 changed events start 2018-2019 (already-used 2016-2020 test period); no performance improvement is claimed. Frozen Stage 3 classifier not retrained or modified."
+  },
+  "v4": {
+   "path": "/home/claude/stage6/data_versions/event_classification_v4.parquet",
+   "sha256": "4756589f9a2db04dd0fe45796f6649e4e638d75ed72a814e0a5546e64e760f7f",
+   "status": "approved",
+   "created_on": "2026-11-27",
+   "changes_vs_v3.1": "16 events 4_threshold_datum_mismatch -> 11_reservoir_threshold_invalid (Ujani 1, Rengali u/s 1, Srisailam 1, Singur 13); 3 events retained in category 4 (Indirasagar 1, Mahi 2) because criterion C2 is not established from sourced evidence",
+   "effect": "None on any dataset or metric: all 19 events were excluded before and remain excluded (both categories are exclusion categories). Frozen training/validation/test sets unchanged.",
+   "assessment": "/home/claude/stage6/data_versions/category11_assessment.csv",
+   "approved_on": "2026-11-28",
+   "approved_by": "user, Stage 6 final review Decision 1",
+   "approval_history": [
+    {
+     "date": "2026-11-27",
+     "status": "applied under the conditional approval in Stage 5R Decision 3 ('if it is appropriate, relabel'); for confirmation at review",
+     "by": "applied by Claude under Stage 5R Decision 3 conditional approval"
+    },
+    {
+     "date": "2026-11-28",
+     "status": "approved",
+     "by": "user, Stage 6 final review Decision 1",
+     "confirmed": "16 events -> 11_reservoir_threshold_invalid (Ujani 1, Rengali u/s 1, Srisailam 1, Singur 13); Indirasagar 1 and Mahi 2 remain 4_threshold_datum_mismatch because physical impossibility is not established"
+    }
+   ],
+   "file_unchanged_since_creation": true
+  }
+ },
+ "station_metadata": {
+  "v1": {
+   "path": "/home/claude/stage5/outputs/station_types.csv",
+   "sha256": "7f1f7196dc6256618f1df337db88a8d788fe21771a5797668f33a69f712ba379",
+   "status": "Stage 5 (in force until v2)",
+   "counts": {
+    "river": 101,
+    "unknown": 47,
+    "reservoir": 6,
+    "barrage": 1
+   }
+  },
+  "v2": {
+   "path": "/home/claude/stage6/data_versions/station_metadata_v2.csv",
+   "sha256": "70ac4c14e542919e9ed2d1e537f09ebf869a8ae842eb62d0abc155e7551bc29d",
+   "status": "approved",
+   "approved_on": "2026-11-27",
+   "approved_by": "user, Stage 5R decisions Decision 3",
+   "changes": "485, 626, 705, 786, 913, 916: unknown -> reservoir",
+   "counts": {
+    "river": 101,
+    "unknown": 41,
+    "reservoir": 12,
+    "barrage": 1
+   }
+  }
+ },
+ "current_versions": {
+  "event_classification": "v4 (approved 2026-11-28)",
+  "station_metadata": "v2 (approved 2026-11-27)"
+ }
+}

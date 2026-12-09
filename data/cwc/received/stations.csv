@@ -1,0 +1,138 @@
+gauge_id,cwc_station_code,station_name,river,latitude,longitude,datum,datum_changes,station_type
+19,NWDP:dowlaiswaram (state govt site),Dowlaiswaram (State Govt Site),Godavari,16.93833333,81.7825,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+29,NWDP:mantralayam,Mantralayam,Krishna,15.94,77.42,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+31,NWDP:kunavaram,Kunavaram,Godavari,17.5675,81.25,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+32,NWDP:bawapuram,Bawapuram,Krishna,15.8825,77.95722222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+85,NWDP:srikakulam,Srikakulam,Nagavali,18.31333333,83.88416667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+97,NWDP:kunturla (machkund),Kunturla (Machkund),Sabari,18.19916667,82.64972222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+130,NWDP:jagdalpur,Jagdalpur,Godavari,19.10805556,82.02277778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+162,NWDP:silvassa,SILVASSA,Daman Ganga,20.26805556,72.98555556,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+175,NWDP:panam dam,Panam Dam,Mahi,23.05416667,73.71666667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,reservoir
+180,NWDP:surat,Surat,Tapi,21.2,72.82,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+196,NWDP:garudeshwar,Garudeshwar,Narmada,21.89,73.65,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+208,NWDP:nanipalsan,NANIPALSAN,Daman Ganga,20.20277778,73.28111111,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",recorded per day in availability datum_reference (RL_of_zeroGauge / MeanSeaLevel metadata): rl_zero=0.0000;msl=0.0000 -> rl_zero=95.0000;msl=0.0000,river
+243,NWDP:kadana dam,Kadana Dam,Mahi,23.30527778,73.82472222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,reservoir
+294,NWDP:nanipalsan,NANIPALSAN,Daman Ganga,20.20277778,73.28111111,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",recorded per day in availability datum_reference (RL_of_zeroGauge / MeanSeaLevel metadata): rl_zero=0.0000;msl=0.0000 -> rl_zero=95.0000;msl=0.0000,unknown
+308,NWDP:jamshedpur,Jamshedpur,Subarnarekha,22.81555556,86.21611111,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+318,NWDP:haladi,HALADI,Haladi,13.58166667,74.85777778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+319,NWDP:t. bekkupe,T. BEKKUPE,Cauvery,12.50722222,77.42805556,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+324,NWDP:shimoga,Shimoga,Krishna,13.92694444,75.585,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+329,NWDP:deongaon bridge,Deongaon Bridge,Krishna,17.17,76.33,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+338,NWDP:deosugur,Deosugur,Krishna,16.38222222,77.35722222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+345,NWDP:kokangaon,Kokangaon,Krishna,17.28638889,75.63722222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+346,NWDP:avershe,AVERSHE,Sita,13.52138889,74.88,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+349,NWDP:santeguli,SANTEGULI,Aghanashini,14.43444444,74.58888889,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+355,NWDP:sakleshpur,SAKLESHPUR,Cauvery,12.94333333,75.79388889,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+361,NWDP:t.k.halli,T.K.HALLI,Cauvery,12.41194444,77.19277778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+363,NWDP:malkhed,Malkhed,Krishna,17.20333333,77.15638889,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",recorded per day in availability datum_reference (RL_of_zeroGauge / MeanSeaLevel metadata): rl_zero=0.0000;msl=397.0000 -> rl_zero=390.0000;msl=397.0000,river
+364,NWDP:bantwal,BANTWAL,Netravathi,12.88083333,75.04111111,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+367,NWDP:bhadra reservoir,Bhadra Reservoir,Krishna,13.70135278,75.63661111,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,reservoir
+369,NWDP:haralahalli,Haralahalli,Krishna,14.83055556,75.67444444,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+370,NWDP:pulikukku,PULIKUKKU,Kumaradhara,12.71111111,75.46916667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+372,NWDP:addoor,ADDOOR,Gurpur,12.92888889,74.95388889,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+376,NWDP:huvinhedigi,Huvinhedigi,Krishna,16.49027778,76.92305556,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+388,NWDP:narayanapur reservoir,Narayanapur Reservoir,Krishna,16.2,76.36,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,reservoir
+391,NWDP:yadgir,Yadgir,Krishna,16.7375,77.12527778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+394,NWDP:biligundulu,BILIGUNDULU,Cauvery,12.18222222,77.72388889,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+395,NWDP:sadalga (seasonal),Sadalga (Seasonal),Krishna,16.56361111,74.5275,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+396,NWDP:yennehole,YENNEHOLE,Swarna,13.29416667,74.98083333,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+397,NWDP:gokak falls,Gokak falls,Krishna,16.18138889,74.80111111,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+399,NWDP:peruvampadam,PERUVAMPADAM,Chaliyar,11.3153,76.19635,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+403,NWDP:kuttyadi,KUTTYADI,Kuttyadi,11.65083333,75.75833333,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+404,NWDP:chakkalakuth,CHAKKALAKUTH,Kudhirapuzha,11.26416667,76.23861111,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",recorded per day in availability datum_reference (RL_of_zeroGauge / MeanSeaLevel metadata): rl_zero=10.0000;msl=0.0000 -> rl_zero=11.5000;msl=0.0000,unknown
+406,NWDP:kottathara,KOTTATHARA,Cauvery,11.12333333,76.67944444,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+407,NWDP:erinjipuzha,ERINJIPUZHA,Payaswani,12.49583333,75.15694444,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+411,NWDP:ramamangalam,RAMAMANGALAM,Muvattupuzha,9.94361111,76.47833333,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+412,NWDP:kalampur,KALAMPUR,Muvattupuzha,9.99055556,76.63222222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+414,NWDP:karathodu,KARATHODU,Kadalundi,11.05694444,76.03944444,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+415,NWDP:kuniyil,KUNIYIL,Chaliyar,11.23944444,76.02333333,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+417,NWDP:kumbidi,KUMBIDI,Bharathapuzha,10.85444444,76.02,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",recorded per day in availability datum_reference (RL_of_zeroGauge / MeanSeaLevel metadata): rl_zero=1.5000;msl=11.5500 -> rl_zero=2.0000;msl=11.5500,river
+420,NWDP:neeleeswaram,NEELEESWARAM,Periyar,10.18361111,76.49555556,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+421,NWDP:palakadavu,PALAKADAVU,Sani,10.425,76.23777778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+422,NWDP:nellippalli,NELLIPPALLI,Kallada,9.02777778,76.92472222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+423,NWDP:ayilam,AYILAM ,Vamanapuram,8.71527778,76.85416667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+426,NWDP:manikal,MANIKAL,Pamba,9.53111111,76.91222222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",recorded per day in availability datum_reference (RL_of_zeroGauge / MeanSeaLevel metadata): rl_zero=67.0000;msl=0.0000 -> rl_zero=75.0000;msl=0.0000,unknown
+427,NWDP:kallooppara,KALLOOPPARA,Pamba,9.40361111,76.65027778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+428,NWDP:kidangoor,KIDANGOOR,Meenachil,9.675,76.60277778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+429,NWDP:thumpamon,THUMPAMON,Pamba,9.22777778,76.7,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+430,NWDP:arangali,ARANGALI,Periyar,10.28611111,76.32222222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+431,NWDP:pulamanthole,PULAMANTHOLE,Bharathapuzha,10.89805556,76.19194444,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+434,NWDP:madamon,MADAMON,Pamba,9.36388889,76.83777778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+438,NWDP:malakkara,MALAKKARA,Pamba,9.32916667,76.66388889,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+440,NWDP:pattazhy,PATTAZHY,Kallada,9.07277778,76.76111111,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+441,NWDP:perumannu,PERUMANNU,Valapatnam,11.9823,75.58415833,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+445,NWDP:pallippady,PALLIPPADY,Muvattupuzha,10.03944444,76.61638889,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+446,NWDP:pudur,PUDUR,Bharathapuzha,10.7775,76.51222222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+472,NWDP:narmadapuram,Narmadapuram,Narmada,22.7558,77.7333,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+485,NWDP:indira sagar reservoir,Indira Sagar Reservoir,Narmada,22.28730556,76.47230556,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,reservoir
+526,NWDP:barmanghat,Barmanghat,Narmada,23.03055556,79.01583333,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+544,NWDP:mandla,Mandla,Narmada,22.59833333,80.36527778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+560,NWDP:burhanpur,BURHANPUR,Tapi,21.29833333,76.23611111,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+562,NWDP:gopalkheda,GOPALKHEDA,Tapi,20.87416667,76.99138889,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+571,NWDP:pauni,Pauni,Godavari,20.795,79.64944444,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+585,NWDP:ozerkheda,OZERKHEDA | Ozerkheda,Daman Ganga,20.10027778,73.27111111,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",recorded per day in availability datum_reference (RL_of_zeroGauge / MeanSeaLevel metadata): rl_zero=0.0000;msl=0.0000 -> rl_zero=80.1000;msl=0.0000,unknown
+589,NWDP:arjunwad (seasonal),Arjunwad (Seasonal),Krishna,16.78194444,74.63222222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+596,NWDP:niivali,Niivali,Bav,17.06694444,73.45083333,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+602,NWDP:mahad,Mahad,Savitri,18.09222222,73.46027778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+603,NWDP:wadakbal,Wadakbal,Krishna,17.53416667,75.88472222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+609,NWDP:bamni (ballarsha),Bamni (Ballarsha),Godavari,19.81444444,79.37916667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+612,NWDP:takli,Takli,Krishna,17.41416667,75.84777778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",recorded per day in availability datum_reference (RL_of_zeroGauge / MeanSeaLevel metadata): rl_zero=404.0000;msl=0.0000 -> rl_zero=408.0000;msl=0.0000,river
+617,NWDP:hathnur,HATHNUR,Tapi,21.07,75.95,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+626,NWDP:ujjani reservoir,Ujjani Reservoir,Krishna,18.07,75.12,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,reservoir
+635,NWDP:kopergaon,Kopergaon,Godavari,19.89,74.49,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+636,NWDP:gopalkheda,GOPALKHEDA,Tapi,20.87416667,76.99138889,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+640,NWDP:dhond,Dhond,Krishna,18.47388889,74.57638889,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+642,NWDP:narsingpur,Narsingpur,Krishna,17.97138889,75.13916667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+643,NWDP:terwad (seasonal),Terwad (Seasonal),Krishna,16.67638889,74.57416667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+645,NWDP:nasik,Nasik,Godavari,20.00194444,73.80333333,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",recorded per day in availability datum_reference (RL_of_zeroGauge / MeanSeaLevel metadata): rl_zero=0.0000;msl=551.6100 -> rl_zero=552.6100;msl=551.6100,unknown
+646,NWDP:nagothane,Nagothane,Amba,18.51888889,73.15638889,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+648,NWDP:pen,Pen,Bhogeshwari,18.7375,73.11083333,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+650,NWDP:yerli,YERLI,Tapi,20.93638889,76.47416667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+654,NWDP:warunji,Warunji,Krishna,17.27277778,74.16472222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+656,NWDP:nandre,NANDRE,Krishna,16.94916667,74.52972222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+665,NWDP:wankhed,WANKHED,Tapi,20.98833333,76.71666667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+668,NWDP:badlapur,Badlapur,Ulhas,19.16222222,73.25416667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",recorded per day in availability datum_reference (RL_of_zeroGauge / MeanSeaLevel metadata): rl_zero=0.0000;msl=17.0000 -> rl_zero=9.0170;msl=17.0000,river
+678,NWDP:kurundwad,KURUNDWAD,Krishna,16.68444444,74.60222222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+679,NWDP:yelli,Yelli,Godavari,19.03527778,77.46666667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns","UNRESOLVED: CWC NWDP levels at YELLI (~339 m, RL_of_zeroGauge 331.3 m) disagree with the INDOFLOODS warning level (221 m). Excluded from warning-threshold labels until reconciled; no reading was shifted.",river
+681,NWDP:samdoli (seasonal),Samdoli (Seasonal),Krishna,16.85638889,74.49666667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+682,NWDP:sarati,Sarati,Krishna,17.91194444,75.0075,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+684,NWDP:karad,Karad,Krishna,17.29361111,74.19,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+694,NWDP:akhuapada,Akhuapada,Baitarani,20.91694444,86.27972222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,barrage
+705,NWDP:rengali,RENGALI,Brahmani,21.28333333,85.03333333,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,reservoir
+707,NWDP:govindpur (nh5 road bridge),Govindpur (NH5 Road Bridge),Burhabalang,21.54777778,86.91805556,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+715,NWDP:purusottampur,Purusottampur,Duplicate-Rushikulya,19.51666667,84.88333333,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+724,NWDP:gunupur,Gunupur,Vamsadhara,19.08333333,83.80555556,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+727,NWDP:jamsholaghat,Jamsholaghat,Subarnarekha,22.21972222,86.71666667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+731,NWDP:rajghat,Rajghat,Subarnarekha,21.76777778,87.16416667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+734,NWDP:naraj,Naraj,Mahanadi,20.47166667,85.76555556,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+739,NWDP:anandpur,Anandpur,Baitarani,21.21111111,86.12055556,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+759,NWDP:jenapur,Jenapur,Brahmani,20.87888889,86.01444444,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+768,NWDP:kashinagar,Kashinagar,Vamsadhara,18.84833333,83.87305556,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+786,NWDP:mahi bajaj sagar dam,Mahi Bajaj Sagar Dam,Mahi,23.62861111,74.54722222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,reservoir
+814,NWDP:abu road -duplicate,Abu Road -Duplicate,Banas,24.49361111,72.79055556,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+830,NWDP:kodumudi,KODUMUDI,Cauvery,11.08,77.89,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+832,NWDP:alandurai,Alandurai,Cauvery,10.95194444,76.78527778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+833,NWDP:kukkalthurai,Kukkalthurai,Cauvery,11.48555556,76.8325,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+836,NWDP:murappanadu,MURAPPANADU,Thambraparani,8.71444444,77.835,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",recorded per day in availability datum_reference (RL_of_zeroGauge / MeanSeaLevel metadata): rl_zero=13.0000;msl=0.0000 -> rl_zero=14.0250;msl=0.0000,river
+844,NWDP:nallamaranpatty,NALLAMARANPATTY,Cauvery,10.88083333,77.98472222,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+846,NWDP:nellithurai,NELLITHURAI,Cauvery,11.28777778,76.89111111,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+852,NWDP:kuzhithurai,KUZHITHURAI,Thambraparni,8.30222222,77.18861111,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+858,NWDP:theni,THENI,Duplicate-Vaigai,10.00111111,77.485,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+861,NWDP:paramakudi,PARAMAKUDI,Duplicate-Vaigai,9.55333333,78.58638889,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+872,NWDP:musiri,MUSIRI,Cauvery,10.93805556,78.44027778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+877,NWDP:mettur reservoir,Mettur Reservoir,Cauvery,11.8,77.8,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",recorded per day in availability datum_reference (RL_of_zeroGauge / MeanSeaLevel metadata): rl_zero=204.2220;msl=200.0000 -> rl_zero=204.2220;msl=204.2200,reservoir
+879,NWDP:avarankuppam,Avarankuppam,Duplicate-Palar,12.68416667,78.53944444,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",recorded per day in availability datum_reference (RL_of_zeroGauge / MeanSeaLevel metadata): rl_zero=363.0000;msl=375.0000 -> rl_zero=365.2750;msl=375.0000,river
+884,NWDP:urachikottai,URACHIKOTTAI,Cauvery,11.47777778,77.7,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+885,NWDP:irrukkankudi,IRRUKKANKUDI,Duplicate-Vaippar,9.32416667,77.99055556,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+889,NWDP:elunuthimangalam,ELUNUTHIMANGALAM,Cauvery,11.03166667,77.8875,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+890,NWDP:ashramam,ASHRAMAM,Pazhayar,8.15833333,77.46,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+896,NWDP:thengumarahada,THENGUMARAHADA,Cauvery,11.57277778,76.91916667,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+898,NWDP:gummanur,GUMMANUR,Duplicate-Ponnaiyar,12.555,78.13833333,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+913,NWDP:srisailam reservoir,Srisailam Reservoir,Krishna,16.08,78.9,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,reservoir
+916,NWDP:singur reservoir,Singur Reservoir,Godavari,17.75,77.93,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,reservoir
+917,NWDP:k. agraharam,K. Agraharam,Krishna,16.25777778,77.84027778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+922,NWDP:dummagudem,Dummagudem,Godavari,17.8525,80.88,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,unknown
+925,NWDP:bhadrachalam,Bhadrachalam,Godavari,17.66944444,80.87388889,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+926,NWDP:jewangi,Jewangi,Krishna,17.25444444,77.46277778,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,river
+939,NWDP:nizamsagar reservoir,Nizamsagar Reservoir,Godavari,18.22,77.96,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",none known,reservoir
+943,NWDP:eturunagaram,Eturunagaram,Godavari,18.32,80.46,"Reduced Level, m above mean sea level, as reported in the CWC NWDP 'River Water Level' columns",recorded per day in availability datum_reference (RL_of_zeroGauge / MeanSeaLevel metadata): rl_zero=0.0000;msl=0.0000 -> rl_zero=58.5000;msl=64.7900,unknown

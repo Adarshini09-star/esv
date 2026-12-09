@@ -1,0 +1,307 @@
+{
+  "request_period": [
+    "1991-01-01",
+    "2020-12-31"
+  ],
+  "quality_values": [
+    "good",
+    "estimated",
+    "suspect",
+    "missing"
+  ],
+  "reading_types": [
+    "single_reading",
+    "daily_mean",
+    "daily_max",
+    "hourly"
+  ],
+  "files": {
+    "stations.csv": [
+      {
+        "name": "gauge_id",
+        "type": "string",
+        "required": true,
+        "unit": "-",
+        "description": "INDOFLOODS gauge number (e.g. 739). Must be one of the 155 INDOFLOODS gauges.",
+        "allowed": []
+      },
+      {
+        "name": "cwc_station_code",
+        "type": "string",
+        "required": true,
+        "unit": "-",
+        "description": "CWC's own station code (as used on India-WRIS or in CWC registers).",
+        "allowed": []
+      },
+      {
+        "name": "station_name",
+        "type": "string",
+        "required": true,
+        "unit": "-",
+        "description": "Station name as given by CWC.",
+        "allowed": []
+      },
+      {
+        "name": "river",
+        "type": "string",
+        "required": false,
+        "unit": "-",
+        "description": "River / tributary.",
+        "allowed": []
+      },
+      {
+        "name": "latitude",
+        "type": "float",
+        "required": false,
+        "unit": "degrees N",
+        "description": "Station latitude as given by CWC (used to cross-check the INDOFLOODS coordinates).",
+        "allowed": []
+      },
+      {
+        "name": "longitude",
+        "type": "float",
+        "required": false,
+        "unit": "degrees E",
+        "description": "Station longitude as given by CWC.",
+        "allowed": []
+      },
+      {
+        "name": "datum",
+        "type": "string",
+        "required": true,
+        "unit": "-",
+        "description": "Gauge datum the levels refer to (e.g. 'GTS', 'local gauge zero 245.00 m above MSL').",
+        "allowed": []
+      },
+      {
+        "name": "datum_changes",
+        "type": "string",
+        "required": false,
+        "unit": "-",
+        "description": "Any datum change with its date, or 'none known'.",
+        "allowed": []
+      },
+      {
+        "name": "station_type",
+        "type": "string",
+        "required": false,
+        "unit": "-",
+        "description": "River gauge, dam, barrage or reservoir, if CWC records it.",
+        "allowed": []
+      }
+    ],
+    "observations.csv": [
+      {
+        "name": "gauge_id",
+        "type": "string",
+        "required": true,
+        "unit": "-",
+        "description": "INDOFLOODS gauge number.",
+        "allowed": []
+      },
+      {
+        "name": "cwc_station_code",
+        "type": "string",
+        "required": true,
+        "unit": "-",
+        "description": "CWC station code (must match stations.csv).",
+        "allowed": []
+      },
+      {
+        "name": "obs_time",
+        "type": "datetime_tz",
+        "required": true,
+        "unit": "ISO 8601 with UTC offset",
+        "description": "Time of the reading, e.g. 2005-08-10T08:00:00+05:30. For a daily summary: the end of the day it summarises.",
+        "allowed": []
+      },
+      {
+        "name": "obs_date",
+        "type": "date",
+        "required": true,
+        "unit": "YYYY-MM-DD (IST)",
+        "description": "The date of the reading in IST (redundant check on obs_time).",
+        "allowed": []
+      },
+      {
+        "name": "level_m",
+        "type": "float",
+        "required": false,
+        "unit": "m above the gauge datum",
+        "description": "Water level. Empty only when quality is 'missing'.",
+        "allowed": []
+      },
+      {
+        "name": "reading_type",
+        "type": "enum",
+        "required": true,
+        "unit": "-",
+        "description": "What the value is.",
+        "allowed": [
+          "single_reading",
+          "daily_mean",
+          "daily_max",
+          "hourly"
+        ]
+      },
+      {
+        "name": "quality",
+        "type": "enum",
+        "required": true,
+        "unit": "-",
+        "description": "Data-quality indicator from CWC, mapped to these four values (keep CWC's original code in quality_source).",
+        "allowed": [
+          "good",
+          "estimated",
+          "suspect",
+          "missing"
+        ]
+      },
+      {
+        "name": "quality_source",
+        "type": "string",
+        "required": false,
+        "unit": "-",
+        "description": "CWC's original quality code or remark, unchanged.",
+        "allowed": []
+      },
+      {
+        "name": "remark",
+        "type": "string",
+        "required": false,
+        "unit": "-",
+        "description": "Free text from CWC (e.g. gauge washed away).",
+        "allowed": []
+      }
+    ],
+    "availability.csv": [
+      {
+        "name": "gauge_id",
+        "type": "string",
+        "required": true,
+        "unit": "-",
+        "description": "INDOFLOODS gauge number.",
+        "allowed": []
+      },
+      {
+        "name": "date",
+        "type": "date",
+        "required": true,
+        "unit": "YYYY-MM-DD (IST)",
+        "description": "One row per day in the requested period.",
+        "allowed": []
+      },
+      {
+        "name": "readings_expected",
+        "type": "int",
+        "required": true,
+        "unit": "count",
+        "description": "Readings CWC normally takes that day (e.g. 1, 3, or 24 in monsoon).",
+        "allowed": []
+      },
+      {
+        "name": "readings_received",
+        "type": "int",
+        "required": true,
+        "unit": "count",
+        "description": "OBSERVED readings delivered for that day: rows with a numeric level_m and quality good, estimated or suspect. Do NOT count placeholder rows with quality = missing; they record expected readings that were not observed.",
+        "allowed": []
+      },
+      {
+        "name": "missing_reason",
+        "type": "string",
+        "required": false,
+        "unit": "-",
+        "description": "Why readings are missing (not observed, instrument fault, not digitised...).",
+        "allowed": []
+      }
+    ],
+    "thresholds.csv": [
+      {
+        "name": "gauge_id",
+        "type": "string",
+        "required": true,
+        "unit": "-",
+        "description": "INDOFLOODS gauge number.",
+        "allowed": []
+      },
+      {
+        "name": "cwc_station_code",
+        "type": "string",
+        "required": true,
+        "unit": "-",
+        "description": "CWC station code.",
+        "allowed": []
+      },
+      {
+        "name": "warning_level_m",
+        "type": "float",
+        "required": true,
+        "unit": "m above the gauge datum",
+        "description": "Warning level in force during the period below.",
+        "allowed": []
+      },
+      {
+        "name": "danger_level_m",
+        "type": "float",
+        "required": false,
+        "unit": "m above the gauge datum",
+        "description": "Danger level in force during the period below.",
+        "allowed": []
+      },
+      {
+        "name": "highest_flood_level_m",
+        "type": "float",
+        "required": false,
+        "unit": "m above the gauge datum",
+        "description": "Highest flood level on record, with its date in remark if known.",
+        "allowed": []
+      },
+      {
+        "name": "datum",
+        "type": "string",
+        "required": true,
+        "unit": "-",
+        "description": "Datum of these levels (must match the observations).",
+        "allowed": []
+      },
+      {
+        "name": "effective_from",
+        "type": "date",
+        "required": true,
+        "unit": "YYYY-MM-DD",
+        "description": "First day these levels applied.",
+        "allowed": []
+      },
+      {
+        "name": "effective_to",
+        "type": "date",
+        "required": false,
+        "unit": "YYYY-MM-DD",
+        "description": "Last day they applied; empty if still in force.",
+        "allowed": []
+      },
+      {
+        "name": "remark",
+        "type": "string",
+        "required": false,
+        "unit": "-",
+        "description": "Reason for a revision, if known.",
+        "allowed": []
+      }
+    ]
+  },
+  "optional_files": {
+    "hourly_observations.csv": "observations.csv",
+    "telemetry_observations.csv": "observations.csv"
+  },
+  "delivery_json": {
+    "source": "Organisation and system the data came from (e.g. 'Central Water Commission, India-WRIS download').",
+    "licence": "Terms of use as stated by the provider, including any redistribution limits.",
+    "provided_to": "Who received it (project guide / college).",
+    "delivered_on": "Date received (YYYY-MM-DD).",
+    "period": "Period covered, e.g. '1991-01-01 to 2020-12-31'.",
+    "contact": "Provider contact or request reference number.",
+    "notes": "Anything the provider said about methods, units, datums or gaps."
+  }
+}

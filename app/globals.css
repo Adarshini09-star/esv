@@ -1,0 +1,401 @@
+@import '@fontsource/atkinson-hyperlegible/400.css';
+@import '@fontsource/atkinson-hyperlegible/700.css';
+@import '@fontsource-variable/archivo/wdth.css';
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * TerraSense design tokens (redesign, November 2026).
+ * Base palette from the brief: warm ivory #E8E8D8, sage #A8B9A0, deep forest #526B54, dark olive #34483B,
+ * terracotta #C98F70, sand #D9CBB4, off-white #F6F3EA.
+ *
+ * Tailwind's named palettes are remapped so older markup (sign-in, sign-up) follows the new palette:
+ *   slate -> olive-tinted neutrals, emerald -> forest, lime -> sage, amber -> ochre (approaching),
+ *   orange -> terracotta (warning), rose -> muted red (danger), violet -> scenario (olive-grey).
+ * New components use the semantic tokens further down (bg-card, text-ink, bg-st-warning ...).
+ */
+@theme {
+  --font-sans: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --font-display: 'Archivo Variable', 'Atkinson Hyperlegible', system-ui, sans-serif;
+
+  --color-white: #f6f3ea;
+
+  --color-slate-50: #f6f3ea;
+  --color-slate-100: #eeeadd;
+  --color-slate-200: #dfd9c8;
+  --color-slate-300: #c7c2ae;
+  --color-slate-400: #9ea48f;
+  --color-slate-500: #78806f;
+  --color-slate-600: #5b6556;
+  --color-slate-700: #46523f;
+  --color-slate-800: #34483b;
+  --color-slate-900: #26332b;
+  --color-slate-950: #1a231d;
+
+  --color-emerald-50: #eef2ea;
+  --color-emerald-100: #dce5d6;
+  --color-emerald-200: #bccbb4;
+  --color-emerald-300: #a8b9a0;
+  --color-emerald-400: #7f9a7c;
+  --color-emerald-500: #607d61;
+  --color-emerald-600: #526b54;
+  --color-emerald-700: #435a46;
+  --color-emerald-800: #34483b;
+  --color-emerald-900: #283a2e;
+  --color-emerald-950: #1a271e;
+
+  --color-lime-300: #c3d1bb;
+  --color-lime-500: #8cab85;
+  --color-lime-700: #526b54;
+
+  --color-amber-50: #f8f0de;
+  --color-amber-100: #f0e1bd;
+  --color-amber-200: #e3c88a;
+  --color-amber-300: #d0a85a;
+  --color-amber-400: #c09040;
+  --color-amber-500: #ae7c24;
+  --color-amber-600: #8f6520;
+  --color-amber-700: #6f4f1b;
+  --color-amber-800: #573e17;
+  --color-amber-900: #443114;
+  --color-amber-950: #2a1e0b;
+
+  --color-orange-50: #f7ece4;
+  --color-orange-100: #eed6c7;
+  --color-orange-200: #deb39b;
+  --color-orange-300: #c98f70;
+  --color-orange-400: #b8714c;
+  --color-orange-500: #9c4720;
+  --color-orange-600: #823b1b;
+  --color-orange-700: #693017;
+  --color-orange-800: #522613;
+  --color-orange-900: #3f1d0f;
+  --color-orange-950: #261107;
+
+  --color-rose-50: #f6e7e4;
+  --color-rose-100: #ecccc6;
+  --color-rose-200: #d9a097;
+  --color-rose-300: #c3766a;
+  --color-rose-400: #a84d42;
+  --color-rose-500: #8c3329;
+  --color-rose-600: #6e1f1a;
+  --color-rose-700: #581915;
+  --color-rose-800: #451411;
+  --color-rose-900: #340f0d;
+  --color-rose-950: #200807;
+
+  --color-violet-50: #f0efe9;
+  --color-violet-100: #e1dfd3;
+  --color-violet-300: #aeab98;
+  --color-violet-800: #4c4a3c;
+  --color-violet-900: #3a392e;
+  --color-violet-950: #26251e;
+}
+
+/* Semantic tokens. Values live in :root / .dark so one class works in both themes. */
+@theme inline {
+  --color-page: var(--ts-page);
+  --color-card: var(--ts-card);
+  --color-card-2: var(--ts-card-2);
+  --color-sand: var(--ts-sand);
+  --color-sage: var(--ts-sage);
+  --color-forest: var(--ts-forest);
+  --color-olive: var(--ts-olive);
+  --color-terracotta: var(--ts-terracotta);
+  --color-ink: var(--ts-ink);
+  --color-ink-2: var(--ts-ink-2);
+  --color-ink-3: var(--ts-ink-3);
+  --color-line: var(--ts-line);
+  --color-line-strong: var(--ts-line-strong);
+  --color-on-forest: var(--ts-on-forest);
+  --color-nav: var(--ts-nav);
+  --color-nav-ink: var(--ts-nav-ink);
+  --color-nav-active: var(--ts-nav-active);
+  --color-st-normal: var(--ts-st-normal);
+  --color-st-approach: var(--ts-st-approach);
+  --color-st-warning: var(--ts-st-warning);
+  --color-st-danger: var(--ts-st-danger);
+  --color-st-normal-ink: var(--ts-st-normal-ink);
+  --color-st-approach-ink: var(--ts-st-approach-ink);
+  --color-st-warning-ink: var(--ts-st-warning-ink);
+  --color-st-danger-ink: var(--ts-st-danger-ink);
+  --color-st-normal-bg: var(--ts-st-normal-bg);
+  --color-st-approach-bg: var(--ts-st-approach-bg);
+  --color-st-warning-bg: var(--ts-st-warning-bg);
+  --color-st-danger-bg: var(--ts-st-danger-bg);
+  --color-water: var(--ts-water);
+  --color-rain: var(--ts-rain);
+  --color-demo-bg: var(--ts-demo-bg);
+  --color-demo-ink: var(--ts-demo-ink);
+}
+
+:root {
+  color-scheme: light;
+  --ts-page: #e8e8d8;
+  --ts-card: #f6f3ea;
+  --ts-card-2: #efe9dc;
+  --ts-sand: #d9cbb4;
+  --ts-sage: #a8b9a0;
+  --ts-forest: #526b54;
+  --ts-olive: #34483b;
+  --ts-terracotta: #c98f70;
+  --ts-ink: #25302a;
+  --ts-ink-2: #4f5b51;
+  --ts-ink-3: #5f685c; /* Stage 8: was #6f786c (4.13:1 on card); now 5.23:1 on --ts-card, 4.79:1 on --ts-card-2 (WCAG AA) */
+  --ts-line: #d6cfbd;
+  --ts-line-strong: #b9b19b;
+  --ts-on-forest: #f6f3ea;
+  --ts-nav: #34483b;
+  --ts-nav-ink: #dfe4d6;
+  --ts-nav-active: #a8b9a0;
+  /* Station status: an ordered ramp, light to dark with severity (validated: monotone L, gaps >= 0.06).
+     Always shown with an icon and a text label, never colour alone. */
+  --ts-st-normal: #8cab85;
+  --ts-st-approach: #ae7c24;
+  --ts-st-warning: #9c4720;
+  --ts-st-danger: #6e1f1a;
+  --ts-st-normal-ink: #3f5a41;
+  --ts-st-approach-ink: #6f4f1b;
+  --ts-st-warning-ink: #7a3618;
+  --ts-st-danger-ink: #6e1f1a;
+  --ts-st-normal-bg: #e3eadc;
+  --ts-st-approach-bg: #f3e6c8;
+  --ts-st-warning-bg: #f1dccd;
+  --ts-st-danger-bg: #eed5d0;
+  --ts-water: #34483b;
+  --ts-rain: #a8b9a0;
+  --ts-demo-bg: #e9dcc3;
+  --ts-demo-ink: #4e3f22;
+  /* Stage 8 chart pair: severe vs not severe (two lightness steps of the brand green; no status colours) */
+  --ts-chart-severe: #34483b;
+  --ts-chart-other: #b9c7b1;
+
+  --background: var(--ts-page);
+  --foreground: var(--ts-ink);
+}
+
+.dark {
+  color-scheme: dark;
+  --ts-page: #1b221d;
+  --ts-card: #252f28;
+  --ts-card-2: #2c3830;
+  --ts-sand: #4a4434;
+  --ts-sage: #7f9a7c;
+  --ts-forest: #8fae89;
+  --ts-olive: #c9d4bf;
+  --ts-terracotta: #d39a7c;
+  --ts-ink: #ebe9dc;
+  --ts-ink-2: #bfc6b5;
+  --ts-ink-3: #959e8e;
+  --ts-line: #37433a;
+  --ts-line-strong: #4b594e;
+  --ts-on-forest: #1b221d;
+  --ts-nav: #151b17;
+  --ts-nav-ink: #c9d0bf;
+  --ts-nav-active: #526b54;
+  /* Dark ramp (validated against #27312A): severity reads lighter. */
+  --ts-st-normal: #4d6f4b;
+  --ts-st-approach: #a27c2c;
+  --ts-st-warning: #d8835a;
+  --ts-st-danger: #f6bdb0;
+  --ts-st-normal-ink: #a9c6a2;
+  --ts-st-approach-ink: #e2bd6e;
+  --ts-st-warning-ink: #eba07c;
+  --ts-st-danger-ink: #f6bdb0;
+  --ts-st-normal-bg: #2c3b2d;
+  --ts-st-approach-bg: #3d3420;
+  --ts-st-warning-bg: #43291d;
+  --ts-st-danger-bg: #47221f;
+  --ts-water: #c9d4bf;
+  --ts-rain: #6f8a6c;
+  --ts-demo-bg: #4a4130;
+  --ts-demo-ink: #ecdcb9;
+  --ts-chart-severe: #d7e2cc;
+  --ts-chart-other: #5a7158;
+
+  --background: var(--ts-page);
+  --foreground: var(--ts-ink);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-stretch: 87.5%;
+  letter-spacing: -0.01em;
+}
+
+button, select, input, textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ts-forest);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--ts-sage);
+  color: var(--ts-olive);
+}
+
+/* Gauge staff water level: the one orchestrated motion. It rises to the current stage when a station loads. */
+.staff-water {
+  transition: y 900ms cubic-bezier(0.22, 1, 0.36, 1), height 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Simulated scenario surfaces: a diagonal hatch so they never read as observations, even without colour. */
+.scenario-hatch {
+  background-image: repeating-linear-gradient(135deg, transparent 0 9px, color-mix(in srgb, var(--ts-line-strong) 35%, transparent) 9px 10px);
+}
+
+/* Subtle paper texture for the welcome band. */
+.contour-bg {
+  background-image: radial-gradient(circle at 12% 120%, transparent 0 58px, color-mix(in srgb, var(--ts-sage) 22%, transparent) 58px 59px, transparent 59px 84px, color-mix(in srgb, var(--ts-sage) 18%, transparent) 84px 85px, transparent 85px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ts-line-strong);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: var(--ts-line-strong);
+}
+
+/* TerraSense welcome page animations */
+.ts-landing { scroll-behavior: smooth; }
+.ts-fade-up { animation: tsFadeUp .8s ease both; }
+.ts-delay-1 { animation-delay: .12s; }
+.ts-delay-2 { animation-delay: .24s; }
+.ts-delay-3 { animation-delay: .36s; }
+
+.ts-hero-art { isolation: isolate; }
+.ts-glow {
+  position: absolute; inset: 12%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(137,166,126,.32), transparent 68%);
+  filter: blur(20px); z-index: -1;
+  animation: tsGlow 6s ease-in-out infinite alternate;
+}
+.ts-river-scene {
+  position: absolute; inset: 12% 0 10%;
+  filter: drop-shadow(0 25px 25px rgba(38,65,47,.18));
+  animation: tsFloat 7s ease-in-out infinite;
+}
+.ts-orbit {
+  position: absolute; border: 1px solid rgba(96,125,97,.25);
+  border-radius: 50%; pointer-events: none;
+}
+.ts-orbit-one { inset: 4% 7%; transform: rotate(-18deg); }
+.ts-orbit-two { inset: 13% 1%; transform: rotate(22deg); }
+.ts-wave { stroke-dasharray: 16 18; animation: tsFlow 9s linear infinite; }
+.ts-wave-two { animation-duration: 12s; animation-direction: reverse; }
+.ts-wave-three { animation-duration: 15s; }
+.ts-data-card {
+  position: absolute; z-index: 5; padding: 15px 18px;
+  border: 1px solid rgba(185,177,155,.65);
+  border-radius: 16px; background: var(--ts-card);
+  box-shadow: 0 14px 40px rgba(37,48,42,.12);
+  animation: tsFloat 6s ease-in-out infinite;
+}
+.ts-card-top { top: 5%; left: 0; }
+.ts-card-bottom { right: 0; bottom: 4%; animation-delay: -3s; }
+.ts-floating-dot {
+  position: absolute; width: 10px; height: 10px; border-radius: 50%;
+  background: #78966d; box-shadow: 0 0 0 7px rgba(120,150,109,.15);
+  animation: tsPulse 2.8s ease-in-out infinite;
+}
+.ts-dot-one { top: 27%; right: 12%; }
+.ts-dot-two { bottom: 25%; left: 8%; animation-delay: -1.3s; }
+
+@keyframes tsFadeUp {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes tsFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes tsFlow { to { stroke-dashoffset: -140; } }
+@keyframes tsPulse {
+  0%, 100% { transform: scale(.85); opacity: .7; }
+  50% { transform: scale(1.2); opacity: 1; }
+}
+@keyframes tsGlow {
+  from { opacity: .55; transform: scale(.92); }
+  to { opacity: 1; transform: scale(1.08); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ts-landing *, .ts-landing *::before, .ts-landing *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* Subtle scroll-triggered reveal for feature and workflow cards */
+@supports (animation-timeline: view()) {
+  .ts-scroll-reveal {
+    animation: tsReveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 35%;
+  }
+}
+@keyframes tsReveal {
+  from { opacity: .2; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Flood replay: decorative ripples below the waterline. They carry no data and stop for reduced motion. */
+@keyframes rs-drift { from { transform: translateX(-18px); } to { transform: translateX(18px); } }
+.rs-ripples { animation: rs-drift 5s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .rs-ripples { animation: none; } }

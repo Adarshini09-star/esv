@@ -1,0 +1,157 @@
+gauge_id,station_name,river,basin,state,station_type,station_group,warning_m,danger_m,record_start,record_end,sub_basin,is_regulated,stage_only,datum_suspect,holdout_unseen_gauge,holdout_unseen_subbasin,iped_first,iped_last,iped_days,iped_rain_missing_days,iped_missing_area_fraction,latest_event_1991_2020
+19,Dowlaiswaram(state gov. site),Godavari,Godavari,Andhra Pradesh,unknown,19,14.25,16.08,2018-01-01,2020-05-27,Godavari | godavari,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-03
+29,Mantralayam,Krishna/Tungabha dra,Krishna,Andhra Pradesh,river,29,310.0,312.0,1972-06-01,2020-05-27,Krishna | krishna/tungabhadra,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-12
+31,Kunavaram,Godavari,Godavari,Andhra Pradesh,unknown,31,37.74,39.24,2018-01-01,2020-05-27,Godavari | godavari,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-07
+32,Bawapuram,Krishna/ Tungabhadra,Krishna,Andhra Pradesh,river,32,276.0,278.0,1965-06-01,2020-05-27,Krishna | krishna/tungabhadra,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-12
+85,Srikakulam,Nagavali,East Flowing Rivers between Mahanadi and Pennar,Andhra Pradesh,river,85,10.17,10.8,1990-08-25,2020-05-27,East Flowing Rivers between Mahanadi and Pennar | nagavali,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2020-04-24
+97,Kunturla,Machkund,Godavari,Andhra Pradesh,river,97,856.66,858.16,2018-01-01,2019-08-19,Godavari | machkund,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-04
+130,Jagdalpur,Godavari/ Indravati,Godavari,Chhattisgarh,river,130,539.5,540.8,1965-06-01,2020-05-27,Godavari | godavari/indravati,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2020-05-21
+162,Silvassa,Damanganga,West Flowing Rivers from Tapi to Tadri,Dadra and Nagar Haveli and Daman and Diu,unknown,162,29.0,30.0,2018-01-01,2019-08-20,West Flowing Rivers from Tapi to Tadri | damanganga,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-03
+175,Panam dam,Mahi/Panam,Mahi,Gujarat,reservoir,175,126.18,128.0,2018-01-01,2020-05-27,Mahi | mahi/panam,1,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-11
+180,Surat,Tapi,Tapi,Gujarat,unknown,180,8.5,9.5,2018-07-01,2020-04-23,Tapi | tapi,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-04
+196,Garudeshwar,Narmada,Narmada,Gujarat,river,196,30.48,31.09,1972-03-22,2020-04-23,Narmada | narmada,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2013-08-24
+208,Nanipalsan,Damanganga,West Flowing Rivers from Tapi to Tadri,Gujarat,river,208,101.0,102.0,1983-10-01,2019-08-20,West Flowing Rivers from Tapi to Tadri | damanganga,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-03
+243,Kadana dam,Mahi,Mahi,Gujarat,reservoir,243,126.18,127.71,2018-01-01,2020-05-27,Mahi | mahi,1,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-09-20
+294,Nanipalson,Damanganga,West Flowing Rivers from Tapi to Tadri,Gujarat,unknown,208,101.0,102.0,2019-02-05,2020-05-27,West Flowing Rivers from Tapi to Tadri | damanganga,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-03
+308,Jamshedpur,Subarnarekha,Subarnarekha,Jharkhand,river,308,122.5,123.5,1972-02-01,2020-05-27,Subarnarekha | subarnarekha,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2017-07-26
+318,Haladi,Haladi,West Flowing Rivers from Tadri to Kanyakumari,Karnataka,river,318,6.5,8.0,1985-12-30,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | haladi,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2019-08-10
+319,T. bekkupe,Cauvery/Arkavathi,Cauvery,Karnataka,river,319,605.25,605.5,2003-09-29,2020-05-27,Cauvery | cauvery/arkavathi,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2017-10-13
+324,Shimoga,Krishna/Tungabhadra,Krishna,Karnataka,river,324,566.5,567.5,1972-01-22,2020-05-27,Krishna | krishna/tungabhadra,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-06
+329,Deongaon bridge,Krishna/Bhima,Krishna,Karnataka,unknown,329,402.0,404.5,2018-01-01,2020-05-27,Krishna | krishna/bhima,0,1,1,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-07
+338,Deosugur,Krishna,Krishna,Karnataka,river,338,334.511,335.511,1965-06-01,2020-05-27,Krishna | krishna,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+345,Kokangaon,Krishna/ Bhima/Borinala,Krishna,Karnataka,river,345,456.5,457.6,1979-07-25,2019-08-20,Krishna | krishna/bhima,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,
+346,Avershe,Sita,West Flowing Rivers from Tadri to Kanyakumari,Karnataka,river,346,14.85,18.0,2002-06-25,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | sita,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-06
+349,Santeguli,Aghanashini,West Flowing Rivers from Tadri to Kanyakumari,Karnataka,river,349,14.0,17.0,1988-06-01,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | aghanashini,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-02
+355,Sakleshpur,Cauvery/,Cauvery,Karnataka,river,355,891.45,893.0,2002-04-05,2020-05-27,Cauvery | cauvery/,0,0,0,1,1,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+361,T.k.halli,Cauvery/Shimsha,Cauvery,Karnataka,river,361,582.25,582.5,1978-06-12,2020-05-27,Cauvery | cauvery/shimsha,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2017-11-25
+363,Malkhed,Krishna/Bhima/Ka gna,Krishna,Karnataka,river,363,397.0,398.0,1990-08-15,2019-08-20,Krishna | krishna/bhima,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2016-09-23
+364,Bantwal,Nethravathi,West Flowing Rivers from Tadri to Kanyakumari,Karnataka,river,364,7.0,9.0,1970-11-01,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | nethravathi,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-06
+367,Bhadra dam,Krishna,Krishna,Karnataka,reservoir,367,657.75,657.75,2018-01-01,2020-05-27,Krishna | krishna,1,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2018-09-15
+369,Haralahalli,Krishna/Tungabhadra,Krishna,Karnataka,river,369,514.5,517.0,1966-12-13,2020-05-27,Krishna | krishna/tungabhadra,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2014-08-07
+370,Pulikukku,Kumaradhara,West Flowing Rivers from Tadri to Kanyakumari,Karnataka,unknown,370,77.87,78.87,2018-01-08,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | kumaradhara,0,1,1,0,0,1991-01-01,2023-12-31,12053,0,0.0,2020-05-19
+372,Addoor,Gurupur,West Flowing Rivers from Tadri to Kanyakumari,Karnataka,river,372,3.5,6.5,2003-07-17,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | gurupur,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-09
+376,Huvinhedigi,Krishna,Krishna,Karnataka,river,376,355.24,356.24,1976-02-01,2020-05-27,Krishna | krishna,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-09
+388,Narayanpur dam,Krishna,Krishna,Karnataka,reservoir,388,492.25,492.25,2016-12-16,2020-05-27,Krishna | krishna,1,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2020-04-30
+391,Yadgir,Krishna/Bhima,Krishna,Karnataka,river,391,359.50300000000004,360.503,1965-06-01,2020-05-27,Krishna | krishna/bhima,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2009-10-04
+394,Biligundulu,Cauvery,Cauvery,Karnataka,river,394,259.2,262.0,1971-08-30,2020-05-27,Cauvery | cauvery,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2018-07-09
+395,Sadalga (seasonal),Krishna/ Dudhganga,Krishna,Karnataka,river,395,537.8,538.8,1969-06-01,2020-05-27,Krishna | krishna/dudhganga,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-06
+396,Yennehole,Swarna/Yennehole,West Flowing Rivers from Tadri to Kanyakumari,Karnataka,river,396,20.5,23.0,1989-07-24,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | swarna/yennehole,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-05
+397,Gokak falls,Krishna/ Ghataprabha,Krishna,Karnataka,river,397,542.0,544.0,1971-07-14,2019-08-20,Krishna | krishna/ghataprabha,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2019-08-02
+399,Peruvampadam,Chaliyar,West Flowing Rivers from Tapi to Tadri,Kerala,unknown,399,26.5,27.5,2019-06-01,2020-05-27,West Flowing Rivers from Tapi to Tadri | chaliyar,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+403,Kuttyadi,Kuttyadi,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,403,5.95,6.95,2000-03-13,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | kuttyadi,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+404,Chakkalakuth,Kudhirapuzha,West Flowing Rivers from Tadri to Kanyakumari,Kerala,unknown,404,17.9,18.9,2019-06-01,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | kudhirapuzha,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+406,Kottathara,Bhavani,Cauvery,Kerala,river,406,290.65,291.65,2017-06-15,2020-05-27,Cauvery | bhavani,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-06
+407,Erinjipuzha,Payaswani,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,407,18.03,19.03,1985-06-25,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | payaswani,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2019-08-10
+411,Ramamangalam,Muvattupuzha,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,411,8.0,9.0,1978-04-25,2019-08-20,West Flowing Rivers from Tadri to Kanyakumari | muvattupuzha,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2018-08-16
+412,Kalampur,Muvattupuzha/,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,412,12.64,13.64,1986-06-23,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | muvattupuzha/,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+414,Karathodu,Kadalundi,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,414,12.0,13.0,1986-06-20,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | kadalundi,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-09
+415,Kuniyil,Chaliyar,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,415,10.85,11.85,1979-01-04,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | chaliyar,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-09
+417,Kumbidi,Bharathapuzha,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,417,8.2,9.2,1979-05-01,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | bharathapuzha,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-09
+420,Neeleeswaram,Periyar,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,420,9.0,10.0,1971-03-16,2019-08-20,West Flowing Rivers from Tadri to Kanyakumari | periyar,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+421,Palakadavu,Karamana,West Flowing Rivers from Tadri to Kanyakumari,Kerala,unknown,421,8.3,9.3,2019-07-01,2020-04-30,West Flowing Rivers from Tadri to Kanyakumari | karamana,0,1,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-09
+422,Nellipalli,Kallada,West Flowing Rivers from Tadri to Kanyakumari,Kerala,unknown,422,18.0,20.0,2019-06-01,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | kallada,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-10
+423,Ayilam,Vamanapuram,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,423,6.0,8.5,1978-12-01,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | vamanapuram,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2018-08-15
+426,Manikal,Manimala,West Flowing Rivers from Tadri to Kanyakumari,Kerala,unknown,426,77.4,78.4,2019-07-01,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | manimala,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+427,Kallooppara,Pampa/Manimala,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,427,5.0,6.0,1985-06-19,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | pampa/manimala,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+428,Kidangoor,Meenachil,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,428,6.16,7.16,1985-07-02,2019-12-07,West Flowing Rivers from Tadri to Kanyakumari | meenachil,0,0,0,1,1,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+429,Thumpamon,Pamba/Achankovil,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,429,9.0,10.0,1977-12-21,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | pamba/achankovil,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+430,Arangali,Periyar/Chalakudy,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,430,7.1,8.1,1978-04-27,2020-05-14,West Flowing Rivers from Tadri to Kanyakumari | periyar/chalakudy,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2018-08-15
+431,Pulamanthole,Bharathapuzha/Pulanthodu,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,431,15.6,16.6,1986-02-17,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | bharathapuzha/pulanthodu,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+434,Madamon,Pamba,West Flowing Rivers from Tapi to Tadri,Kerala,unknown,434,100.0,101.0,2019-06-01,2020-05-27,West Flowing Rivers from Tapi to Tadri | pamba,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+438,Malakkara,Pampa,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,438,6.0,7.0,1985-06-19,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | pampa,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2018-08-14
+440,Pattazhy,Kallada,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,440,7.0,8.0,1978-04-20,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | kallada,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2018-08-15
+441,Perumannu,Valapatnam,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,441,17.2,18.2,1985-06-26,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | valapatnam,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+445,Pallippady,Kothamangalam,West Flowing Rivers from Tadri to Kanyakumari,Kerala,unknown,445,23.8,24.8,2019-07-01,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | kothamangalam,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+446,Pudur,Bharathapuzha/ Kannadipuzha,West Flowing Rivers from Tadri to Kanyakumari,Kerala,river,446,63.5,64.5,1985-09-02,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | bharathapuzha/kannadipuzha,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2009-11-08
+472,Hoshangabad,Narmada,Narmada,Madhya Pradesh,river,472,292.8,293.8,1972-09-16,2020-05-27,Narmada | narmada,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-12-27
+485,Indirasagar dam,Narmada,Narmada,Madhya Pradesh,reservoir,485,262.13,263.35,2018-07-01,2020-05-27,Narmada | narmada,1,1,1,0,0,1991-01-01,2023-12-31,12053,0,0.0,2018-07-04
+509,Mohanpur,Kangsabati,Ganga,Madhya Pradesh,unknown,509,24.73,25.73,2010-06-15,2020-08-28,Ganga | kangsabati,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2020-08-23
+526,Barmanghat,Narmada,Narmada,Madhya Pradesh,river,526,322.0,323.0,1971-11-20,2020-05-27,Narmada | narmada,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-15
+544,Mandla,Narmada,Narmada,Madhya Pradesh,unknown,544,437.2,437.8,2018-01-01,2020-05-27,Narmada | narmada,0,1,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+560,Burhanpur,Tapi,Tapi,Madhya Pradesh,river,560,218.0,220.98,1972-09-14,2019-08-20,Tapi | tapi,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-06
+562,Purna at gopalkheda,Tapi/Purna,Tapi,Maharashtra,river,562,245.0,,1977-06-01,2020-05-27,Tapi | tapi/purna,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2014-09-08
+571,Pauni,Godavari/Pranhita/ Wainganga,Godavari,Maharashtra,river,571,226.73,227.73,1964-09-21,2020-05-27,Godavari | godavari/pranhita,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2005-09-15
+585,Ozerkheda,Damanganga/ Wagh,West Flowing Rivers from Tapi to Tadri,Maharashtra,unknown,585,88.0,90.0,2019-02-05,2020-01-31,West Flowing Rivers from Tapi to Tadri | damanganga/wagh,0,1,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2019-09-20
+589,Arjunwad (seasonal),Krishna,Krishna,Maharashtra,river,589,539.2,540.7,1969-01-01,2020-05-27,Krishna | krishna,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-04
+596,Niivali,Bav,West Flowing Rivers from Tapi to Tadri,Maharashtra,unknown,596,9.4,11.0,2018-01-01,2020-05-27,West Flowing Rivers from Tapi to Tadri | bav,0,1,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2019-08-03
+602,Mahad,Savitri,West Flowing Rivers from Tapi to Tadri,Maharashtra,unknown,602,10.0,11.0,2018-01-01,2020-05-27,West Flowing Rivers from Tapi to Tadri | savitri,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-06
+603,Wadakbal,Krishna/ Bhima/Sina,Krishna,Maharashtra,river,603,426.5,427.5,1965-06-01,2020-05-27,Krishna | krishna/bhima,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2008-09-15
+609,Bamni (balharsha),Wardha,Godavari,Maharashtra,river,609,171.5,174.0,1965-12-01,2020-05-27,Godavari | wardha,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2013-08-01
+612,Takli,Krishna/Bhima,Krishna,Maharashtra,river,612,419.0,420.5,1965-06-01,2020-05-27,Krishna | krishna/bhima,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-07
+617,Hathnur,Tapi,Tapi,Maharashtra,unknown,617,212.0,214.0,2018-01-01,2019-08-20,Tapi | tapi,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2018-11-01
+626,Ujani dam,Krishna,Krishna,Maharashtra,reservoir,626,496.83,497.58,2018-11-01,2019-08-20,Krishna | krishna,1,1,1,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-07-07
+635,Kopergaon,Godavari,Godavari,Maharashtra,river,635,490.9,493.68,2014-06-01,2020-05-27,Godavari | godavari,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2020-02-19
+636,Gopalkheda,Tapi/Purna,Tapi,Maharashtra,river,562,245.0,,1977-06-01,2019-08-20,Tapi | tapi/purna,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2018-08-17
+640,Dhond,Krishna/Bhima,Krishna,Maharashtra,river,640,504.0,505.0,1967-12-01,2019-08-20,Krishna | krishna/bhima,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-05
+642,Narsingpur,Krishna/Bhima,Krishna,Maharashtra,river,642,458.403,459.033,1966-12-01,2019-08-20,Krishna | krishna/bhima,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-06
+643,Terwad (seasonal),Krishna/ Panchganga,Krishna,Maharashtra,river,643,534.0,536.0,1979-08-22,2020-05-27,Krishna | krishna/panchganga,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2017-07-21
+645,Nasik,Godavari,Godavari,Maharashtra,unknown,645,558.1,559.6,2018-01-01,2020-05-07,Godavari | godavari,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-03
+646,Nagothane,Amba,West Flowing Rivers from Tapi to Tadri,Maharashtra,river,646,8.0,9.0,2016-05-01,2020-05-27,West Flowing Rivers from Tapi to Tadri | amba,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2020-05-20
+648,Pen,Bhogeswari,West Flowing Rivers from Tapi to Tadri,Maharashtra,river,648,12.295,13.0,2016-05-01,2020-05-25,West Flowing Rivers from Tapi to Tadri | bhogeswari,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-04
+650,Yerli,Tapi/Purna,Tapi,Maharashtra,river,650,221.0,223.0,1973-04-09,2019-08-20,Tapi | tapi/purna,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-09
+654,Warunji,Krishna/Koyna,Krishna,Maharashtra,river,654,562.8,565.2,1966-01-01,2020-05-27,Krishna | krishna/koyna,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-05
+656,Nandre,Yerala,Krishna,Maharashtra,river,656,540.17,542.21,2018-01-01,2020-05-27,Krishna | yerala,0,0,1,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-06
+665,Wankhed,Tapi,Tapi,Maharashtra,unknown,665,252.7,254.9,2018-01-01,2019-08-20,Tapi | tapi,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-07
+668,Badlapur,Ulhas,West Flowing Rivers from Tapi to Tadri,Maharashtra,river,668,16.5,17.5,2013-06-01,2020-05-27,West Flowing Rivers from Tapi to Tadri | ulhas,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-04
+678,Kurundwad,Krishna,Krishna,Maharashtra,river,678,535.64,537.16,1972-05-01,2020-05-27,Krishna | krishna,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-04
+679,Yelli,Godavari,Godavari,Maharashtra,river,679,221.0,223.0,1978-06-01,2020-05-27,Godavari | godavari,0,0,1,0,0,1991-01-01,2023-12-31,12053,0,0.0,2020-04-07
+681,Samdoli (seasonal),Krishna/Varna,Krishna,Maharashtra,river,681,541.95,543.15,1964-12-01,2020-05-27,Krishna | krishna/varna,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-04
+682,Sarati,Krishna/Bhima/ Nira,Krishna,Maharashtra,river,682,474.128,475.128,1965-06-01,2019-08-20,Krishna | krishna/bhima,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-05
+684,Karad,Krishna,Krishna,Maharashtra,river,684,563.41,567.04,1965-06-01,2020-05-27,Krishna | krishna,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-05
+694,Akhuapada,Baitarni,Brahmani and Baitarni,Odisha,barrage,694,17.83,17.83,2018-01-01,2020-05-27,Brahmani and Baitarni | baitarni,1,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2018-07-23
+705,Rengali dam u/s,Brahmni,Brahmani and Baitarni,Odisha,reservoir,705,123.5,125.4,2018-07-01,2019-08-20,Brahmani and Baitarni | brahmni,1,1,1,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-07-28
+707,Govindapur (nh5 road bridge),Burhabalang,Subarnarekha,Odisha,river,707,7.21,8.13,1992-03-07,2020-05-27,Subarnarekha | burhabalang,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2018-10-13
+715,Purushottampur,Rushikulya,East Flowing Rivers between Mahanadi and Pennar,Odisha,river,715,15.835,16.835,1989-06-14,2020-05-27,East Flowing Rivers between Mahanadi and Pennar | rushikulya,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2018-10-12
+724,Gunupur,Vamsadhara,East Flowing Rivers between Mahanadi and Pennar,Odisha,river,724,83.0,84.0,1989-06-15,2020-05-27,East Flowing Rivers between Mahanadi and Pennar | vamsadhara,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2018-10-12
+727,Jamsholaghat,Subarnarekha,Subarnarekha,Odisha,river,727,48.32,49.16,2004-06-17,2020-05-27,Subarnarekha | subarnarekha,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2019-10-26
+731,Rajghat,Subarnarekha,Subarnarekha,Odisha,river,731,9.45,10.36,2017-01-01,2020-05-27,Subarnarekha | subarnarekha,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2018-09-24
+734,Naraj,Mahanadi,Mahanadi,Odisha,unknown,734,25.41,26.41,2018-01-01,2020-05-27,Mahanadi | mahanadi,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2018-07-23
+739,Anandapur,Baitarni,Brahmani and Baitarni,Odisha,river,739,37.44,38.36,1972-03-07,2020-05-27,Brahmani and Baitarni | baitarni,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2017-07-24
+759,Jenapur,Brahmani,Brahmani and Baitarni,Odisha,river,759,22.0,23.0,1990-01-01,2020-05-27,Brahmani and Baitarni | brahmani,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2017-07-29
+768,Kashinagar,Vamsadhara,East Flowing Rivers between Mahanadi and Pennar,Odisha,river,768,54.1,54.6,2014-01-01,2020-05-27,East Flowing Rivers between Mahanadi and Pennar | vamsadhara,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-11-01
+786,Mahi dam,Mahi,Mahi,Rajasthan,reservoir,786,281.5,281.5,2018-01-01,2020-05-27,Mahi | mahi,1,1,1,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-02-07
+814,Banas at abu road,Banas,West Flowing Rivers of Kutch and Saurashtra including Luni,Rajasthan,river,814,258.0,259.0,1980-06-23,2020-05-27,West Flowing Rivers of Kutch and Saurashtra including Luni | banas,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,1992-09-08
+830,Kodumudi,Cauvery,Cauvery,Tamil Nadu,river,830,125.5,126.5,1971-06-21,2020-05-27,Cauvery | cauvery,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2013-08-05
+832,Alandurai,Noyyal,Cauvery,Tamil Nadu,river,832,445.465,445.965,2017-06-01,2020-05-27,Cauvery | noyyal,0,0,1,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-07
+833,Kukkalthurai,Bhavani,Cauvery,Tamil Nadu,river,833,1496.4,1496.8,2017-06-15,2020-05-27,Cauvery | bhavani,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+836,Murappanadu,Tambraparni,East Flowing Rivers between Pennar and Kanyakumari,Tamil Nadu,river,836,19.5,20.5,1977-11-23,2020-05-27,East Flowing Rivers between Pennar and Kanyakumari | tambraparni,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2006-11-23
+844,Nallamaranpatty,Cauvery/,Cauvery,Tamil Nadu,river,844,134.12,135.12,1977-12-01,2020-05-27,Cauvery | cauvery/,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,1993-11-10
+846,Nellithurai,Cauvery/Bhavani,Cauvery,Tamil Nadu,river,846,306.5,307.0,1979-06-01,2020-05-27,Cauvery | cauvery/bhavani,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+852,Kuzhithurai,Thambraparni,West Flowing Rivers from Tadri to Kanyakumari,Tamil Nadu,river,852,2.5,3.5,2000-11-01,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | thambraparni,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-07-01
+858,Theni,Vaigai/Suruliar,East Flowing Rivers between Pennar and Kanyakumari,Tamil Nadu,river,858,282.5,283.5,1978-06-01,2020-05-27,East Flowing Rivers between Pennar and Kanyakumari | vaigai/suruliar,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2020-03-11
+861,Paramakudi,Vaigai,East Flowing Rivers between Pennar and Kanyakumari,Tamil Nadu,river,861,39.6,40.5,1971-11-03,2020-05-27,East Flowing Rivers between Pennar and Kanyakumari | vaigai,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2005-11-25
+872,Musiri,Cauvery,Cauvery,Tamil Nadu,river,872,82.115,83.115,1972-06-02,2020-05-27,Cauvery | cauvery,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2018-07-24
+877,Mettur dam,Cauvery,Cauvery,Tamil Nadu,reservoir,877,240.79,244.14,2017-12-06,2020-05-27,Cauvery | cauvery,1,0,0,1,1,1991-01-01,2023-12-31,12053,0,0.0,2018-07-24
+879,Avarankuppam,Palar,East Flowing Rivers between Pennar and Kanyakumari,Tamil Nadu,river,879,367.21,368.21,1978-06-07,2020-05-27,East Flowing Rivers between Pennar and Kanyakumari | palar,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2017-10-12
+884,Urachikottai,Cauvery,Cauvery,Tamil Nadu,river,884,163.0,164.0,1979-06-01,2020-05-27,Cauvery | cauvery,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2013-08-05
+885,Irrukkankudi,Vaippar,East Flowing Rivers between Pennar and Kanyakumari,Tamil Nadu,river,885,49.9,50.5,1989-11-25,2020-05-24,East Flowing Rivers between Pennar and Kanyakumari | vaippar,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2004-11-02
+889,Elunuthimangalam,Cauvery/Noyyal,Cauvery,Tamil Nadu,river,889,132.0,133.0,1998-08-07,2020-05-27,Cauvery | cauvery/noyyal,0,0,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,1999-10-24
+890,Ashramam,Pazhayar,West Flowing Rivers from Tadri to Kanyakumari,Tamil Nadu,river,890,4.5,6.0,1999-09-21,2020-05-27,West Flowing Rivers from Tadri to Kanyakumari | pazhayar,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2017-12-02
+896,Thengumarahada,Cauvery/Bhavani/,Cauvery,Tamil Nadu,river,896,341.0,342.0,1979-06-01,2020-05-27,Cauvery | cauvery/bhavani,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+898,Gummanur,Ponnaiyar,East Flowing Rivers between Pennar and Kanyakumari,Tamil Nadu,river,898,494.0,495.0,1978-09-01,2020-05-27,East Flowing Rivers between Pennar and Kanyakumari | ponnaiyar,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2019-02-01
+913,Srisailam dam,Krishna,Krishna,Telangana,reservoir,913,269.75,269.75,2019-02-01,2020-04-22,Krishna | krishna,1,1,1,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-05-06
+916,Singur dam,Godavari/Manjira,Godavari,Telangana,reservoir,916,523.6,523.6,2018-05-31,2020-05-27,Godavari | godavari/manjira,1,1,1,0,0,1991-01-01,2023-12-31,12053,0,0.0,2020-03-25
+917,K. agraharam,Krishna,Krishna,Telangana,river,917,281.0,282.0,1981-06-01,2020-02-28,Krishna | krishna,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-10
+922,Dummugudem,Godavari,Godavari,Telangana,unknown,922,53.0,55.0,2018-01-01,2020-05-27,Godavari | godavari,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+925,Bhadrachalam,Godavari,Godavari,Telangana,river,925,45.72,48.77,2006-03-03,2020-05-27,Godavari | godavari,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+926,Jewangi,Krishna/Bhima/ Kagna,Krishna,Telangana,river,926,425.5,426.6,1978-11-24,2019-08-20,Krishna | krishna/bhima,0,0,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,
+939,Nizam sagar(stat govt. site),Godavari/Manjira,Godavari,Telangana,reservoir,939,428.24,428.24,2018-01-01,2020-05-27,Godavari | godavari/manjira,1,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2020-01-23
+943,Eturunagaram,Godavari,Godavari,Telangana,unknown,943,73.32,75.82,2018-01-01,2020-05-27,Godavari | godavari,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-08-08
+944,Khowai,Meghna/,Ganga - Brahmaputra - Meghna/Barak,Tripura,river,944,25.0,26.0,2018-01-01,2020-05-27,Ganga - Brahmaputra - Meghna/Barak | meghna/,0,0,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2019-07-14
+1010,L.R.P. Crossing,sankosh,Unassigned (Missing),West Bengal,unknown,1010,47.81,48.42,2010-06-01,2020-10-31,Unassigned (Missing) | sankosh,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.9611040000000001,2017-08-11
+1012,L.R.P. Crossing,raidak-ii,Unassigned (Missing),West Bengal,unknown,1012,47.81,48.42,2010-06-01,2020-10-31,Unassigned (Missing) | raidak-ii,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.005095,2010-07-21
+1013,Mathabhanga ,Brahmaputra/ Jaldhaka,Ganga - Brahmaputra - Meghna/Barak,West Bengal,unknown,1013,47.7,48.2,2013-06-01,2020-10-31,Ganga - Brahmaputra - Meghna/Barak | brahmaputra/jaldhaka,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.11569100000000002,2020-09-24
+1018,Mekhliganj,Brahmaputra/ Teesta,Ganga - Brahmaputra - Meghna/Barak,West Bengal,unknown,1018,65.45,65.95,2016-07-18,2020-10-31,Ganga - Brahmaputra - Meghna/Barak | brahmaputra/teesta,0,1,0,1,1,1991-01-01,2023-12-31,12053,0,0.0001441863436488841,2020-09-24
+1020,Mundeswari/Harinkhola,Bhagirathi/Damodar/ Mundeswari,Ganga - Brahmaputra - Meghna/Barak,West Bengal,unknown,1085,11.8,12.8,2010-06-01,2011-10-11,Ganga - Brahmaputra - Meghna/Barak | bhagirathi/damodar,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2011-08-18
+1042,Mansai/Mathabhanga ,Brahmaputra/ Jaldhaka,Ganga - Brahmaputra - Meghna/Barak,West Bengal,unknown,1013,47.7,48.2,2010-06-01,2011-10-11,Ganga - Brahmaputra - Meghna/Barak | brahmaputra/jaldhaka,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.11569100000000002,2010-10-22
+1050,Tufanganj,"Brahmaputra/ Torsa/
+Raidak-i",Ganga - Brahmaputra - Meghna/Barak,West Bengal,unknown,1050,34.22,35.3,2012-06-02,2020-10-31,Ganga - Brahmaputra - Meghna/Barak | brahmaputra/torsa,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.902452,2020-09-24
+1056,Katwa,Bhagirathi-II (WB)*,Ganga,West Bengal,unknown,1056,13.1,14.32,2010-07-14,2013-10-31,Ganga | bhagirathi-ii(wb)*,0,1,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2013-10-14
+1059,Domohani ,Brahmaputra/ Teesta,Ganga - Brahmaputra - Meghna/Barak,West Bengal,unknown,1059,85.65,85.95,2010-06-01,2020-10-31,Ganga - Brahmaputra - Meghna/Barak | brahmaputra/teesta,0,1,0,0,1,1991-01-01,2023-12-31,12053,0,0.00014991379739483945,2020-09-23
+1074,Englishbazar ,Padma/Mahananda,Ganga - Brahmaputra - Meghna/Barak,West Bengal,unknown,1074,22.75,23.5,2010-06-17,2020-10-31,Ganga - Brahmaputra - Meghna/Barak | padma/mahananda,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2017-08-19
+1076,Berhampore,Bhagirathi,Ganga - Brahmaputra - Meghna/Barak,West Bengal,unknown,1076,16.92,17.22,2010-06-18,2013-10-31,Ganga - Brahmaputra - Meghna/Barak | bhagirathi,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2012-10-09
+1084,Hanskhali,Bhagirathi/Churni,Ganga - Brahmaputra - Meghna/Barak,West Bengal,unknown,1084,7.96,8.59,2010-06-01,2020-10-31,Ganga - Brahmaputra - Meghna/Barak | bhagirathi/churni,0,1,0,0,1,1991-01-01,2023-12-31,12053,0,0.0,2010-10-26
+1085,Harinkhola,Bhagirathi/Damodar/ Mundeswari,Ganga - Brahmaputra - Meghna/Barak,West Bengal,unknown,1085,11.8,12.8,2012-06-19,2020-10-30,Ganga - Brahmaputra - Meghna/Barak | bhagirathi/damodar,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2017-07-27
+1086,Hasimara,Brahmaputra/ Torsa,Ganga - Brahmaputra - Meghna/Barak,West Bengal,unknown,1086,116.3,116.9,2010-06-01,2020-10-31,Ganga - Brahmaputra - Meghna/Barak | brahmaputra/torsa,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.796039,2017-08-12
+1095,Gheropara        ,Bhagirathi/Ajoy,Ganga - Brahmaputra - Meghna/Barak,West Bengal,unknown,1095,38.42,39.42,2010-06-03,2020-10-31,Ganga - Brahmaputra - Meghna/Barak | bhagirathi/ajoy,0,1,0,0,0,1991-01-01,2023-12-31,12053,0,0.0,2015-08-03
+1100,Katwa,Bhagirathi-II (WB)*,Ganga,West Bengal,unknown,1056,13.1,14.32,2010-06-01,2020-10-31,Ganga | bhagirathi-ii(wb)*,0,1,0,1,0,1991-01-01,2023-12-31,12053,0,0.0,2017-07-29

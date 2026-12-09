@@ -1,0 +1,11 @@
+gauge_id,proposed_canonical_id,physical_station,cwc_station_code,relation,evidence,status
+208,208,Nanipalsan (Damanganga),NWDP:nanipalsan,canonical,"Longer INDOFLOODS record (1983-10-01 to 2019-08-20); catalog type river",proposed
+294,208,Nanipalsan (Damanganga),NWDP:nanipalsan,alias_same_cwc_series,"Same CWC code, coordinates, warning/danger, static attributes and IPED rainfall as 208; identical 08:00 (3,790) and hourly (50,721) Manual readings; name spelt Nanipalson; INDOFLOODS record 2019-02-05 to 2020-05-27",proposed
+562,562,Gopalkheda (Tapi/Purna),NWDP:gopalkheda,canonical,"INDOFLOODS record 1977-06-01 to 2020-05-27 (longest end date)",proposed
+636,562,Gopalkheda (Tapi/Purna),NWDP:gopalkheda,alias_same_cwc_series,"Same CWC code, coordinates, warning level, static attributes and IPED rainfall as 562; identical 08:00 (3,707) and hourly (51,655) Manual readings; INDOFLOODS record 1977-06-01 to 2019-08-20",proposed
+1013,1013,Mathabhanga (Jaldhaka),,grouped_no_cwc_data,"Catalog station_group 1013 with 1042; same coordinates and thresholds; no CWC readings delivered for either id",proposed
+1042,1013,Mathabhanga (Jaldhaka),,grouped_no_cwc_data,"As 1013 (name Mansai/Mathabhanga); no CWC readings delivered",proposed
+1056,1056,Katwa (Bhagirathi),,grouped_no_cwc_data,"Catalog station_group 1056 with 1100; same coordinates and thresholds; no CWC readings delivered",proposed
+1100,1056,Katwa (Bhagirathi),,grouped_no_cwc_data,"As 1056; no CWC readings delivered",proposed
+1020,1085,Harinkhola (Mundeswari),,grouped_no_cwc_data,"Catalog station_group 1085 together with gauge 1085 (gauge 1020 is named Mundeswari/Harinkhola); same coordinates and thresholds; no CWC readings delivered",proposed
+1085,1085,Harinkhola (Mundeswari),,grouped_no_cwc_data,"Catalog station_group 1085; no CWC readings delivered",proposed

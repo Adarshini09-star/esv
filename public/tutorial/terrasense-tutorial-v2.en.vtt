@@ -1,0 +1,228 @@
+WEBVTT
+
+00:00:00.900 --> 00:00:05.507
+TerraSense is a historical flood
+intelligence and decision-support platform.
+
+00:00:05.927 --> 00:00:10.874
+It helps you explore recorded floods,
+understand how rivers behave, and look at the
+
+00:00:10.874 --> 00:00:13.020
+river and rainfall data behind them.
+
+00:00:13.440 --> 00:00:17.340
+In India, flood information is
+spread across many sources, each
+
+00:00:17.340 --> 00:00:19.630
+with its own format and its own gaps.
+
+00:00:20.050 --> 00:00:27.262
+TerraSense brings 4,548 recorded floods
+at 155 measuring stations together with
+
+00:00:27.262 --> 00:00:32.009
+millions of river-level
+readings and daily rainfall.
+
+00:00:32.429 --> 00:00:37.293
+Everything you will see comes from
+historical records. TerraSense is a research
+
+00:00:37.293 --> 00:00:39.694
+tool, not a live flood-warning service.
+
+00:00:41.594 --> 00:00:47.002
+The home page shows the main ways to explore.
+Explore TerraSense opens the overview.
+
+00:00:47.422 --> 00:00:52.018
+At the top, a few headline figures sum
+up the record, such as how many recorded
+
+00:00:52.018 --> 00:00:53.880
+floods reached the danger level.
+
+00:00:54.300 --> 00:00:57.515
+A map shows where the stations
+are, and charts show when
+
+00:00:57.515 --> 00:01:00.156
+floods tend to happen,
+by month and by decade.
+
+00:01:00.576 --> 00:01:05.136
+Further down, you can see which stations
+have river-level readings, and how many
+
+00:01:05.136 --> 00:01:06.903
+stations reported in each year.
+
+00:01:08.803 --> 00:01:12.024
+The Stations page lets you
+look at one place in detail.
+
+00:01:12.444 --> 00:01:17.088
+Search by station name, river or
+state, then open a station's profile.
+
+00:01:17.508 --> 00:01:21.953
+The profile shows the station's warning
+and danger levels, and how often its
+
+00:01:21.953 --> 00:01:24.351
+recorded floods reached the danger level.
+
+00:01:24.771 --> 00:01:29.455
+A chart shows how the river's level has
+changed over the years, next to the average
+
+00:01:29.455 --> 00:01:30.809
+rainfall for each month.
+
+00:01:31.229 --> 00:01:34.461
+Below that is every recorded
+flood at the station, and
+
+00:01:34.461 --> 00:01:37.094
+a note wherever the data has gaps or doubts.
+
+00:01:38.994 --> 00:01:42.136
+The Analytics page looks
+across all recorded floods.
+
+00:01:42.556 --> 00:01:47.506
+Charts show how long floods lasted, how
+far their peaks rose past the danger level,
+
+00:01:47.506 --> 00:01:49.594
+and how much rain fell around them.
+
+00:01:50.014 --> 00:01:55.037
+You can follow one station's river levels
+across the years, and compare two to four
+
+00:01:55.037 --> 00:01:56.369
+stations side by side.
+
+00:01:56.789 --> 00:01:59.936
+Every chart can also be
+opened as a table of numbers.
+
+00:02:01.837 --> 00:02:05.922
+Flood Replay lets you step through a
+recorded flood, one reading at a time.
+
+00:02:06.343 --> 00:02:10.346
+Choose a station, then one
+of its recorded floods. Here
+
+00:02:10.346 --> 00:02:13.913
+is the August 2014 flood
+at Anandapur, in Odisha.
+
+00:02:14.333 --> 00:02:18.867
+Press play. The marker on the graph and
+the river picture move together, following
+
+00:02:18.867 --> 00:02:20.084
+each recorded reading.
+
+00:02:20.504 --> 00:02:25.247
+The dashed lines are the warning and danger
+levels, so you can see exactly when the
+
+00:02:25.247 --> 00:02:26.504
+river rose above them.
+
+00:02:26.924 --> 00:02:32.547
+When readings are missing, TerraSense does
+not guess. In this 2018 flood in Kerala,
+
+00:02:32.547 --> 00:02:37.425
+days without readings are shaded, and
+the picture shows no water at all.
+
+00:02:37.845 --> 00:02:42.817
+The river picture is only an illustration
+of the selected reading. It does not show
+
+00:02:42.817 --> 00:02:45.452
+how far the water spread or how deep it was.
+
+00:02:47.352 --> 00:02:51.628
+Model Insights explains the models in
+TerraSense, and how well they work.
+
+00:02:52.048 --> 00:02:57.363
+The historical event estimator, V2, looks
+at a flood that was already recorded, and
+
+00:02:57.363 --> 00:03:00.949
+estimates how far its peak
+rose above the warning level.
+
+00:03:01.369 --> 00:03:04.779
+The newest feature is an
+experimental river-level model,
+
+00:03:04.779 --> 00:03:07.153
+on the Flood Forecasting Research page.
+
+00:03:07.573 --> 00:03:12.337
+Pick a station and a past date. Using only
+what was known at eight that morning, the
+
+00:03:12.337 --> 00:03:16.647
+model estimates the river level at the
+next morning's eight o'clock reading.
+
+00:03:17.067 --> 00:03:21.859
+You can then compare its estimate with what
+was actually recorded, and with a simple
+
+00:03:21.859 --> 00:03:24.997
+comparison that assumes the
+river level stays the same.
+
+00:03:25.417 --> 00:03:32.262
+We tested it on later years it had never
+seen, 2016 to 2020. It was about 5 percent
+
+00:03:32.262 --> 00:03:38.612
+more accurate than that simple comparison,
+and better at 109 of 124 stations.
+
+00:03:39.032 --> 00:03:43.838
+But close to the warning level, it was
+no better. So it is a research result for
+
+00:03:43.838 --> 00:03:46.602
+past dates, not a flood
+forecast or a warning.
+
+00:03:48.502 --> 00:03:53.747
+TerraSense brings recorded floods, river
+readings, rainfall, flood replay and an
+
+00:03:53.747 --> 00:03:57.222
+experimental river-level
+model together in one place.
+
+00:03:57.642 --> 00:04:02.480
+It helps students, researchers and
+decision-makers understand how India's rivers
+
+00:04:02.480 --> 00:04:04.113
+have behaved during floods.
+
+00:04:04.533 --> 00:04:07.595
+For official flood warnings,
+always follow the Central
+
+00:04:07.595 --> 00:04:10.090
+Water Commission and your local authorities.
+
+00:04:10.510 --> 00:04:11.748
+Thank you for watching.

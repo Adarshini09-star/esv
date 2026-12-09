@@ -1,0 +1,9 @@
+{
+  "source": "IPED daily catchment rainfall (Peringiyil et al., 2025, Scientific Data 12, 333)",
+  "first_day": "1991-01-01",
+  "last_day": "2023-12-31",
+  "gauges": 155,
+  "rows": 1868215,
+  "file_sha256": "07cc6eb998ac70f6737e2a144de09d0ce82439dff1b6952eaca7742332787656",
+  "catchments_missing_area_over_half": 3
+}

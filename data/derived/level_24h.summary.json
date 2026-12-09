@@ -1,0 +1,27 @@
+{
+  "builder": "level_batch 1.0 (3 December 2026)",
+  "horizon_h": 24,
+  "policy": "primary",
+  "rows": 865149,
+  "valid": 528637,
+  "source_sha256": {
+    "observations.parquet": "dde7913c555d3ebb90c9a5c4deb27d4ae4bf89dfcc6439efb14a017c99d3a9a0",
+    "thresholds.csv": "a74165279bac9174ed6f32820570285c7c2e8b0b19f2626206e934b3e949285a",
+    "telemetry_observations.parquet": "789032888f2a9557deb55708a49189bfe124d673342cadc64b6ab2fb85ec4d12",
+    "gauge_day_eligibility.parquet": "cd06289546d0b1c051976410ff6ef4b37d0cdb2079c19307783512fcbf38db67"
+  },
+  "missing_share_valid": {
+    "level_m": 0.0,
+    "level_obs_time": 0.0,
+    "level_age_hours": 0.0,
+    "level_minus_warning_m": 0.004591052082998352,
+    "level_change_1d_m": 0.01185501582371268,
+    "level_change_3d_m": 0.017520529210025025,
+    "level_change_7d_m": 0.0252725405145686,
+    "level_max_30d_m": 0.024555602426617886,
+    "level_readings_30d": 0.0,
+    "level_readings_excluded_30d": 0.0,
+    "level_uses_estimated": 0.0
+  },
+  "output_sha256": "acc82933cf24e749e530b5998e2e5844100cb668ffc06367dc9b92a82fb1fc25"
+}

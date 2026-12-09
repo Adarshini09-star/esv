@@ -1,0 +1,458 @@
+{
+  "horizon_h": 24,
+  "n_train": 146165,
+  "train_stations": 33,
+  "n_validation": 54658,
+  "validation_stations": 106,
+  "baselines": {
+    "persistence": {
+      "n": 54658,
+      "mae": 0.1748443156373632,
+      "rmse": 0.5885463679995407,
+      "r2": 0.9999930538574182,
+      "skill_vs_persistence": 0.0,
+      "coverage": 1.0
+    },
+    "linear_trend": {
+      "n": 54045,
+      "mae": 0.24676011572415651,
+      "rmse": 0.8797824921035957,
+      "r2": 0.9999843725555212,
+      "skill_vs_persistence": -0.4196582073236492,
+      "coverage": 0.9887848073475063
+    },
+    "gauge_month_climatology": {
+      "n": 27721,
+      "mae": 0.8141308751659032,
+      "rmse": 1.6505269416285058,
+      "r2": 0.999956340265855,
+      "skill_vs_persistence": -4.679917594890796,
+      "coverage": 0.5071718687108931
+    }
+  },
+  "candidates": [
+    {
+      "kind": "xgboost",
+      "features": "dynamic",
+      "params": {
+        "max_depth": 4,
+        "objective": "reg:absoluteerror",
+        "learning_rate": 0.05,
+        "n_estimators": 1500,
+        "min_child_weight": 20,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "tree_method": "hist",
+        "random_state": 42,
+        "n_jobs": 6
+      },
+      "best_iteration": 312,
+      "validation": {
+        "n": 54658,
+        "dropped_missing": 0,
+        "mae": 0.16707537478794118,
+        "rmse": 0.5800180981800105,
+        "r2": 0.9999932537036363,
+        "mae_persistence": 0.1748443156373632,
+        "skill_vs_persistence": 0.044433476839677355,
+        "near_warning": {
+          "n": 4386,
+          "dropped_missing": 0,
+          "mae": 0.3321218603904241,
+          "rmse": 1.015862217127984,
+          "r2": 0.9999822206304303,
+          "mae_persistence": 0.32450838932968545
+        },
+        "change_under_0.1m": {
+          "n": 36557,
+          "mae": 0.03210415275118037,
+          "mae_persistence": 0.02721262563938488
+        },
+        "change_0.1_to_0.5m": {
+          "n": 13671,
+          "mae": 0.2057425179020632,
+          "mae_persistence": 0.2229514805622856
+        },
+        "change_over_0.5m": {
+          "n": 4430,
+          "mae": 1.1615504200440818,
+          "mae_persistence": 1.244663421634537
+        }
+      },
+      "stations_eligible": 105,
+      "stations_better_than_persistence": 77
+    },
+    {
+      "kind": "xgboost",
+      "features": "dynamic",
+      "params": {
+        "max_depth": 6,
+        "objective": "reg:absoluteerror",
+        "learning_rate": 0.05,
+        "n_estimators": 1500,
+        "min_child_weight": 20,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "tree_method": "hist",
+        "random_state": 42,
+        "n_jobs": 6
+      },
+      "best_iteration": 154,
+      "validation": {
+        "n": 54658,
+        "dropped_missing": 0,
+        "mae": 0.1666930997437316,
+        "rmse": 0.5796995453503013,
+        "r2": 0.9999932611118936,
+        "mae_persistence": 0.1748443156373632,
+        "skill_vs_persistence": 0.046619850716437816,
+        "near_warning": {
+          "n": 4386,
+          "dropped_missing": 0,
+          "mae": 0.3302935632918251,
+          "rmse": 1.014049398832199,
+          "r2": 0.9999822840288082,
+          "mae_persistence": 0.32450838932968545
+        },
+        "change_under_0.1m": {
+          "n": 36557,
+          "mae": 0.03132274517338166,
+          "mae_persistence": 0.02721262563938488
+        },
+        "change_0.1_to_0.5m": {
+          "n": 13671,
+          "mae": 0.20505708900395675,
+          "mae_persistence": 0.2229514805622856
+        },
+        "change_over_0.5m": {
+          "n": 4430,
+          "mae": 1.165397378491304,
+          "mae_persistence": 1.244663421634537
+        }
+      },
+      "stations_eligible": 105,
+      "stations_better_than_persistence": 80
+    },
+    {
+      "kind": "xgboost",
+      "features": "dynamic",
+      "params": {
+        "max_depth": 6,
+        "objective": "reg:squarederror",
+        "learning_rate": 0.05,
+        "n_estimators": 1500,
+        "min_child_weight": 20,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "tree_method": "hist",
+        "random_state": 42,
+        "n_jobs": 6
+      },
+      "best_iteration": 17,
+      "validation": {
+        "n": 54658,
+        "dropped_missing": 0,
+        "mae": 0.17344813553805494,
+        "rmse": 0.5796775923939087,
+        "r2": 0.9999932616222812,
+        "mae_persistence": 0.1748443156373632,
+        "skill_vs_persistence": 0.007985275896552513,
+        "near_warning": {
+          "n": 4386,
+          "dropped_missing": 0,
+          "mae": 0.3210559587666617,
+          "rmse": 0.9968193974705606,
+          "r2": 0.9999828809483381,
+          "mae_persistence": 0.32450838932968545
+        },
+        "change_under_0.1m": {
+          "n": 36557,
+          "mae": 0.033092957228041925,
+          "mae_persistence": 0.02721262563938488
+        },
+        "change_0.1_to_0.5m": {
+          "n": 13671,
+          "mae": 0.21830255608575264,
+          "mae_persistence": 0.2229514805622856
+        },
+        "change_over_0.5m": {
+          "n": 4430,
+          "mae": 1.193258399685136,
+          "mae_persistence": 1.244663421634537
+        }
+      },
+      "stations_eligible": 105,
+      "stations_better_than_persistence": 53
+    },
+    {
+      "kind": "random_forest",
+      "features": "dynamic",
+      "params": {
+        "n_estimators": 150,
+        "min_samples_leaf": 20,
+        "max_features": 0.5,
+        "max_samples": 0.5,
+        "random_state": 42,
+        "n_jobs": 6
+      },
+      "best_iteration": null,
+      "validation": {
+        "n": 54658,
+        "dropped_missing": 0,
+        "mae": 0.17752383119070825,
+        "rmse": 0.5761065978946155,
+        "r2": 0.9999933443875741,
+        "mae_persistence": 0.1748443156373632,
+        "skill_vs_persistence": -0.015325151084136568,
+        "near_warning": {
+          "n": 4386,
+          "dropped_missing": 0,
+          "mae": 0.32413606152414165,
+          "rmse": 0.9957840199195175,
+          "r2": 0.9999829164923427,
+          "mae_persistence": 0.32450838932968545
+        },
+        "change_under_0.1m": {
+          "n": 36557,
+          "mae": 0.044834706058433434,
+          "mae_persistence": 0.02721262563938488
+        },
+        "change_0.1_to_0.5m": {
+          "n": 13671,
+          "mae": 0.22022506446124746,
+          "mae_persistence": 0.2229514805622856
+        },
+        "change_over_0.5m": {
+          "n": 4430,
+          "mae": 1.1407174626622723,
+          "mae_persistence": 1.244663421634537
+        }
+      },
+      "stations_eligible": 105,
+      "stations_better_than_persistence": 29
+    },
+    {
+      "kind": "xgboost",
+      "features": "dynamic_static",
+      "params": {
+        "max_depth": 4,
+        "objective": "reg:absoluteerror",
+        "learning_rate": 0.05,
+        "n_estimators": 1500,
+        "min_child_weight": 20,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "tree_method": "hist",
+        "random_state": 42,
+        "n_jobs": 6
+      },
+      "best_iteration": 300,
+      "validation": {
+        "n": 54658,
+        "dropped_missing": 0,
+        "mae": 0.166574089185828,
+        "rmse": 0.5788924910796612,
+        "r2": 0.9999932798625124,
+        "mae_persistence": 0.1748443156373632,
+        "skill_vs_persistence": 0.047300516584640295,
+        "near_warning": {
+          "n": 4386,
+          "dropped_missing": 0,
+          "mae": 0.33216462717780415,
+          "rmse": 1.0133032572351492,
+          "r2": 0.9999823100901813,
+          "mae_persistence": 0.32450838932968545
+        },
+        "change_under_0.1m": {
+          "n": 36557,
+          "mae": 0.031851384790966046,
+          "mae_persistence": 0.02721262563938488
+        },
+        "change_0.1_to_0.5m": {
+          "n": 13671,
+          "mae": 0.20531894036529297,
+          "mae_persistence": 0.2229514805622856
+        },
+        "change_over_0.5m": {
+          "n": 4430,
+          "mae": 1.1587585235173188,
+          "mae_persistence": 1.244663421634537
+        }
+      },
+      "stations_eligible": 105,
+      "stations_better_than_persistence": 78
+    },
+    {
+      "kind": "xgboost",
+      "features": "dynamic_static",
+      "params": {
+        "max_depth": 6,
+        "objective": "reg:absoluteerror",
+        "learning_rate": 0.05,
+        "n_estimators": 1500,
+        "min_child_weight": 20,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "tree_method": "hist",
+        "random_state": 42,
+        "n_jobs": 6
+      },
+      "best_iteration": 160,
+      "validation": {
+        "n": 54658,
+        "dropped_missing": 0,
+        "mae": 0.1660280803646336,
+        "rmse": 0.5785237916646525,
+        "r2": 0.9999932884199623,
+        "mae_persistence": 0.1748443156373632,
+        "skill_vs_persistence": 0.050423345137596276,
+        "near_warning": {
+          "n": 4386,
+          "dropped_missing": 0,
+          "mae": 0.33035119653296946,
+          "rmse": 1.0119016581636306,
+          "r2": 0.9999823589936332,
+          "mae_persistence": 0.32450838932968545
+        },
+        "change_under_0.1m": {
+          "n": 36557,
+          "mae": 0.03125653908045892,
+          "mae_persistence": 0.02721262563938488
+        },
+        "change_0.1_to_0.5m": {
+          "n": 13671,
+          "mae": 0.20426734336691763,
+          "mae_persistence": 0.2229514805622856
+        },
+        "change_over_0.5m": {
+          "n": 4430,
+          "mae": 1.1601757711595204,
+          "mae_persistence": 1.244663421634537
+        }
+      },
+      "stations_eligible": 105,
+      "stations_better_than_persistence": 79
+    },
+    {
+      "kind": "xgboost",
+      "features": "dynamic_static",
+      "params": {
+        "max_depth": 6,
+        "objective": "reg:squarederror",
+        "learning_rate": 0.05,
+        "n_estimators": 1500,
+        "min_child_weight": 20,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "tree_method": "hist",
+        "random_state": 42,
+        "n_jobs": 6
+      },
+      "best_iteration": 17,
+      "validation": {
+        "n": 54658,
+        "dropped_missing": 0,
+        "mae": 0.17290794910168455,
+        "rmse": 0.5786414774608474,
+        "r2": 0.9999932856890876,
+        "mae_persistence": 0.1748443156373632,
+        "skill_vs_persistence": 0.011074804054223675,
+        "near_warning": {
+          "n": 4386,
+          "dropped_missing": 0,
+          "mae": 0.3200820636450252,
+          "rmse": 0.9957638688178354,
+          "r2": 0.9999829171837538,
+          "mae_persistence": 0.32450838932968545
+        },
+        "change_under_0.1m": {
+          "n": 36557,
+          "mae": 0.032904891164418124,
+          "mae_persistence": 0.02721262563938488
+        },
+        "change_0.1_to_0.5m": {
+          "n": 13671,
+          "mae": 0.2175639298782694,
+          "mae_persistence": 0.2229514805622856
+        },
+        "change_over_0.5m": {
+          "n": 4430,
+          "mae": 1.1904248510917428,
+          "mae_persistence": 1.244663421634537
+        }
+      },
+      "stations_eligible": 105,
+      "stations_better_than_persistence": 57
+    },
+    {
+      "kind": "random_forest",
+      "features": "dynamic_static",
+      "params": {
+        "n_estimators": 150,
+        "min_samples_leaf": 20,
+        "max_features": 0.5,
+        "max_samples": 0.5,
+        "random_state": 42,
+        "n_jobs": 6
+      },
+      "best_iteration": null,
+      "validation": {
+        "n": 54658,
+        "dropped_missing": 0,
+        "mae": 0.17688514160574545,
+        "rmse": 0.5749420956177169,
+        "r2": 0.9999933712667757,
+        "mae_persistence": 0.1748443156373632,
+        "skill_vs_persistence": -0.011672246598025238,
+        "near_warning": {
+          "n": 4386,
+          "dropped_missing": 0,
+          "mae": 0.32167217202910076,
+          "rmse": 0.9921160743658817,
+          "r2": 0.9999830421139011,
+          "mae_persistence": 0.32450838932968545
+        },
+        "change_under_0.1m": {
+          "n": 36557,
+          "mae": 0.04507954531557436,
+          "mae_persistence": 0.02721262563938488
+        },
+        "change_0.1_to_0.5m": {
+          "n": 13671,
+          "mae": 0.21858472911790203,
+          "mae_persistence": 0.2229514805622856
+        },
+        "change_over_0.5m": {
+          "n": 4430,
+          "mae": 1.1358788487617482,
+          "mae_persistence": 1.244663421634537
+        }
+      },
+      "stations_eligible": 105,
+      "stations_better_than_persistence": 39
+    }
+  ],
+  "gate": {
+    "skill_at_least_0.05": true,
+    "near_warning_no_worse": false,
+    "half_of_stations_better": true
+  },
+  "chosen": {
+    "kind": "xgboost",
+    "features": "dynamic_static",
+    "params": {
+      "max_depth": 6,
+      "objective": "reg:absoluteerror",
+      "learning_rate": 0.05,
+      "n_estimators": 1500,
+      "min_child_weight": 20,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "tree_method": "hist",
+      "random_state": 42,
+      "n_jobs": 6
+    },
+    "best_iteration": 160
+  },
+  "passed": false
+}

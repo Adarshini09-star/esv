@@ -1,0 +1,21 @@
+TerraSense - Phase 2 final data-quality review (2 December 2026). Install instructions.
+
+This package is cumulative: it contains the earlier Phase 2 corrections AND the final-review changes, so it
+works whether or not terrasense-phase2-corrections.zip was installed. Nothing in it retrains or replaces any model.
+
+In PowerShell, in C:\Users\Adarshini\terrasense\terrasense-stage8-work:
+
+  1. Optional extra backup of your current copies (the package also carries two backup folders, see below):
+       Compress-Archive -Path backend\forecast, components\platform\forecast-view.tsx, lib\forecast-api.ts, tests\unit, tests\e2e\test_forecast_e2e.py, docs\forecast, data\cwc\schema -DestinationPath ..\terrasense-before-final-review.zip
+  2. Unzip, overwriting:
+       Expand-Archive -Path $HOME\Downloads\terrasense-phase2-final-review.zip -DestinationPath . -Force
+  3. Check:
+       python -m pytest tests\unit -q          (expected: 414 passed, 1 skipped)
+  4. Rebuild the web app before using /forecast:  .\node_modules\.bin\next build
+
+Backup folders inside the package:
+  _backup_pre_phase2_fixes\    the Phase 2 versions (before the first corrections)
+  _backup_pre_final_review\    the versions from terrasense-phase2-corrections.zip
+They match your files only if you have not edited them since those deliveries.
+
+SHA-256 of every delivered file: PACKAGE_SHA256.txt

@@ -1,0 +1,63 @@
+{
+  "title": "TerraSense - Product Tutorial (version 2)",
+  "voice": "af_heart",
+  "speed": 0.98,
+  "sentence_gap_s": 0.42,
+  "scene_lead_s": 0.9,
+  "scene_tail_s": 1.0,
+  "note": "Each sentence is either a string, or {text, say}: text is shown in the subtitles, say is spoken (numbers and names spelled out for the voice).",
+  "scenes": [
+    {"id": "intro", "title": "Welcome to TerraSense", "sentences": [
+      "TerraSense is a historical flood intelligence and decision-support platform.",
+      "It helps you explore recorded floods, understand how rivers behave, and look at the river and rainfall data behind them.",
+      "In India, flood information is spread across many sources, each with its own format and its own gaps.",
+      {"text": "TerraSense brings 4,548 recorded floods at 155 measuring stations together with millions of river-level readings and daily rainfall.",
+       "say": "TerraSense brings four thousand, five hundred and forty-eight recorded floods at one hundred and fifty-five measuring stations together with millions of river-level readings and daily rainfall."},
+      "Everything you will see comes from historical records. TerraSense is a research tool, not a live flood-warning service."
+    ]},
+    {"id": "overview", "title": "The overview dashboard", "sentences": [
+      "The home page shows the main ways to explore. Explore TerraSense opens the overview.",
+      "At the top, a few headline figures sum up the record, such as how many recorded floods reached the danger level.",
+      "A map shows where the stations are, and charts show when floods tend to happen, by month and by decade.",
+      "Further down, you can see which stations have river-level readings, and how many stations reported in each year."
+    ]},
+    {"id": "stations", "title": "Exploring a station", "sentences": [
+      "The Stations page lets you look at one place in detail.",
+      "Search by station name, river or state, then open a station's profile.",
+      "The profile shows the station's warning and danger levels, and how often its recorded floods reached the danger level.",
+      "A chart shows how the river's level has changed over the years, next to the average rainfall for each month.",
+      "Below that is every recorded flood at the station, and a note wherever the data has gaps or doubts."
+    ]},
+    {"id": "analytics", "title": "Analytics", "sentences": [
+      "The Analytics page looks across all recorded floods.",
+      "Charts show how long floods lasted, how far their peaks rose past the danger level, and how much rain fell around them.",
+      "You can follow one station's river levels across the years, and compare two to four stations side by side.",
+      "Every chart can also be opened as a table of numbers."
+    ]},
+    {"id": "replay", "title": "Replaying a recorded flood", "sentences": [
+      "Flood Replay lets you step through a recorded flood, one reading at a time.",
+      "Choose a station, then one of its recorded floods. Here is the August 2014 flood at Anandapur, in Odisha.",
+      "Press play. The marker on the graph and the river picture move together, following each recorded reading.",
+      "The dashed lines are the warning and danger levels, so you can see exactly when the river rose above them.",
+      "When readings are missing, TerraSense does not guess. In this 2018 flood in Kerala, days without readings are shaded, and the picture shows no water at all.",
+      "The river picture is only an illustration of the selected reading. It does not show how far the water spread or how deep it was."
+    ]},
+    {"id": "models", "title": "Model insights and the 24-hour river-level estimate", "sentences": [
+      "Model Insights explains the models in TerraSense, and how well they work.",
+      {"text": "The historical event estimator, V2, looks at a flood that was already recorded, and estimates how far its peak rose above the warning level.",
+       "say": "The historical event estimator, called V two, looks at a flood that was already recorded, and estimates how far its peak rose above the warning level."},
+      "The newest feature is an experimental river-level model, on the Flood Forecasting Research page.",
+      "Pick a station and a past date. Using only what was known at eight that morning, the model estimates the river level at the next morning's eight o'clock reading.",
+      "You can then compare its estimate with what was actually recorded, and with a simple comparison that assumes the river level stays the same.",
+      {"text": "We tested it on later years it had never seen, 2016 to 2020. It was about 5 percent more accurate than that simple comparison, and better at 109 of 124 stations.",
+       "say": "We tested it on later years it had never seen, twenty sixteen to twenty twenty. It was about five percent more accurate than that simple comparison, and better at one hundred and nine of one hundred and twenty-four stations."},
+      "But close to the warning level, it was no better. So it is a research result for past dates, not a flood forecast or a warning."
+    ]},
+    {"id": "outro", "title": "In summary", "sentences": [
+      "TerraSense brings recorded floods, river readings, rainfall, flood replay and an experimental river-level model together in one place.",
+      "It helps students, researchers and decision-makers understand how India's rivers have behaved during floods.",
+      "For official flood warnings, always follow the Central Water Commission and your local authorities.",
+      "Thank you for watching."
+    ]}
+  ]
+}

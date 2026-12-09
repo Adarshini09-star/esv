@@ -1,0 +1,208 @@
+# Phase 0 test results — 2026-11-07T17:26:15Z
+
+## Unit tests (no server or database)
+tests/unit/test_api_phase0.py::test_operational_or_missing_mode_is_refused[-locations] PASSED [  1%]
+tests/unit/test_api_phase0.py::test_operational_or_missing_mode_is_refused[-environmental/riverbend] PASSED [  2%]
+tests/unit/test_api_phase0.py::test_operational_or_missing_mode_is_refused[-risk/riverbend] PASSED [  3%]
+tests/unit/test_api_phase0.py::test_operational_or_missing_mode_is_refused[-history/riverbend] PASSED [  5%]
+tests/unit/test_api_phase0.py::test_operational_or_missing_mode_is_refused[-alerts/riverbend] PASSED [  6%]
+tests/unit/test_api_phase0.py::test_operational_or_missing_mode_is_refused[?mode=operational-locations] PASSED [  7%]
+tests/unit/test_api_phase0.py::test_operational_or_missing_mode_is_refused[?mode=operational-environmental/riverbend] PASSED [  8%]
+tests/unit/test_api_phase0.py::test_operational_or_missing_mode_is_refused[?mode=operational-risk/riverbend] PASSED [ 10%]
+tests/unit/test_api_phase0.py::test_operational_or_missing_mode_is_refused[?mode=operational-history/riverbend] PASSED [ 11%]
+tests/unit/test_api_phase0.py::test_operational_or_missing_mode_is_refused[?mode=operational-alerts/riverbend] PASSED [ 12%]
+tests/unit/test_api_phase0.py::test_what_if_requires_demo_mode PASSED    [ 14%]
+tests/unit/test_api_phase0.py::test_invalid_mode_rejected[locations] PASSED [ 15%]
+tests/unit/test_api_phase0.py::test_invalid_mode_rejected[environmental/riverbend] PASSED [ 16%]
+tests/unit/test_api_phase0.py::test_invalid_mode_rejected[risk/riverbend] PASSED [ 17%]
+tests/unit/test_api_phase0.py::test_invalid_mode_rejected[history/riverbend] PASSED [ 19%]
+tests/unit/test_api_phase0.py::test_invalid_mode_rejected[alerts/riverbend] PASSED [ 20%]
+tests/unit/test_api_phase0.py::test_health_reports_modes_and_synthetic_model PASSED [ 21%]
+tests/unit/test_api_phase0.py::test_demo_responses_are_labelled[locations] PASSED [ 23%]
+tests/unit/test_api_phase0.py::test_demo_responses_are_labelled[environmental/riverbend] PASSED [ 24%]
+tests/unit/test_api_phase0.py::test_demo_responses_are_labelled[risk/riverbend] PASSED [ 25%]
+tests/unit/test_api_phase0.py::test_demo_responses_are_labelled[history/riverbend] PASSED [ 26%]
+tests/unit/test_api_phase0.py::test_demo_responses_are_labelled[alerts/riverbend] PASSED [ 28%]
+tests/unit/test_api_phase0.py::test_risk_response_labels_and_no_fabricated_fields[riverbend] PASSED [ 29%]
+tests/unit/test_api_phase0.py::test_risk_response_labels_and_no_fabricated_fields[north-basin] PASSED [ 30%]
+tests/unit/test_api_phase0.py::test_risk_response_labels_and_no_fabricated_fields[east-valley] PASSED [ 32%]
+tests/unit/test_api_phase0.py::test_risk_response_labels_and_no_fabricated_fields[harbor-coast] PASSED [ 33%]
+tests/unit/test_api_phase0.py::test_ml_metrics_carry_synthetic_provenance PASSED [ 34%]
+tests/unit/test_api_phase0.py::test_history_is_labelled_synthetic PASSED [ 35%]
+tests/unit/test_api_phase0.py::test_alerts_have_no_invented_times_or_system_messages PASSED [ 37%]
+tests/unit/test_api_phase0.py::test_water_and_soil_scores_removed[riverbend] PASSED [ 38%]
+tests/unit/test_api_phase0.py::test_water_and_soil_scores_removed[north-basin] PASSED [ 39%]
+tests/unit/test_api_phase0.py::test_water_and_soil_scores_removed[east-valley] PASSED [ 41%]
+tests/unit/test_api_phase0.py::test_water_and_soil_scores_removed[harbor-coast] PASSED [ 42%]
+tests/unit/test_api_phase0.py::test_harbor_coast_no_longer_critical_from_water_quality PASSED [ 43%]
+tests/unit/test_api_phase0.py::test_heat_never_produces_flood_directive PASSED [ 44%]
+tests/unit/test_api_phase0.py::test_decision_weights_reported_as_used PASSED [ 46%]
+tests/unit/test_api_phase0.py::test_heat_index_inside_range_is_scored PASSED [ 47%]
+tests/unit/test_api_phase0.py::test_heat_index_outside_chart_range_is_not_scored PASSED [ 48%]
+tests/unit/test_api_phase0.py::test_out_of_range_heat_is_excluded_from_decision PASSED [ 50%]
+tests/unit/test_api_phase0.py::test_what_if_is_labelled_scenario PASSED  [ 51%]
+tests/unit/test_api_phase0.py::test_what_if_keeps_antecedent_rain PASSED [ 52%]
+tests/unit/test_api_phase0.py::test_what_if_rejects_72h_below_24h PASSED [ 53%]
+tests/unit/test_api_phase0.py::test_what_if_increase_raises_flood_score PASSED [ 55%]
+tests/unit/test_api_phase0.py::test_unknown_location_404 PASSED          [ 56%]
+tests/unit/test_api_phase0.py::test_cors_allows_frontend_origin_only PASSED [ 57%]
+tests/unit/test_frontend_contract.py::test_found_some_paths PASSED       [ 58%]
+tests/unit/test_frontend_contract.py::test_every_field_the_dashboard_reads_exists[riverbend] PASSED [ 60%]
+tests/unit/test_frontend_contract.py::test_every_field_the_dashboard_reads_exists[north-basin] PASSED [ 61%]
+tests/unit/test_frontend_contract.py::test_every_field_the_dashboard_reads_exists[east-valley] PASSED [ 62%]
+tests/unit/test_frontend_contract.py::test_every_field_the_dashboard_reads_exists[harbor-coast] PASSED [ 64%]
+tests/unit/test_frontend_contract.py::test_what_if_fields_exist PASSED   [ 65%]
+tests/unit/test_frontend_contract.py::test_alert_and_history_fields_exist PASSED [ 66%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[98% / 98.0% accuracy claim-98(\\.0)?\\s*%] PASSED [ 67%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent['Acc)' accuracy badge-Acc\\)] PASSED [ 69%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[telemetered station count-Telemetered] PASSED [ 70%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[fixed update frequency-Every 60 Seconds] PASSED [ 71%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[fixed latency claim-(&lt;|<)\\s*1[25]0?\\s*ms] PASSED [ 73%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[live pipeline claim-Live Pipeline] PASSED [ 74%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[live inference claim-Live Inference] PASSED [ 75%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[hardcoded elevation-128m] PASSED [ 76%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[Shapley claim-Shapley] PASSED [ 78%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent['autonomous' claim-[Aa]utonomous] PASSED [ 79%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[cryptographic timestamp claim-[Cc]ryptographically] PASSED [ 80%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[Neon-specific claim in UI-\\bNeon\\b] PASSED [ 82%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[static threshold text-5\\.50m] PASSED [ 83%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[static peak inflow text-Peak catchment inflow] PASSED [ 84%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[wet-bulb claim-[Ww]et-?[Bb]ulb] PASSED [ 85%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[transmission integrity claim-transmission integrity] PASSED [ 87%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[shared demo password-Password123] PASSED [ 88%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[shared demo account-admin@terrasense] PASSED [ 89%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[old hardcoded auth secret-9a4f20e8b1d34c7a6e5b8d2f10c9e7a4] PASSED [ 91%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[deleted browser-side model-simulation-engine|simulateWhatIfScenario|runMlFloodInference] PASSED [ 92%]
+tests/unit/test_frontend_static_claims.py::test_banned_text_absent[old guest link-\\?guest=true\\"] PASSED [ 93%]
+tests/unit/test_frontend_static_claims.py::test_no_numeric_fallbacks_for_api_values PASSED [ 94%]
+tests/unit/test_frontend_static_claims.py::test_simulation_engine_deleted PASSED [ 96%]
+tests/unit/test_frontend_static_claims.py::test_proxy_has_no_data_of_its_own PASSED [ 97%]
+tests/unit/test_frontend_static_claims.py::test_rewrite_and_ignore_build_errors_removed PASSED [ 98%]
+tests/unit/test_frontend_static_claims.py::test_demo_banner_rendered_in_demo_mode PASSED [100%]
+============================== 78 passed in 2.20s ==============================
+
+## Integration: report security + proxy modes (Next.js + FastAPI + PostgreSQL running)
+tests/integration/test_reports_security.py::test_owner_can_list_and_read_own_report PASSED [  3%]
+tests/integration/test_reports_security.py::test_other_user_cannot_see_report_in_list PASSED [  7%]
+tests/integration/test_reports_security.py::test_other_user_cannot_read_report PASSED [ 11%]
+tests/integration/test_reports_security.py::test_other_user_cannot_delete_report PASSED [ 15%]
+tests/integration/test_reports_security.py::test_anonymous_cannot_list_reports PASSED [ 19%]
+tests/integration/test_reports_security.py::test_anonymous_cannot_read_report PASSED [ 23%]
+tests/integration/test_reports_security.py::test_anonymous_cannot_delete_report PASSED [ 26%]
+tests/integration/test_reports_security.py::test_anonymous_cannot_create_report PASSED [ 30%]
+tests/integration/test_reports_security.py::test_owner_can_delete_own_report PASSED [ 34%]
+tests/integration/test_reports_security.py::test_owner_cannot_be_set_from_request_body PASSED [ 38%]
+tests/integration/test_reports_security.py::test_malformed_report_ids_rejected[abc] PASSED [ 42%]
+tests/integration/test_reports_security.py::test_malformed_report_ids_rejected[-1] PASSED [ 46%]
+tests/integration/test_reports_security.py::test_malformed_report_ids_rejected[0] PASSED [ 50%]
+tests/integration/test_reports_security.py::test_malformed_report_ids_rejected[1.5] PASSED [ 53%]
+tests/integration/test_reports_security.py::test_malformed_report_ids_rejected[99999999999] PASSED [ 57%]
+tests/integration/test_reports_security.py::test_malformed_report_ids_rejected[1;DROP TABLE saved_reports] PASSED [ 61%]
+tests/integration/test_reports_security.py::test_invalid_data_mode_rejected PASSED [ 65%]
+tests/integration/test_reports_security.py::test_saved_report_records_data_mode PASSED [ 69%]
+tests/integration/test_proxy_modes.py::test_operational_view_gets_no_demo_data[locations] PASSED [ 73%]
+tests/integration/test_proxy_modes.py::test_operational_view_gets_no_demo_data[risk/riverbend] PASSED [ 76%]
+tests/integration/test_proxy_modes.py::test_operational_view_gets_no_demo_data[history/riverbend] PASSED [ 80%]
+tests/integration/test_proxy_modes.py::test_operational_view_gets_no_demo_data[alerts/riverbend] PASSED [ 84%]
+tests/integration/test_proxy_modes.py::test_demo_data_labelled_through_proxy PASSED [ 88%]
+tests/integration/test_proxy_modes.py::test_status_passthrough PASSED    [ 92%]
+tests/integration/test_proxy_modes.py::test_path_injection_rejected PASSED [ 96%]
+tests/integration/test_proxy_modes.py::test_operational_page_and_demo_page PASSED [100%]
+============================== 26 passed in 0.97s ==============================
+
+## System verification script (tests/verify_system.py, local PostgreSQL)
+[OK] Neon PostgreSQL audit PASSED
+[OK] ML Pipeline audit PASSED
+[OK] Backend API audit PASSED
+[OK] ON DELETE CASCADE verified: report was automatically removed upon user deletion.
+[OK] Database Persistence & Cascade audit PASSED
+ALL AUDIT & END-TO-END VERIFICATION CHECKS PASSED 100%
+
+## Integration: backend down (FastAPI stopped, Next.js running)
+tests/integration/test_backend_down.py::test_get_returns_503_without_values[locations?mode=demo] PASSED [ 12%]
+tests/integration/test_backend_down.py::test_get_returns_503_without_values[risk/riverbend?mode=demo] PASSED [ 25%]
+tests/integration/test_backend_down.py::test_get_returns_503_without_values[risk/east-valley?mode=demo] PASSED [ 37%]
+tests/integration/test_backend_down.py::test_get_returns_503_without_values[history/riverbend?mode=demo] PASSED [ 50%]
+tests/integration/test_backend_down.py::test_get_returns_503_without_values[alerts/riverbend?mode=demo] PASSED [ 62%]
+tests/integration/test_backend_down.py::test_get_returns_503_without_values[ml/metrics] PASSED [ 75%]
+tests/integration/test_backend_down.py::test_get_returns_503_without_values[risk/riverbend] PASSED [ 87%]
+tests/integration/test_backend_down.py::test_what_if_returns_503_without_values PASSED [100%]
+============================== 8 passed in 0.23s ===============================
+
+## Browser checks (Playwright + Chrome) — see docs/phase0/screenshots/
+### Backend up
+{
+ "demo_banner_text": "Demo mode — not real data. Sites are fictional and every reading is a hardcoded demo value. The flood model was trained on synthetic data. Nothing on these pages is an observation or a forecast, and none of it should be used for decisions.",
+ "overview_source_tags": 6,
+ "overview_tag_kinds": [
+  "demo",
+  "model-synthetic",
+  "synthetic"
+ ],
+ "overview_mentions_98pct": false,
+ "save_button_disabled_signed_out": true,
+ "river_stage_rows_per_site": {
+  "riverbend": [
+   "River stage",
+   "no gauge datum or warning level defined for demo sites",
+   "\t4.15 m\t"
+  ],
+  "north-basin": [
+   "River stage",
+   "no gauge datum or warning level defined for demo sites",
+   "\t2.8 m\t"
+  ],
+  "east-valley": [
+   "River stage",
+   "no gauge datum or warning level defined for demo sites",
+   "\t2.4 m\t"
+  ],
+  "harbor-coast": [
+   "River stage",
+   "no gauge datum or warning level defined for demo sites",
+   "\t3.6 m\t"
+  ]
+ },
+ "Readings_source_tags": 16,
+ "Model_source_tags": 2,
+ "Decision Engine_source_tags": 1,
+ "History_source_tags": 1,
+ "Alerts_source_tags": 1,
+ "whatif_text": "MODEL PROBABILITY\n\n100.0% (demo 33.6%)\n\n+66.4 points",
+ "whatif_scenario_tags": 2,
+ "operational_view_code": "operational_data_unavailable",
+ "operational_view_text": "No operational data source connected\n\nNo operational data source is connected yet (planned for Phase 1). Demo mode shows clearly labelled demo data for fictional sites.\n\nNo values are shown in place of missing data.\n\nOpen demo mode (labelled demo data)",
+ "operational_view_has_demo_banner": 0,
+ "operational_view_source_tags": 0,
+ "save_modal_data_line": 1,
+ "saved_report_modes": [
+  "demo"
+ ]
+}
+### Backend down at page load
+{
+ "backend_down_code": "backend_unavailable",
+ "backend_down_text": "Analysis backend unavailable\n\nThe analysis backend could not be reached. No values are shown.\n\nNo values are shown in place of missing data.",
+ "backend_down_source_tags": 0,
+ "backend_down_main_text": "Demo mode — not real data. Sites are fictional and every reading is a hardcoded demo value. The flood model was trained on synthetic data. Nothing on these pages is an observation or a forecast, and none of it should be used for decisions.\n\nAnalysis backend unavailable\n\nThe analysis backend could not be reached. No values are shown.\n\nNo values are shown in place of missing data.",
+ "backend_down_numbers_in_main": [],
+ "backend_down_all_tabs_show_unavailable": true
+}
+### Backend down mid-session (what-if)
+{
+ "before_kill": "MODEL PROBABILITY\n\n33.6% (demo 33.6%)\n\n0.0 points",
+ "after_kill_panel": "Analysis backend unavailable\n\nThe analysis backend could not be reached. No values are shown.\n\nNo values are shown in place of missing data.",
+ "model_probability_still_shown": 0
+}
+
+## For comparison: the same security test against the BASELINE (tag phase0-baseline)
+tests/integration/test_reports_security.py::test_owner_can_list_and_read_own_report PASSED [ 11%]
+tests/integration/test_reports_security.py::test_other_user_cannot_see_report_in_list PASSED [ 22%]
+tests/integration/test_reports_security.py::test_other_user_cannot_read_report PASSED [ 33%]
+tests/integration/test_reports_security.py::test_other_user_cannot_delete_report PASSED [ 44%]
+tests/integration/test_reports_security.py::test_anonymous_cannot_list_reports FAILED [ 55%]
+tests/integration/test_reports_security.py::test_anonymous_cannot_read_report FAILED [ 66%]
+tests/integration/test_reports_security.py::test_anonymous_cannot_delete_report FAILED [ 77%]
+tests/integration/test_reports_security.py::test_anonymous_cannot_create_report FAILED [ 88%]
+tests/integration/test_reports_security.py::test_owner_can_delete_own_report PASSED [100%]
+========================= 4 failed, 5 passed in 0.48s ==========================

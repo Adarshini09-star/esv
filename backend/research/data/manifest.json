@@ -1,0 +1,82 @@
+{
+ "built_by": "stage6/scripts/build_research_data.py",
+ "dataset": "INDOFLOODS (Kuntla & Saharia 2025, IIT Delhi; academic use) flood events as published (event start dates 1965-2020)",
+ "files": {
+  "events.csv": {
+   "sha256": "6f4b4e49a5548974c14409c986bc3f801d8488eceb1eb96790365326f8681042",
+   "rows": 4548
+  },
+  "stations.csv": {
+   "sha256": "3251c028f37f5de5369dc63a70d70172f1ae8cdf7a55669b69afa5c5228e14b8",
+   "rows": 155
+  },
+  "model/lr_setC_frozen.joblib": {
+   "sha256": "89222322198152f635afb826cff8a7b7324f3e5702df9f933e2087aa088f94e2",
+   "source": "/home/claude/stage5/outputs/lr_setC_reconstructed.joblib",
+   "source_sha256": "89222322198152f635afb826cff8a7b7324f3e5702df9f933e2087aa088f94e2"
+  }
+ },
+ "sources": {
+  "raw_events": {
+   "path": "/home/claude/member2/raw/TERRASENSE_MEMBER2_STAGE1_HANDOVER/ORIGINAL_INDOFLOODS/raw/floodevents_indofloods.csv",
+   "sha256": "72cea519d07b5c8cc679a57b16e887f58aaffba2cc162d89a955153a474cacbc"
+  },
+  "classification_v4": {
+   "path": "/home/claude/stage6/data_versions/event_classification_v4.parquet",
+   "sha256": "4756589f9a2db04dd0fe45796f6649e4e638d75ed72a814e0a5546e64e760f7f"
+  },
+  "station_metadata_v2": {
+   "path": "/home/claude/stage6/data_versions/station_metadata_v2.csv",
+   "sha256": "70ac4c14e542919e9ed2d1e537f09ebf869a8ae842eb62d0abc155e7551bc29d"
+  },
+  "model_inputs": {
+   "path": "/home/claude/stage3/outputs/events_prepared.parquet",
+   "sha256": "ab657c351e36296f28840a617814023d00183041e422f855d96f9d9ea767ce8e"
+  },
+  "gauge_inventory": {
+   "path": "/home/claude/indofloods/raw/TERRASENSE_MEMBER1_FINAL_HANDOVER/CWC/indofloods_cwc_gauge_inventory.csv",
+   "sha256": "b65efa6dc1ccf0a0dbc3f8980fbbf890c12c4d43fde2344b7b0ff9cfaaaf38b0"
+  }
+ },
+ "model": {
+  "frozen_key": "temporal|LogisticRegression|C",
+  "params": {
+   "C": 0.19069966103000435,
+   "class_weight": null
+  },
+  "features": [
+   "T1d",
+   "T2d",
+   "T3d",
+   "T4d",
+   "T5d",
+   "T6d",
+   "T7d",
+   "T8d",
+   "T9d",
+   "T10d",
+   "month_sin",
+   "month_cos",
+   "rain_zero_T1d",
+   "hist_median_ex",
+   "hist_n_prior",
+   "hist_severe_rate"
+  ],
+  "n_train": 3732,
+  "training_population": {
+   "river": 3595,
+   "unknown_type": 137
+  },
+  "identity_check": "reproduced all 384 saved Stage 3 predictions exactly (max |diff| = 0.0)",
+  "not": "not retrained, retuned, recalibrated or replaced"
+ },
+ "excluded_categories": [
+  "10_implausible_duration",
+  "11_reservoir_threshold_invalid",
+  "12_reservoir_regulated_level",
+  "1_confirmed_corruption",
+  "2_recording_corruption_strong",
+  "3_stage_discharge_inconsistent",
+  "4_threshold_datum_mismatch"
+ ]
+}

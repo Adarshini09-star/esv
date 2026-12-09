@@ -1,0 +1,53 @@
+{
+  "built_at": "2026-12-01T18:13:53+00:00",
+  "sources": {
+    "catchment": {
+      "path": "/home/claude/member2/raw/TERRASENSE_MEMBER2_STAGE1_HANDOVER/ORIGINAL_INDOFLOODS/raw/catchment_characteristics_indofloods.csv",
+      "sha256": "1748b37645c87a9931630fdb14cc8780acbd809dd77529520221c26b173add8f"
+    },
+    "metadata": {
+      "path": "/home/claude/member2/raw/TERRASENSE_MEMBER2_STAGE1_HANDOVER/ORIGINAL_INDOFLOODS/raw/metadata_indofloods.csv",
+      "sha256": "cbc03f588b164bafcf5482649ffc7379fac875050d8a113a0da010e8827b1a73"
+    },
+    "iped": {
+      "path": "data/external/iped/iped_daily_catchment.parquet",
+      "sha256": "07cc6eb998ac70f6737e2a144de09d0ce82439dff1b6952eaca7742332787656"
+    },
+    "stations": {
+      "path": "backend/research/data/stations.csv",
+      "sha256": "3251c028f37f5de5369dc63a70d70172f1ae8cdf7a55669b69afa5c5228e14b8"
+    },
+    "events": {
+      "path": "backend/research/data/events.csv",
+      "sha256": "6f4b4e49a5548974c14409c986bc3f801d8488eceb1eb96790365326f8681042"
+    },
+    "v2_station_profiles (read only)": {
+      "path": "backend/v2/artifacts/station_profiles.csv",
+      "sha256": "616cfc5f08dcd46df8296e813efabffbe166d617cf78fa028199403521ae98ba"
+    },
+    "v2_historical_events (read only)": {
+      "path": "backend/v2/artifacts/historical_events.csv",
+      "sha256": "2843c147717cab32352afa26df33cdc330be44213512201da2fb5eb83afdedab"
+    }
+  },
+  "outputs": {
+    "datum_suspect_events.csv": "e96f6d5c1c738aaa0087d3ed705c8d22867987181f2314445fb0769fe70ca73b",
+    "event_frequency.csv": "dffab4e4295908b00bbe71339d348cee88ec487629e6bf4b59cf6a16ef4a5a1d",
+    "feature_dictionary.json": "7c18999a929e3ef9b3675e0a4876f41bc80a1b5e3f35c21b9f1803ecd00c9ff3",
+    "iped_coverage.json": "27c6f55cb12c1fc22916407f24b44911db31e24526d8cad3da2f157916e9c075",
+    "static_features.csv": "31d095d3d24a12c5178f52f364f5c878ad3c573a7e96de30a50663cad014a273",
+    "station_catalog.csv": "5f7b9ec90725436b679d44ee935707c743ccd2796010840997d63bebceb1ae74",
+    "station_features.csv": "553db26814e6467a6d8979a1e024e7101d5bc95527dd412240483adef20fefd9"
+  },
+  "checks": {
+    "static_columns": 24,
+    "datum_suspect_gauges": 11,
+    "datum_suspect_events": 170,
+    "regulated_gauges": 13,
+    "holdout_unseen_gauge_stations": 34,
+    "holdout_unseen_subbasin_stations": 27,
+    "sub_basins": 97,
+    "event_frequency_events_counted": 4548
+  },
+  "feature_dictionary_regenerated_at": "2026-12-03T11:04:29+00:00 (08:00 IST issue time, RAIN_LAG_DAYS=2; other outputs unchanged)"
+}

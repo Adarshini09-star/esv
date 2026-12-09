@@ -1,0 +1,16 @@
+TerraSense - CWC data integration and 08:00 IST forecasting configuration (3 December 2026). Install instructions.
+
+Two packages:
+  terrasense-cwc0800.zip        code, tests and docs (31 changed files, 9 new) + _backup_pre_cwc0800\ (the 31 versions replaced)
+  terrasense-cwc0800-data.zip   the validated CWC delivery: data\cwc\received\ and data\cwc\validated\ (about 116 MB)
+Nothing retrains, recalibrates or replaces any model. No prediction is produced.
+
+In PowerShell, in C:\Users\Adarshini\terrasense\terrasense-stage8-work:
+  1. Compress-Archive -Path backend\forecast, components\platform\forecast-view.tsx, lib\forecast-api.ts, tests, docs\forecast, data\cwc -DestinationPath ..\terrasense-before-cwc0800.zip
+  2. Expand-Archive -Path <folder with the zips>\terrasense-cwc0800.zip -DestinationPath . -Force
+  3. Expand-Archive -Path <folder with the zips>\terrasense-cwc0800-data.zip -DestinationPath . -Force
+  4. python -m pytest tests\unit -q                  (expected: 453 passed, 1 skipped)
+  5. .\node_modules\.bin\next build                  then start the app as usual; /forecast shows "137 of 155 gauges"
+
+Do not edit files in data\cwc\validated: the app checks their SHA-256 and stops serving them if they change.
+Full report: docs\forecast\CWC_0800_INTEGRATION.md. SHA-256 of every delivered file: PACKAGE_SHA256.txt, DATA_SHA256.txt.

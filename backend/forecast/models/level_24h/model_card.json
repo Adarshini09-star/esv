@@ -1,0 +1,461 @@
+{
+  "task": "level",
+  "horizon_h": 24,
+  "model_version": "level_24h_v1",
+  "kind": "xgboost",
+  "artifact": "model.json",
+  "artifact_sha256": "e1e00ca91854fa16db832651d53ee17cdd66ab8b27860218e25b38e30798d742",
+  "features": [
+    "level_minus_warning_m",
+    "level_change_1d_m",
+    "level_change_3d_m",
+    "level_change_7d_m",
+    "below_30d_max_m",
+    "rain_1d_mm",
+    "rain_3d_mm",
+    "rain_7d_mm",
+    "rain_10d_mm",
+    "rain_30d_mm",
+    "api_k085_mm",
+    "api_k090_mm",
+    "month_sin",
+    "month_cos",
+    "prev_change_1d_m",
+    "abs_change_mean_7d_m",
+    "abs_change_mean_30d_m",
+    "change_since_1300_m",
+    "change_since_1800_m",
+    "change_since_0500_m",
+    "log_catchment_area_km2",
+    "stream_order",
+    "relief_ratio",
+    "annual_precipitation_mm",
+    "is_regulated"
+  ],
+  "feature_set": "recent_static",
+  "prediction": "level at 08:00 on D + predicted change",
+  "trained_at": "2026-12-04T07:13:55+00:00",
+  "fitted_on_blocks": [
+    "train",
+    "validation"
+  ],
+  "fitted_rows": 200823,
+  "fitted_stations": 106,
+  "config": {
+    "kind": "xgboost",
+    "features": "recent_static",
+    "params": {
+      "max_depth": 6,
+      "objective": "reg:absoluteerror",
+      "learning_rate": 0.05,
+      "n_estimators": 1500,
+      "min_child_weight": 20,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "tree_method": "hist",
+      "random_state": 42,
+      "n_jobs": 6
+    },
+    "best_iteration": 105
+  },
+  "seed": 42,
+  "environment": {
+    "python": "3.12.6",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit_learn": "1.5.2",
+    "xgboost": "3.4.1"
+  },
+  "dataset": {
+    "table_sha256": "3b216adbff28962b81ad52c94461b711feec98ce1ff7013863eae2b6930bba6a",
+    "observations_sha256": "dde7913c555d3ebb90c9a5c4deb27d4ae4bf89dfcc6439efb14a017c99d3a9a0",
+    "iped_sha256": "07cc6eb998ac70f6737e2a144de09d0ce82439dff1b6952eaca7742332787656",
+    "split": "train 1991-2010, validation 2011-2015, test 2016-2020, 30-day gaps",
+    "table_content_sha256": "bfef24eefcfffa20aba11aac15f103df17311afe180123184ffbd6446cca49e0",
+    "table_content_sha256_note": "Added 8 December 2026. Computed from the table rebuilt that day; setting its build time back to 2026-12-04T06:52:58+00:00 reproduces table_sha256 byte for byte, so it is the same data the model was trained on."
+  },
+  "authorisation": "Trained on the project owner's instruction of 4 December 2026. A project-guide sign-off of the readiness review has not been recorded.",
+  "validation": {
+    "passed": true,
+    "gate": {
+      "skill_at_least_0.05": true,
+      "near_warning_no_worse": true,
+      "half_of_stations_better": true
+    },
+    "block": "2011-2015, fitted on 1991-2010 only",
+    "metrics": {
+      "n": 54658,
+      "mae": 0.16506356562935906,
+      "rmse": 0.5771634118639036,
+      "r2": 0.9999933199469737,
+      "mae_persistence": 0.1748443156373632,
+      "skill_vs_persistence": 0.0559397654556294
+    }
+  },
+  "test": {
+    "primary": {
+      "n": 167921,
+      "dropped_missing": 0,
+      "mae": 0.17271072527798453,
+      "rmse": 0.8246861098973236,
+      "r2": 0.9999874123185026,
+      "mae_persistence": 0.18234488175152608,
+      "skill_vs_persistence": 0.05283480611575164,
+      "near_warning": {
+        "n": 15995,
+        "dropped_missing": 0,
+        "mae": 0.31702195081865797,
+        "rmse": 1.1240660470858246,
+        "r2": 0.9999898565683677,
+        "mae_persistence": 0.31529136826758386
+      },
+      "change_under_0.1m": {
+        "n": 116932,
+        "mae": 0.026859040599657335,
+        "mae_persistence": 0.023439701823555446
+      },
+      "change_0.1_to_0.5m": {
+        "n": 36830,
+        "mae": 0.20557580033394332,
+        "mae_persistence": 0.22538835865237633
+      },
+      "change_over_0.5m": {
+        "n": 14159,
+        "mae": 1.2917380915111363,
+        "mae_persistence": 1.382698666982061
+      }
+    },
+    "datum_consistent": {
+      "n": 146734,
+      "dropped_missing": 0,
+      "mae": 0.1612718519773081,
+      "rmse": 0.5219912267719881,
+      "r2": 0.9999950286665513,
+      "mae_persistence": 0.1715657529293416,
+      "skill_vs_persistence": 0.05999974223452964,
+      "near_warning": {
+        "n": 12364,
+        "dropped_missing": 0,
+        "mae": 0.33798851192073087,
+        "rmse": 0.9176676449645463,
+        "r2": 0.9999936154147469,
+        "mae_persistence": 0.33648125747331004
+      },
+      "change_under_0.1m": {
+        "n": 100944,
+        "mae": 0.02672747045858346,
+        "mae_persistence": 0.023461527694493858
+      },
+      "change_0.1_to_0.5m": {
+        "n": 33133,
+        "mae": 0.20526663427738193,
+        "mae_persistence": 0.22560577783303712
+      },
+      "change_over_0.5m": {
+        "n": 12657,
+        "mae": 1.1191425105913395,
+        "mae_persistence": 1.2112848622737615
+      }
+    },
+    "datum_suspect_gauges": {
+      "n": 10186,
+      "dropped_missing": 0,
+      "mae": 0.15019190997718737,
+      "rmse": 0.7116586406989486,
+      "r2": 0.9999585580857746,
+      "mae_persistence": 0.15809184665226797,
+      "skill_vs_persistence": 0.049970550932060154,
+      "near_warning": {
+        "n": 1921,
+        "dropped_missing": 0,
+        "mae": 0.17942953155822322,
+        "rmse": 1.0097158367388794,
+        "r2": 0.9999519283440432,
+        "mae_persistence": 0.17276204060385247
+      },
+      "change_under_0.1m": {
+        "n": 7780,
+        "mae": 0.02497920546596829,
+        "mae_persistence": 0.02313451413881685
+      },
+      "change_0.1_to_0.5m": {
+        "n": 1703,
+        "mae": 0.18731700525118028,
+        "mae_persistence": 0.2056552613035862
+      },
+      "change_over_0.5m": {
+        "n": 703,
+        "mae": 1.4459683023607928,
+        "mae_persistence": 1.536424068278804
+      }
+    },
+    "by_station_type": {
+      "barrage": {
+        "n": 1561,
+        "dropped_missing": 0,
+        "mae": 0.09512049743912489,
+        "rmse": 0.21844640156938533,
+        "r2": 0.954065818405044,
+        "mae_persistence": 0.09816784112748238,
+        "skill_vs_persistence": 0.03104217891885963,
+        "near_warning": {
+          "n": 551,
+          "dropped_missing": 0,
+          "mae": 0.17245784470124093,
+          "rmse": 0.2962556494686618,
+          "r2": -0.31822163008582205,
+          "mae_persistence": 0.17575317604355717
+        },
+        "change_under_0.1m": {
+          "n": 1165,
+          "mae": 0.019178664817229192,
+          "mae_persistence": 0.014695278969957037
+        },
+        "change_0.1_to_0.5m": {
+          "n": 318,
+          "mae": 0.20445645869528445,
+          "mae_persistence": 0.22968553459119512
+        },
+        "change_over_0.5m": {
+          "n": 78,
+          "mae": 0.7836256169910447,
+          "mae_persistence": 0.8087179487179486
+        }
+      },
+      "reservoir": {
+        "n": 8386,
+        "dropped_missing": 0,
+        "mae": 0.13028539316016,
+        "rmse": 1.2851301841705478,
+        "r2": 0.9999545184926326,
+        "mae_persistence": 0.12749779513474854,
+        "skill_vs_persistence": -0.021863892018409548,
+        "near_warning": {
+          "n": 2813,
+          "dropped_missing": 0,
+          "mae": 0.11593364227902882,
+          "rmse": 1.4701704836672937,
+          "r2": 0.9999437327286229,
+          "mae_persistence": 0.10747614646285125
+        },
+        "change_under_0.1m": {
+          "n": 6834,
+          "mae": 0.026558225066693822,
+          "mae_persistence": 0.02487256072578287
+        },
+        "change_0.1_to_0.5m": {
+          "n": 1353,
+          "mae": 0.20525637999690124,
+          "mae_persistence": 0.20340941611234387
+        },
+        "change_over_0.5m": {
+          "n": 199,
+          "mae": 3.182726205022657,
+          "mae_persistence": 3.1357009547738697
+        }
+      },
+      "river": {
+        "n": 134894,
+        "dropped_missing": 0,
+        "mae": 0.16954036728690644,
+        "rmse": 0.6362245027783352,
+        "r2": 0.999992991520377,
+        "mae_persistence": 0.1802741366487613,
+        "skill_vs_persistence": 0.05954137160988371,
+        "near_warning": {
+          "n": 10085,
+          "dropped_missing": 0,
+          "mae": 0.38222975805468873,
+          "rmse": 1.0312450132059878,
+          "r2": 0.9999935111136621,
+          "mae_persistence": 0.38383441149628195
+        },
+        "change_under_0.1m": {
+          "n": 92499,
+          "mae": 0.027542352687501746,
+          "mae_persistence": 0.024191765798894996
+        },
+        "change_0.1_to_0.5m": {
+          "n": 30608,
+          "mae": 0.20450226494166288,
+          "mae_persistence": 0.2255887124009089
+        },
+        "change_over_0.5m": {
+          "n": 11787,
+          "mae": 1.1930883938427346,
+          "mae_persistence": 1.287466355756257
+        }
+      },
+      "unknown": {
+        "n": 23080,
+        "dropped_missing": 0,
+        "mae": 0.21190307586919013,
+        "rmse": 1.4067982743762315,
+        "r2": 0.9999287755330623,
+        "mae_persistence": 0.2200692803076256,
+        "skill_vs_persistence": 0.03710742556625923,
+        "near_warning": {
+          "n": 2546,
+          "dropped_missing": 0,
+          "mae": 0.3121890750988242,
+          "rmse": 1.148214068134163,
+          "r2": 0.9998922802967734,
+          "mae_persistence": 0.3035919071091908
+        },
+        "change_under_0.1m": {
+          "n": 16434,
+          "mae": 0.023682560517223422,
+          "mae_persistence": 0.019230740477059586
+        },
+        "change_0.1_to_0.5m": {
+          "n": 4551,
+          "mae": 0.2129690979924868,
+          "mae_persistence": 0.23027488464073856
+        },
+        "change_over_0.5m": {
+          "n": 2095,
+          "mae": 1.6860627334401197,
+          "mae_persistence": 1.7733556088305489
+        }
+      }
+    },
+    "unseen_stations": {
+      "n": 15154,
+      "dropped_missing": 0,
+      "mae": 0.16048302349458107,
+      "rmse": 1.08342859777578,
+      "r2": 0.9999905218527047,
+      "mae_persistence": 0.16214811402929935,
+      "skill_vs_persistence": 0.010268947897953407,
+      "near_warning": {
+        "n": 2584,
+        "dropped_missing": 0,
+        "mae": 0.23792264423910067,
+        "rmse": 1.5392694818287975,
+        "r2": 0.9999904501961393,
+        "mae_persistence": 0.23586938080495506
+      },
+      "change_under_0.1m": {
+        "n": 11357,
+        "mae": 0.023741824065374395,
+        "mae_persistence": 0.019626617944879875
+      },
+      "change_0.1_to_0.5m": {
+        "n": 2966,
+        "mae": 0.2086121183030288,
+        "mae_persistence": 0.21797068779501108
+      },
+      "change_over_0.5m": {
+        "n": 831,
+        "mae": 1.8574973516722515,
+        "mae_persistence": 1.9107003128760516
+      }
+    },
+    "seen_stations": {
+      "n": 152767,
+      "dropped_missing": 0,
+      "mae": 0.17392367436270634,
+      "rmse": 0.7944385976359709,
+      "r2": 0.9999858821811204,
+      "mae_persistence": 0.18434833680440152,
+      "skill_vs_persistence": 0.05654871978994869,
+      "near_warning": {
+        "n": 13411,
+        "dropped_missing": 0,
+        "mae": 0.33226261953848324,
+        "rmse": 1.0249178058781265,
+        "r2": 0.9999797065945656,
+        "mae_persistence": 0.33059421038252185
+      },
+      "change_under_0.1m": {
+        "n": 105575,
+        "mae": 0.02719436835887923,
+        "mae_persistence": 0.023849885992251806
+      },
+      "change_0.1_to_0.5m": {
+        "n": 33864,
+        "mae": 0.20530986249150573,
+        "mae_persistence": 0.22603804007698494
+      },
+      "change_over_0.5m": {
+        "n": 13328,
+        "mae": 1.25646303559923,
+        "mae_persistence": 1.3497777960533466
+      }
+    },
+    "stations": {
+      "count": 124,
+      "eligible_100_samples": 124,
+      "better_than_persistence": 109,
+      "median_skill": 0.04813135795144191,
+      "top5_share_of_abs_error": 0.11100817338901209,
+      "top5_gauges": [
+        "922",
+        "846",
+        "877",
+        "925",
+        "684"
+      ]
+    },
+    "residuals": {
+      "mean": -0.03656433655617622,
+      "median": -0.0006939891027286649,
+      "p05": -0.5062240803241593,
+      "p95": 0.2918410666287059,
+      "p99_abs": 2.0274434816688025
+    },
+    "baselines": {
+      "persistence": {
+        "n": 167921,
+        "mae": 0.18234488175152608,
+        "rmse": 0.8343248013479121,
+        "r2": 0.999987116356671,
+        "skill_vs_persistence": 0.0,
+        "coverage": 1.0
+      },
+      "linear_trend": {
+        "n": 164964,
+        "mae": 0.2622757636570716,
+        "rmse": 1.2768345298023225,
+        "r2": 0.9999698333243294,
+        "skill_vs_persistence": -0.452894694855942,
+        "coverage": 0.9823905288796517
+      },
+      "gauge_month_climatology": {
+        "n": 41522,
+        "mae": 1.1012818625523566,
+        "rmse": 2.040436656782883,
+        "r2": 0.9999408354431464,
+        "skill_vs_persistence": -5.702742862357276,
+        "coverage": 0.247271038166757
+      }
+    }
+  },
+  "feature_importance": {
+    "abs_change_mean_7d_m": 0.25270000100135803,
+    "level_change_7d_m": 0.0689999982714653,
+    "level_change_1d_m": 0.06040000170469284,
+    "change_since_1800_m": 0.052799999713897705,
+    "change_since_1300_m": 0.05000000074505806,
+    "level_change_3d_m": 0.04670000076293945,
+    "api_k085_mm": 0.04670000076293945,
+    "api_k090_mm": 0.03970000147819519,
+    "change_since_0500_m": 0.03319999948143959,
+    "annual_precipitation_mm": 0.03240000084042549,
+    "level_minus_warning_m": 0.030700000002980232,
+    "log_catchment_area_km2": 0.028300000354647636,
+    "month_cos": 0.027300000190734863,
+    "rain_10d_mm": 0.02590000070631504,
+    "relief_ratio": 0.024900000542402267,
+    "prev_change_1d_m": 0.023499999195337296,
+    "stream_order": 0.022299999371170998,
+    "month_sin": 0.022099999710917473,
+    "rain_30d_mm": 0.021400000900030136,
+    "rain_3d_mm": 0.018799999728798866,
+    "abs_change_mean_30d_m": 0.01679999940097332,
+    "rain_1d_mm": 0.016300000250339508,
+    "below_30d_max_m": 0.01600000075995922,
+    "rain_7d_mm": 0.014700000174343586,
+    "is_regulated": 0.007600000128149986
+  }
+}

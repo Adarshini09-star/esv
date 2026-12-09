@@ -1,0 +1,136 @@
+TerraSense redesign — test run 2026-11-08T05:54:49Z
+commit base: eb106d5 + working tree
+
+== pnpm build
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+BUILD_EXIT=0
+
+== unit
+........................................                                 [100%]
+112 passed in 2.81s
+
+== integration/test_proxy_modes
+tests/integration/test_proxy_modes.py::test_operational_view_gets_no_demo_data[locations] PASSED [ 12%]
+tests/integration/test_proxy_modes.py::test_operational_view_gets_no_demo_data[risk/riverbend] PASSED [ 25%]
+tests/integration/test_proxy_modes.py::test_operational_view_gets_no_demo_data[history/riverbend] PASSED [ 37%]
+tests/integration/test_proxy_modes.py::test_operational_view_gets_no_demo_data[alerts/riverbend] PASSED [ 50%]
+tests/integration/test_proxy_modes.py::test_demo_data_labelled_through_proxy PASSED [ 62%]
+tests/integration/test_proxy_modes.py::test_status_passthrough PASSED    [ 75%]
+tests/integration/test_proxy_modes.py::test_path_injection_rejected PASSED [ 87%]
+tests/integration/test_proxy_modes.py::test_operational_page_and_demo_page PASSED [100%]
+============================== 8 passed in 0.71s ===============================
+
+== integration/test_acknowledgements
+tests/integration/test_acknowledgements.py::test_anonymous_cannot_list_or_acknowledge PASSED [ 10%]
+tests/integration/test_acknowledgements.py::test_acknowledge_records_once_and_is_idempotent PASSED [ 20%]
+tests/integration/test_acknowledgements.py::test_acknowledgements_are_private_to_each_user PASSED [ 30%]
+tests/integration/test_acknowledgements.py::test_inactive_or_unknown_alert_rejected[riverbend:NOT-A-RULE] PASSED [ 40%]
+tests/integration/test_acknowledgements.py::test_inactive_or_unknown_alert_rejected[nowhere:STAGE-DANGER] PASSED [ 50%]
+tests/integration/test_acknowledgements.py::test_invalid_payload_rejected[payload0] PASSED [ 60%]
+tests/integration/test_acknowledgements.py::test_invalid_payload_rejected[payload1] PASSED [ 70%]
+tests/integration/test_acknowledgements.py::test_invalid_payload_rejected[payload2] PASSED [ 80%]
+tests/integration/test_acknowledgements.py::test_invalid_payload_rejected[payload3] PASSED [ 90%]
+tests/integration/test_acknowledgements.py::test_operational_acknowledgement_refused_without_operational_alerts PASSED [100%]
+============================== 10 passed in 1.11s ==============================
+
+== integration/test_reports_security
+tests/integration/test_reports_security.py::test_owner_can_list_and_read_own_report PASSED [  5%]
+tests/integration/test_reports_security.py::test_other_user_cannot_see_report_in_list PASSED [ 11%]
+tests/integration/test_reports_security.py::test_other_user_cannot_read_report PASSED [ 16%]
+tests/integration/test_reports_security.py::test_other_user_cannot_delete_report PASSED [ 22%]
+tests/integration/test_reports_security.py::test_anonymous_cannot_list_reports PASSED [ 27%]
+tests/integration/test_reports_security.py::test_anonymous_cannot_read_report PASSED [ 33%]
+tests/integration/test_reports_security.py::test_anonymous_cannot_delete_report PASSED [ 38%]
+tests/integration/test_reports_security.py::test_anonymous_cannot_create_report PASSED [ 44%]
+tests/integration/test_reports_security.py::test_owner_can_delete_own_report PASSED [ 50%]
+tests/integration/test_reports_security.py::test_owner_cannot_be_set_from_request_body PASSED [ 55%]
+tests/integration/test_reports_security.py::test_malformed_report_ids_rejected[abc] PASSED [ 61%]
+tests/integration/test_reports_security.py::test_malformed_report_ids_rejected[-1] PASSED [ 66%]
+tests/integration/test_reports_security.py::test_malformed_report_ids_rejected[0] PASSED [ 72%]
+tests/integration/test_reports_security.py::test_malformed_report_ids_rejected[1.5] PASSED [ 77%]
+tests/integration/test_reports_security.py::test_malformed_report_ids_rejected[99999999999] PASSED [ 83%]
+tests/integration/test_reports_security.py::test_malformed_report_ids_rejected[1;DROP TABLE saved_reports] PASSED [ 88%]
+tests/integration/test_reports_security.py::test_invalid_data_mode_rejected PASSED [ 94%]
+tests/integration/test_reports_security.py::test_saved_report_records_data_mode PASSED [100%]
+============================== 18 passed in 0.59s ==============================
+
+== integration/test_backend_down (FastAPI stopped)
+tests/integration/test_backend_down.py::test_get_returns_503_without_values[locations?mode=demo] PASSED [ 12%]
+tests/integration/test_backend_down.py::test_get_returns_503_without_values[risk/riverbend?mode=demo] PASSED [ 25%]
+tests/integration/test_backend_down.py::test_get_returns_503_without_values[risk/east-valley?mode=demo] PASSED [ 37%]
+tests/integration/test_backend_down.py::test_get_returns_503_without_values[history/riverbend?mode=demo] PASSED [ 50%]
+tests/integration/test_backend_down.py::test_get_returns_503_without_values[alerts/riverbend?mode=demo] PASSED [ 62%]
+tests/integration/test_backend_down.py::test_get_returns_503_without_values[ml/metrics] PASSED [ 75%]
+tests/integration/test_backend_down.py::test_get_returns_503_without_values[risk/riverbend] PASSED [ 87%]
+tests/integration/test_backend_down.py::test_what_if_returns_503_without_values PASSED [100%]
+============================== 8 passed in 0.20s ===============================
+
+== browser check, every view with FastAPI stopped
+{
+ "overview": {
+  "unavailable_states": 1,
+  "measurements_found": []
+ },
+ "monitoring": {
+  "unavailable_states": 1,
+  "measurements_found": []
+ },
+ "forecasts": {
+  "unavailable_states": 1,
+  "measurements_found": []
+ },
+ "stations": {
+  "unavailable_states": 1,
+  "measurements_found": []
+ },
+ "scenario": {
+  "unavailable_states": 1,
+  "measurements_found": []
+ },
+ "alerts": {
+  "unavailable_states": 1,
+  "measurements_found": []
+ },
+ "methodology": {
+  "unavailable_states": 2,
+  "measurements_found": []
+ },
+ "sidebar_backend": true
+}
+
+== UI interaction suite (Playwright, 31 checks)
+ "greeting_uses_officer_title": {	 "pass": true,
+ "demo_banner_present": {	 "pass": true,
+ "summary_matches_api": {	 "pass": true,
+ "station_switch_updates_panel": {	 "pass": true,
+ "history_range_switch": {	 "pass": true,
+ "chart_tooltip": {	 "pass": true,
+ "horizon_switch_honest": {	 "pass": true,
+ "nav_updates_url": {	 "pass": true,
+ "station_search_and_filters": {	 "pass": true,
+ "station_detail_selection": {	 "pass": true,
+ "back_button_returns_to_overview": {	 "pass": true,
+ "scenario_numeric_input_uses_backend": {	 "pass": true,
+ "scenario_labelled_simulated": {	 "pass": true,
+ "scenario_slider_updates": {	 "pass": true,
+ "scenario_reset": {	 "pass": true,
+ "alert_filters": {	 "pass": true,
+ "ack_requires_sign_in": {	 "pass": true,
+ "sidebar_collapse_persists": {	 "pass": true,
+ "settings_persist_theme_and_default_station": {	 "pass": true,
+ "operational_view_shows_unavailable": {	 "pass": true,
+ "greeting_uses_user_name": {	 "pass": true,
+ "acknowledge_persists": {	 "pass": true,
+ "ack_log_lists_it": {	 "pass": true,
+ "report_detail_shows_measurements_and_sources": {	 "pass": true,
+ "report_export_json": {	 "pass": true,
+ "report_search": {	 "pass": true,
+ "report_delete": {	 "pass": true,
+ "tablet_no_horizontal_overflow_and_drawer_nav": {	 "pass": true,
+ "mobile_no_horizontal_overflow_and_drawer_nav": {	 "pass": true,
+ "no_console_errors": {	 "pass": true,
+ "no_unexpected_http_errors": {	 "pass": true,
+FAILED: []	

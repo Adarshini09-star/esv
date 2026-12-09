@@ -1,0 +1,103 @@
+# v0 sandbox internal files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+.vercel/
+
+# Environment variables
+.env
+.env*.local
+!.env.example
+
+# Common ignores
+node_modules
+.next/
+.DS_Store
+__pycache__/
+*.pyc
+*.tsbuildinfo
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python testing and generated files
+.pytest_cache/
+*.py[cod]
+
+# IDE files
+.idea/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+
+# Build outputs
+dist/
+
+# Old project backups
+_backup_*/
+
+# Local VS Code settings
+.vscode/
+
+# Local backups
+_backup_*/
+
+# Virtual environments and dependencies
+.venv/
+venv/
+node_modules/
+
+# Next.js generated files
+.next/
+
+# Local editor settings
+.vscode/
+
+# Tutorial intermediate files
+tutorial-video-v2/audio/
+tutorial-video-v2/build/
+
+# Old backups
+_backup_*/
+
+# Local editor settings
+.vscode/
+
+# Tutorial working files
+tutorial-video-v2/audio/
+tutorial-video-v2/build/
+
+# Unused older tutorial video
+public/tutorial/terrasense-tutorial.mp4
+
+# Local backups
+_backup_*/
+
+# Local editor settings
+.vscode/
+
+# Tutorial working files
+tutorial-video-v2/audio/
+tutorial-video-v2/build/
+
+# Old tutorial version
+public/tutorial/terrasense-tutorial.mp4
+public/tutorial/terrasense-tutorial.en.vtt
+public/tutorial/terrasense-tutorial-poster.png
+
+# Tutorial intermediate screenshots and rendered output
+tutorial-video-v2/assets/screens/
+tutorial-video-v2/output/
+tutorial-video-v2/audio/
+tutorial-video-v2/build/
+
+# Old tutorial version
+public/tutorial/terrasense-tutorial.mp4
+public/tutorial/terrasense-tutorial.en.vtt
+public/tutorial/terrasense-tutorial-poster.png

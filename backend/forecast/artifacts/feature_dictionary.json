@@ -1,0 +1,633 @@
+{
+  "features": [
+    {
+      "name": "rain_1d_mm",
+      "group": "rainfall",
+      "unit": "mm",
+      "source": "IPED daily catchment rainfall (Peringiyil et al., 2025), area-weighted over the INDOFLOODS catchment; M1/IPED/iped_daily_catchment.parquet",
+      "time_definition": "Sum of the 1 IPED day(s) D-2 .. D-2 (catchment mean)",
+      "missing": "NaN if any IPED day in the window is missing; the window's missing-day count is reported separately",
+      "status": "available",
+      "note": "Same definition as API_1d_mm in M1/IPED/scripts/event_feature_extractor.py, which ends at D-1; here it ends at D-2 because of the 08:00 IST issue time"
+    },
+    {
+      "name": "rain_3d_mm",
+      "group": "rainfall",
+      "unit": "mm",
+      "source": "IPED daily catchment rainfall (Peringiyil et al., 2025), area-weighted over the INDOFLOODS catchment; M1/IPED/iped_daily_catchment.parquet",
+      "time_definition": "Sum of the 3 IPED day(s) D-4 .. D-2 (catchment mean)",
+      "missing": "NaN if any IPED day in the window is missing; the window's missing-day count is reported separately",
+      "status": "available",
+      "note": "Same definition as API_3d_mm in M1/IPED/scripts/event_feature_extractor.py, which ends at D-1; here it ends at D-2 because of the 08:00 IST issue time"
+    },
+    {
+      "name": "rain_5d_mm",
+      "group": "rainfall",
+      "unit": "mm",
+      "source": "IPED daily catchment rainfall (Peringiyil et al., 2025), area-weighted over the INDOFLOODS catchment; M1/IPED/iped_daily_catchment.parquet",
+      "time_definition": "Sum of the 5 IPED day(s) D-6 .. D-2 (catchment mean)",
+      "missing": "NaN if any IPED day in the window is missing; the window's missing-day count is reported separately",
+      "status": "available",
+      "note": "Same definition as API_5d_mm in M1/IPED/scripts/event_feature_extractor.py, which ends at D-1; here it ends at D-2 because of the 08:00 IST issue time"
+    },
+    {
+      "name": "rain_7d_mm",
+      "group": "rainfall",
+      "unit": "mm",
+      "source": "IPED daily catchment rainfall (Peringiyil et al., 2025), area-weighted over the INDOFLOODS catchment; M1/IPED/iped_daily_catchment.parquet",
+      "time_definition": "Sum of the 7 IPED day(s) D-8 .. D-2 (catchment mean)",
+      "missing": "NaN if any IPED day in the window is missing; the window's missing-day count is reported separately",
+      "status": "available",
+      "note": "Same definition as API_7d_mm in M1/IPED/scripts/event_feature_extractor.py, which ends at D-1; here it ends at D-2 because of the 08:00 IST issue time"
+    },
+    {
+      "name": "rain_10d_mm",
+      "group": "rainfall",
+      "unit": "mm",
+      "source": "IPED daily catchment rainfall (Peringiyil et al., 2025), area-weighted over the INDOFLOODS catchment; M1/IPED/iped_daily_catchment.parquet",
+      "time_definition": "Sum of the 10 IPED day(s) D-11 .. D-2 (catchment mean)",
+      "missing": "NaN if any IPED day in the window is missing; the window's missing-day count is reported separately",
+      "status": "available",
+      "note": "Same definition as API_10d_mm in M1/IPED/scripts/event_feature_extractor.py, which ends at D-1; here it ends at D-2 because of the 08:00 IST issue time"
+    },
+    {
+      "name": "rain_30d_mm",
+      "group": "rainfall",
+      "unit": "mm",
+      "source": "IPED daily catchment rainfall (Peringiyil et al., 2025), area-weighted over the INDOFLOODS catchment; M1/IPED/iped_daily_catchment.parquet",
+      "time_definition": "Sum of the 30 IPED day(s) D-31 .. D-2 (catchment mean)",
+      "missing": "NaN if any IPED day in the window is missing; the window's missing-day count is reported separately",
+      "status": "available",
+      "note": "Rolling 30-day sum"
+    },
+    {
+      "name": "api_k085_mm",
+      "group": "rainfall",
+      "unit": "mm",
+      "source": "IPED daily catchment rainfall (Peringiyil et al., 2025), area-weighted over the INDOFLOODS catchment; M1/IPED/iped_daily_catchment.parquet",
+      "time_definition": "Antecedent precipitation index: sum over j = 1..10 of P(D-2-j+1) x 0.85^j (newest day D-2)",
+      "missing": "NaN if any of the 10 days is missing",
+      "status": "available",
+      "note": "Same as API_decay_k85_mm in the IPED event extractor, shifted to end at D-2"
+    },
+    {
+      "name": "api_k090_mm",
+      "group": "rainfall",
+      "unit": "mm",
+      "source": "IPED daily catchment rainfall (Peringiyil et al., 2025), area-weighted over the INDOFLOODS catchment; M1/IPED/iped_daily_catchment.parquet",
+      "time_definition": "Antecedent precipitation index: sum over j = 1..10 of P(D-2-j+1) x 0.9^j (newest day D-2)",
+      "missing": "NaN if any of the 10 days is missing",
+      "status": "available",
+      "note": "Same as API_decay_k90_mm in the IPED event extractor, shifted to end at D-2"
+    },
+    {
+      "name": "rain_spread_1d_mm",
+      "group": "rainfall",
+      "unit": "mm",
+      "source": "IPED daily catchment rainfall (Peringiyil et al., 2025), area-weighted over the INDOFLOODS catchment; M1/IPED/iped_daily_catchment.parquet",
+      "time_definition": "IPED ensemble standard deviation for day D-2 (catchment mean)",
+      "missing": "NaN if missing",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "rain_spread_mean_10d_mm",
+      "group": "rainfall",
+      "unit": "mm",
+      "source": "IPED daily catchment rainfall (Peringiyil et al., 2025), area-weighted over the INDOFLOODS catchment; M1/IPED/iped_daily_catchment.parquet",
+      "time_definition": "Mean of the ensemble standard deviation over IPED days D-11 .. D-2",
+      "missing": "Mean of available days (as in the IPED event extractor); NaN if all 10 are missing",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "rain_missing_days_10d",
+      "group": "rainfall_quality",
+      "unit": "days",
+      "source": "IPED daily catchment rainfall (Peringiyil et al., 2025), area-weighted over the INDOFLOODS catchment; M1/IPED/iped_daily_catchment.parquet",
+      "time_definition": "Number of IPED days D-11 .. D-2 with no rainfall value",
+      "missing": "Never missing",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "rain_missing_days_30d",
+      "group": "rainfall_quality",
+      "unit": "days",
+      "source": "IPED daily catchment rainfall (Peringiyil et al., 2025), area-weighted over the INDOFLOODS catchment; M1/IPED/iped_daily_catchment.parquet",
+      "time_definition": "Number of IPED days D-31 .. D-2 with no rainfall value",
+      "missing": "Never missing",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "rain_missing_area_fraction_10d",
+      "group": "rainfall_quality",
+      "unit": "fraction (0-1)",
+      "source": "IPED daily catchment rainfall (Peringiyil et al., 2025), area-weighted over the INDOFLOODS catchment; M1/IPED/iped_daily_catchment.parquet",
+      "time_definition": "Mean IPED missing_area_fraction over days D-11 .. D-2 (share of the catchment without grid coverage)",
+      "missing": "NaN if all 10 are missing",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "issue_month",
+      "group": "calendar",
+      "unit": "month (1-12)",
+      "source": "issue time",
+      "time_definition": "Calendar month of D (IST)",
+      "missing": "Never missing",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "month_sin",
+      "group": "calendar",
+      "unit": "unitless",
+      "source": "issue time",
+      "time_definition": "sin(2 pi (month - 1) / 12)",
+      "missing": "Never missing",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "month_cos",
+      "group": "calendar",
+      "unit": "unitless",
+      "source": "issue time",
+      "time_definition": "cos(2 pi (month - 1) / 12)",
+      "missing": "Never missing",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "is_monsoon",
+      "group": "calendar",
+      "unit": "0/1",
+      "source": "issue time",
+      "time_definition": "1 if D falls in June-September (south-west monsoon)",
+      "missing": "Never missing",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "issue_year",
+      "group": "calendar",
+      "unit": "year",
+      "source": "issue time",
+      "time_definition": "Calendar year of D",
+      "missing": "Never missing",
+      "status": "analysis_only",
+      "note": "For temporal analysis and splits; not a default model input (it would let a model learn calendar trends)"
+    },
+    {
+      "name": "catchment_area_km2",
+      "group": "static",
+      "unit": "km2",
+      "source": "INDOFLOODS metadata_indofloods.csv ('Catchment Area', delineated from the catchment shapefile)",
+      "time_definition": "Static",
+      "missing": "NaN if missing; never imputed by the pipeline",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "drainage_area",
+      "group": "static",
+      "unit": "as published (unit not stated in INDOFLOODS documentation)",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "stream_order",
+      "group": "static",
+      "unit": "Strahler order",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "catchment_relief",
+      "group": "static",
+      "unit": "as published (unit not stated in INDOFLOODS documentation)",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "relief_ratio",
+      "group": "static",
+      "unit": "ratio",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "drainage_density",
+      "group": "static",
+      "unit": "as published (unit not stated in INDOFLOODS documentation)",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "form_factor",
+      "group": "static",
+      "unit": "ratio",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "circularity_ratio",
+      "group": "static",
+      "unit": "ratio",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "compactness_coefficient",
+      "group": "static",
+      "unit": "ratio",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "sinuosity_index",
+      "group": "static",
+      "unit": "ratio",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "maximal_flow_length",
+      "group": "static",
+      "unit": "as published (unit not stated in INDOFLOODS documentation)",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "catchment_length",
+      "group": "static",
+      "unit": "as published (unit not stated in INDOFLOODS documentation)",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "basin_magnitude",
+      "group": "static",
+      "unit": "count",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "channel_frequency",
+      "group": "static",
+      "unit": "as published (unit not stated in INDOFLOODS documentation)",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "ruggedness_number",
+      "group": "static",
+      "unit": "as published (unit not stated in INDOFLOODS documentation)",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "annual_precipitation_mm",
+      "group": "static",
+      "unit": "mm",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025) (WorldClim Bio12)",
+      "time_definition": "Climatological normal",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "precip_wettest_month_mm",
+      "group": "static",
+      "unit": "mm",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025) (WorldClim Bio13)",
+      "time_definition": "Climatological normal",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "precip_wettest_quarter_mm",
+      "group": "static",
+      "unit": "mm",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025) (WorldClim Bio16)",
+      "time_definition": "Climatological normal",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "precip_seasonality_cv",
+      "group": "static",
+      "unit": "% (coefficient of variation)",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025) (WorldClim Bio15)",
+      "time_definition": "Climatological normal",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "annual_mean_temperature_c",
+      "group": "static",
+      "unit": "degC",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025) (WorldClim Bio1)",
+      "time_definition": "Climatological normal",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "climate_class",
+      "group": "static",
+      "unit": "category",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025) (Koppen-Geiger major group)",
+      "time_definition": "Static",
+      "missing": "'No dominant class' kept as published; NaN if missing",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "land_cover",
+      "group": "static",
+      "unit": "category",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025) (ESA CCI-LC 2015)",
+      "time_definition": "Static (2015 snapshot)",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "soil_type",
+      "group": "static",
+      "unit": "category",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025) (WRB)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "lithology",
+      "group": "static",
+      "unit": "category",
+      "source": "INDOFLOODS catchment_characteristics_indofloods.csv (Kuntla & Saharia, 2025) (GLiM)",
+      "time_definition": "Static",
+      "missing": "As above",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "latitude",
+      "group": "station",
+      "unit": "degrees N",
+      "source": "backend/research/data/stations.csv (INDOFLOODS metadata + CWC gauge inventory; Stage 6 station typing)",
+      "time_definition": "Static",
+      "missing": "Never missing for the 155 gauges",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "longitude",
+      "group": "station",
+      "unit": "degrees E",
+      "source": "backend/research/data/stations.csv (INDOFLOODS metadata + CWC gauge inventory; Stage 6 station typing)",
+      "time_definition": "Static",
+      "missing": "Never missing for the 155 gauges",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "station_type",
+      "group": "station",
+      "unit": "category: river | reservoir | barrage | unknown",
+      "source": "backend/research/data/stations.csv (INDOFLOODS metadata + CWC gauge inventory; Stage 6 station typing)",
+      "time_definition": "Static (Stage 6 typing)",
+      "missing": "'unknown' where evidence was insufficient (41 gauges)",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "is_regulated",
+      "group": "station",
+      "unit": "0/1",
+      "source": "backend/research/data/stations.csv (INDOFLOODS metadata + CWC gauge inventory; Stage 6 station typing)",
+      "time_definition": "1 if station_type is reservoir or barrage",
+      "missing": "Unknown types are 0 and are reported separately",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "stage_only",
+      "group": "station",
+      "unit": "0/1",
+      "source": "backend/research/data/stations.csv (INDOFLOODS metadata + CWC gauge inventory; Stage 6 station typing) (streamflow_entries = 0)",
+      "time_definition": "Static",
+      "missing": "Never missing",
+      "status": "available",
+      "note": ""
+    },
+    {
+      "name": "warning_level_m",
+      "group": "station",
+      "unit": "m (gauge datum)",
+      "source": "backend/research/data/stations.csv (INDOFLOODS metadata + CWC gauge inventory; Stage 6 station typing)",
+      "time_definition": "Threshold as published; the date it took effect is not yet known",
+      "missing": "Never missing",
+      "status": "available",
+      "note": "Context only: used to express levels relative to warning and to define labels. Not a stand-alone model input, because it identifies the gauge."
+    },
+    {
+      "name": "danger_level_m",
+      "group": "station",
+      "unit": "m (gauge datum)",
+      "source": "backend/research/data/stations.csv (INDOFLOODS metadata + CWC gauge inventory; Stage 6 station typing)",
+      "time_definition": "As above",
+      "missing": "NaN at gauges 562 and 636",
+      "status": "available",
+      "note": "Context only, as above"
+    },
+    {
+      "name": "level_m",
+      "group": "level",
+      "unit": "m (gauge datum)",
+      "source": "CWC water-level observations, Manual stream (NWDP; validated delivery in data/cwc/validated, contract in docs/forecast/CWC_DATA_CONTRACT.md)",
+      "time_definition": "Latest eligible reading at or before t (08:00 IST on D: the exact 08:00 Manual reading when it exists); eligible = good under the primary quality policy (good or estimated under including_estimated)",
+      "missing": "NaN if no reading within 36 h before t",
+      "status": "contract_only",
+      "note": ""
+    },
+    {
+      "name": "level_obs_time",
+      "group": "level",
+      "unit": "ISO 8601 with offset",
+      "source": "CWC water-level observations, Manual stream (NWDP; validated delivery in data/cwc/validated, contract in docs/forecast/CWC_DATA_CONTRACT.md)",
+      "time_definition": "Timestamp of that reading",
+      "missing": "NaN if none",
+      "status": "contract_only",
+      "note": ""
+    },
+    {
+      "name": "level_age_hours",
+      "group": "level_quality",
+      "unit": "hours",
+      "source": "CWC water-level observations, Manual stream (NWDP; validated delivery in data/cwc/validated, contract in docs/forecast/CWC_DATA_CONTRACT.md)",
+      "time_definition": "t minus level_obs_time",
+      "missing": "NaN if none",
+      "status": "contract_only",
+      "note": ""
+    },
+    {
+      "name": "level_minus_warning_m",
+      "group": "level",
+      "unit": "m",
+      "source": "CWC water-level observations, Manual stream (NWDP; validated delivery in data/cwc/validated, contract in docs/forecast/CWC_DATA_CONTRACT.md) and the dated CWC thresholds",
+      "time_definition": "level_m minus the warning level in force on the date of that reading (dated thresholds; never the latest value)",
+      "missing": "NaN if either is missing",
+      "status": "contract_only",
+      "note": ""
+    },
+    {
+      "name": "level_change_1d_m",
+      "group": "level",
+      "unit": "m",
+      "source": "CWC water-level observations, Manual stream (NWDP; validated delivery in data/cwc/validated, contract in docs/forecast/CWC_DATA_CONTRACT.md)",
+      "time_definition": "level_m minus the latest eligible reading at or before t - 24 h (within 12 h of it); excluded readings are never substituted",
+      "missing": "NaN if either reading is missing or excluded",
+      "status": "contract_only",
+      "note": ""
+    },
+    {
+      "name": "level_change_3d_m",
+      "group": "level",
+      "unit": "m",
+      "source": "CWC water-level observations, Manual stream (NWDP; validated delivery in data/cwc/validated, contract in docs/forecast/CWC_DATA_CONTRACT.md)",
+      "time_definition": "As above with t - 72 h",
+      "missing": "As above",
+      "status": "contract_only",
+      "note": ""
+    },
+    {
+      "name": "level_change_7d_m",
+      "group": "level",
+      "unit": "m",
+      "source": "CWC water-level observations, Manual stream (NWDP; validated delivery in data/cwc/validated, contract in docs/forecast/CWC_DATA_CONTRACT.md)",
+      "time_definition": "As above with t - 168 h",
+      "missing": "As above",
+      "status": "contract_only",
+      "note": ""
+    },
+    {
+      "name": "level_max_30d_m",
+      "group": "level",
+      "unit": "m (gauge datum)",
+      "source": "CWC water-level observations, Manual stream (NWDP; validated delivery in data/cwc/validated, contract in docs/forecast/CWC_DATA_CONTRACT.md)",
+      "time_definition": "Maximum eligible reading in (t - 30 d, t]",
+      "missing": "NaN if fewer than 15 days with an eligible reading in the window",
+      "status": "contract_only",
+      "note": ""
+    },
+    {
+      "name": "level_readings_30d",
+      "group": "level_quality",
+      "unit": "count",
+      "source": "CWC water-level observations, Manual stream (NWDP; validated delivery in data/cwc/validated, contract in docs/forecast/CWC_DATA_CONTRACT.md)",
+      "time_definition": "Number of days with at least one eligible reading in (t - 30 d, t]",
+      "missing": "Never missing",
+      "status": "contract_only",
+      "note": ""
+    },
+    {
+      "name": "level_readings_excluded_30d",
+      "group": "level_quality",
+      "unit": "count",
+      "source": "CWC water-level observations, Manual stream (NWDP; validated delivery in data/cwc/validated, contract in docs/forecast/CWC_DATA_CONTRACT.md)",
+      "time_definition": "Readings in (t - 30 d, t] not used under the quality policy (suspect, missing, and estimated under the primary policy)",
+      "missing": "Never missing",
+      "status": "contract_only",
+      "note": ""
+    },
+    {
+      "name": "level_uses_estimated",
+      "group": "level_quality",
+      "unit": "0/1",
+      "source": "CWC water-level observations, Manual stream (NWDP; validated delivery in data/cwc/validated, contract in docs/forecast/CWC_DATA_CONTRACT.md)",
+      "time_definition": "1 if any value above used an estimated reading (only possible under the including_estimated policy)",
+      "missing": "Never missing",
+      "status": "contract_only",
+      "note": "Rows with 1 are evaluated separately from good-only rows"
+    },
+    {
+      "name": "level_quality_worst_30d",
+      "group": "level_quality",
+      "unit": "category: good | suspect | estimated | missing",
+      "source": "CWC water-level observations, Manual stream (NWDP; validated delivery in data/cwc/validated, contract in docs/forecast/CWC_DATA_CONTRACT.md)",
+      "time_definition": "Worst quality flag among readings in (t - 30 d, t]",
+      "missing": "'missing' if there are no readings",
+      "status": "contract_only",
+      "note": ""
+    }
+  ],
+  "excluded_static": {
+    "1990-2015 socio-economic (GDP PPP, GDP per capita, HDI, night light, road density, urban %, population)": "Dated 1990-2015; out of date for any issue time after 2015 and not a physical flood driver. Excluded from forecasting models.",
+    "Elongation Ratio": "Published values are about 1e-10 for every catchment (a unit or computation error), so they carry no information.",
+    "Stream counts and lengths by order (1st-8th), bifurcation and length ratios": "48 highly collinear morphometry columns; stream order, basin magnitude, channel frequency and drainage density summarise them. Can be revisited after a first model.",
+    "Remaining WorldClim temperature and dry-season precipitation variables": "Weakly related to flood generation; the wet-season and annual values are kept."
+  },
+  "forbidden": {
+    "flag_target_extreme": "V2 feature derived from the observed peak (target leakage).",
+    "min_recorded_exceedance_m": "Derived from observed peaks.",
+    "datum_caution": "Derived from observed peaks; used only to filter and report, never as an input.",
+    "n_events": "Count of recorded floods over all years: encodes outcomes, including future ones.",
+    "station_flag_target_extreme": "Derived from flag_target_extreme.",
+    "peak_flood_level_m": "The outcome.",
+    "exceedance_m": "The outcome.",
+    "Event Duration (days)": "Outcome.",
+    "Flood Type": "Outcome.",
+    "Peak Discharge Q (cumec)": "Outcome."
+  },
+  "event_frequency_label": "Historical event frequency — not a validated probability of future flooding."
+}

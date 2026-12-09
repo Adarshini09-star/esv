@@ -1,0 +1,9 @@
+{
+  "source": "Central Water Commission (CWC) river water levels, National Water Data Portal (NWDP, NWIC) CKAN packages d951a09c-6cf8-470e-be77-e80116f13d34 (Manual - Hourly) and 68600163-c5a0-4327-aa1a-fa7157b86cce (Telemetry - Hourly), downloaded by Member 2 on 2026-11-14 and 2026-12-02; converted to the TerraSense contract by backend/forecast/cwc/nwdp.py",
+  "licence": "NWDP licence field: Other (Open)",
+  "provided_to": "TerraSense team",
+  "delivered_on": "2026-12-02",
+  "period": "1991-01-01 to 2026-12-01 (Manual stream; 137 of 155 INDOFLOODS gauges)",
+  "contact": "Member 2",
+  "notes": "Built from the raw NWDP CSVs, not from the averaged daily table. Readings_expected is a TerraSense completeness rule (24 hourly readings), not a CWC schedule. Warning levels from INDOFLOODS. 18 gauges in classified Ganga/Brahmaputra/Meghna basins are not released on NWDP."
+}
